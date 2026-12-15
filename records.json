@@ -1,0 +1,4130 @@
+{
+ "citations": [
+  {
+   "title": "Development of machine learning models for predicting the deposition of sulfide scales in oil production wells",
+   "venue": "Journal of King Saud University – Engineering Sciences",
+   "year": "2025",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Under “Models’ Verification and Evaluation”, the authors cite Moolayil and three other sources for reserving 20% of well data for testing. Section 5 also cites the book for Python implementation.",
+   "url": "https://link.springer.com/article/10.1007/s44444-025-00045-3"
+  },
+  {
+   "title": "Multimodal surface wave inversion with automatic differentiation",
+   "venue": "Geophysical Journal International",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "The discussion of automatic differentiation and backpropagation cites the chapter on pages 133–145. The researchers use computational graphs for seismic inversion.",
+   "url": "https://academic.oup.com/gji/article/238/1/290/7659841"
+  },
+  {
+   "title": "Systematic review of deep learning image analyses for the diagnosis and monitoring of skin disease",
+   "venue": "npj Digital Medicine",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Journal article",
+   "note": "Reference 11 in Choy et al.’s systematic review links to the convolutional networks guide.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533565/"
+  },
+  {
+   "title": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "venue": "Revista Colombiana de Tecnologías de Avanzada",
+   "year": "2024",
+   "work": "R",
+   "role": "Journal article",
+   "note": "PDF page 3 cites the book (ref. 12) in the discussion of selecting features and managing dimensionality for unsupervised clustering of dengue cases.",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9662618.pdf#page=7"
+  },
+  {
+   "title": "Efficient Hardware Architectures for Accelerating Deep Neural Networks: Survey",
+   "venue": "IEEE Access",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Journal article",
+   "note": "Reference 157 on PDF page 39 names J. J. Moolayil and links to the guide.",
+   "url": "https://uia.brage.unit.no/uia-xmlui/bitstream/handle/11250/3040701/Article.pdf?sequence=4#page=39"
+  },
+  {
+   "title": "Optimizing gene selection and module identification via ontology-based scoring and deep learning",
+   "venue": "Bioinformatics Advances",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Page 4 of the advance article cites the chapter on feed-forward networks to explain how hidden layers are stacked in the gene selection model.",
+   "url": "https://academic.oup.com/bioinformaticsadvances/article/5/1/vbaf034/8043206"
+  },
+  {
+   "title": "AI for Sustainability in the Early Project Stages",
+   "venue": "Building Tomorrow · Springer",
+   "year": "2025",
+   "work": "K",
+   "role": "Book chapter",
+   "note": "The bibliography cites “Keras in Action”, pages 17–52.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-77197-2_3"
+  },
+  {
+   "title": "Tracing the Evolution and Impact of Artificial Intelligence: Insights into Algorithms, Networks, and Applications",
+   "venue": "Springer",
+   "year": "2025",
+   "work": "D",
+   "role": "Conference paper",
+   "note": "The review cites the chapter “Convolutional Neural Networks”.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-00125-2_1"
+  },
+  {
+   "title": "Artificial intelligence-based smart galliformes farm management system",
+   "venue": "Journal of Umm Al-Qura University for Engineering and Architecture",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 24 cites the chapter “Convolutional Neural Networks”.",
+   "url": "https://link.springer.com/article/10.1007/s43995-024-00089-7"
+  },
+  {
+   "title": "OBoctNet: Enhancing Ophthalmic Biomarker Detection Through Active Learning and Explainable AI in Radiological Analysis",
+   "venue": "Cognitive Computation",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 41 identifies “Introduction to PyTorch”, pages 27–91.",
+   "url": "https://link.springer.com/article/10.1007/s12559-025-10451-z"
+  },
+  {
+   "title": "Enhancing high-school dropout identification: a collaborative approach integrating human and machine insights",
+   "venue": "Discover Education",
+   "year": "2024",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Section 3.4.2 cites the introductory Keras chapter (ref. 36) for adding dropout to a six-layer sequential classifier to prevent overfitting.",
+   "url": "https://link.springer.com/article/10.1007/s44217-024-00209-4"
+  },
+  {
+   "title": "An overview of large AI models and their applications",
+   "venue": "Visual Intelligence",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 156 identifies the 2021 PyTorch edition.",
+   "url": "https://link.springer.com/article/10.1007/s44267-024-00065-8"
+  },
+  {
+   "title": "Smart Issue Detection for Large-Scale Online Service Systems Using Multi-Channel Data",
+   "venue": "FASE · Springer",
+   "year": "2024",
+   "work": "R",
+   "role": "Conference paper",
+   "note": "In section 4.2, the authors cite reference 34 for hyperparameter tuning, including random search followed by grid search. Their data availability statement confirms that the first author’s company integrated SkyNet into its production issue tracker. The citation concerns the method, with no claim of direct code reuse.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-57259-3_8"
+  },
+  {
+   "title": "Classification of elderly pain severity from automated video clip facial action unit analysis: A study from a Thai data repository",
+   "venue": "Frontiers in Artificial Intelligence",
+   "year": "2022",
+   "work": "R",
+   "role": "Journal article",
+   "note": "On PDF page 4, the authors cite the book for one-hot encoding of pain severity categories before training their facial analysis model.",
+   "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2022.942248/full"
+  },
+  {
+   "title": "Evaluating Landslide Occurrences in North Dakota—Traditional Interpretation versus Multivariate Logistic Regression Analysis",
+   "venue": "Geotechnical Frontiers · ASCE",
+   "year": "2025",
+   "work": "R",
+   "role": "Conference paper",
+   "note": "The bibliography lists the full book in a study comparing logistic regression and traditional analysis.",
+   "url": "https://ascelibrary.org/doi/10.1061/9780784485965.006"
+  },
+  {
+   "title": "Quantifying CPT cone factors in clays derived from weathered mudstone",
+   "venue": "Quarterly Journal of Engineering Geology and Hydrogeology",
+   "year": "2024",
+   "work": "R",
+   "role": "Journal article",
+   "note": "Page 8 lists the book with its full subtitle. The coauthor’s first initial is misprinted.",
+   "url": "https://eprints.soton.ac.uk/492191/1/qjegh2023-014.pdf#page=8"
+  },
+  {
+   "title": "An Excess Kurtosis People Counting System Based on 1DCNN-LSTM Using Impulse Radio Ultra-Wide Band Radar Signals",
+   "venue": "Electronics",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 44 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2079-9292/12/17/3581"
+  },
+  {
+   "title": "Enhanced Convolutional Neural Network Model for Cassava Leaf Disease Identification and Classification",
+   "venue": "Mathematics",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 52 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2227-7390/10/4/580"
+  },
+  {
+   "title": "Using Transfer Learning to Train a Binary Classifier for Lorrca Ektacytometery Microscopic Images of Sickle Cells and Healthy Red Blood Cells",
+   "venue": "Data",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 42 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2306-5729/7/9/126"
+  },
+  {
+   "title": "Explainable Transformer-Based Modelling for Pathogen-Oriented Food Safety Inspection Grade Prediction Using New York State Open Data",
+   "venue": "Foods",
+   "year": "2026",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 35 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2304-8158/15/2/223/pdf#page=20"
+  },
+  {
+   "title": "Identification and Forecast of Potential Fishing Grounds for Anchovy (Engraulis ringens) in Northern Chile Using Neural Networks Modeling",
+   "venue": "Fishes",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 21 cites the full book.",
+   "url": "https://www.mdpi.com/2410-3888/7/4/204"
+  },
+  {
+   "title": "Estimation of Aboveground Carbon Density of Forests Using Deep Learning and Multisource Remote Sensing",
+   "venue": "Remote Sensing",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 51 cites the full book.",
+   "url": "https://www.mdpi.com/2072-4292/14/13/3022"
+  },
+  {
+   "title": "Pan-Cancer Classification of Gene Expression Data Based on Artificial Neural Network Model",
+   "venue": "Applied Sciences",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 24 cites “Tuning and Deploying Deep Neural Networks”.",
+   "url": "https://www.mdpi.com/2076-3417/13/13/7355"
+  },
+  {
+   "title": "swAFL: A Library of High-Performance Activation Function for the Sunway Architecture",
+   "venue": "Electronics",
+   "year": "2022",
+   "work": "KD",
+   "role": "Journal article",
+   "note": "References 2 and 7 cite “Introduction to PyTorch” and the opening pages of Learn Keras.",
+   "url": "https://www.mdpi.com/2079-9292/11/19/3141"
+  },
+  {
+   "title": "Graphical User Interface for the Development of Probabilistic Convolutional Neural Networks",
+   "venue": "Signals",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 6 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2624-6120/4/2/16"
+  },
+  {
+   "title": "Navigating Passenger Satisfaction: A Structural Equation Modeling–Artificial Neural Network Approach to Intercity Bus Services",
+   "venue": "Sustainability",
+   "year": "2024",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 75 cites the full book.",
+   "url": "https://www.mdpi.com/2071-1050/16/11/4363"
+  },
+  {
+   "title": "Validating and Forecasting Carbon Emissions in the Framework of the Environmental Kuznets Curve: The Case of Vietnam",
+   "venue": "Energies",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 119 cites the full book.",
+   "url": "https://www.mdpi.com/1996-1073/14/11/3144"
+  },
+  {
+   "title": "A novel hybrid deep learning framework for customer churn prediction using RFM and embedding clustering",
+   "venue": "Scientific Reports",
+   "year": "2026",
+   "work": "K",
+   "role": "Journal article",
+   "note": "The bibliography identifies chapter 1 by DOI and page range (1–16).",
+   "url": "https://www.nature.com/articles/s41598-026-53220-0"
+  },
+  {
+   "title": "Meshless optical mode solving using scalable deep deconvolutional neural network",
+   "venue": "Scientific Reports",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "The bibliography links to the introductory Keras chapter using its DOI.",
+   "url": "https://www.nature.com/articles/s41598-022-25613-4"
+  },
+  {
+   "title": "A novel COVID‐19 sentiment analysis in Turkish based on the combination of convolutional neural network and bidirectional long‐short term memory on Twitter",
+   "venue": "PubMed Central",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 57 lists the first edition and book DOI.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9074424/"
+  },
+  {
+   "title": "Deep learning based suture training system",
+   "venue": "PubMed Central",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 29 identifies the book by title, with a duplicated author name.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10432819/"
+  },
+  {
+   "title": "A new approach in identifying the psychological impact of COVID-19",
+   "venue": "PubMed Central",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 29 cites the introductory chapter, pages 1–16.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8556546/pdf/#page=12"
+  },
+  {
+   "title": "High predictive QSAR models for predicting the SARS coronavirus main protease inhibition activity of ketone-based covalent inhibitors",
+   "venue": "PubMed Central",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 52 lists the book by title.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547569/"
+  },
+  {
+   "title": "Automated segmentation and recognition of C. elegans whole-body cells",
+   "venue": "Bioinformatics",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Section 3 cites Ketkar and Moolayil in the description of the PyTorch implementation of ASR_segmentation, which separates overlapping cells in microscopy images.",
+   "url": "https://academic.oup.com/bioinformatics/article/40/5/btae324/7679076"
+  },
+  {
+   "title": "Fusion inception and transformer network for continuous estimation of finger kinematics from surface electromyography",
+   "venue": "Frontiers in Neurorobotics",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "In the comparison with earlier models, the researchers cite “Introduction to PyTorch” (ref. 18) when reporting that they implemented all models in PyTorch 2.0.",
+   "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2024.1305605/full"
+  },
+  {
+   "title": "GLNet: global-local feature network for wheat leaf disease image classification",
+   "venue": "Frontiers in Plant Science",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "In the introduction, the authors cite Ketkar and Moolayil (ref. 13) to explain how successive convolutional layers extract image features for identifying leaf diseases.",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1471705/full"
+  },
+  {
+   "title": "A Comparative Analysis of Deep Learning-Based Approaches for Classifying Dental Implants Decision Support System",
+   "venue": "Journal of Imaging Informatics in Medicine",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "References 43 and 44 cite both the convolutional networks chapter and the book. Counted once for this paper.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522249/pdf/10278_2024_Article_1086.pdf#page=21"
+  },
+  {
+   "title": "RandMScan: accelerating parallel scan via matrix computation and random-jump strategy",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 30 cites “Convolutional Neural Networks” (pp. 197–242). Published online in December 2025 and assigned to the 2026 volume.",
+   "url": "https://www.nature.com/articles/s41598-025-32283-5.pdf#page=10"
+  },
+  {
+   "title": "Dual graph attention network for robust fault diagnosis in photovoltaic inverters",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 45 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://www.nature.com/articles/s41598-025-16551-y.pdf#page=17"
+  },
+  {
+   "title": "Predicting Thamudic inscriptions pre and post-sequence using deep learning",
+   "venue": "npj Heritage Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 42 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.nature.com/articles/s40494-025-02020-2"
+  },
+  {
+   "title": "Differentiable multiphase flow model for physics-informed machine learning in reservoir pressure management",
+   "venue": "Scientific Reports",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "The accepted manuscript cites “Introduction to PyTorch” (pp. 27–91) twice, in references 34 and 69. Counted once for this paper.",
+   "url": "https://www.nature.com/articles/s41598-026-37063-3_reference.pdf#page=14"
+  },
+  {
+   "title": "A novel hybrid deep learning approach combining deep feature attention and statistical validation for enhanced thyroid ultrasound segmentation",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 29 identifies “Introduction to PyTorch” by its chapter DOI. The page range printed in this paper differs from the book.",
+   "url": "https://www.nature.com/articles/s41598-025-12602-6.pdf#page=20"
+  },
+  {
+   "title": "Convolution neural network with batch normalization and inception-residual modules for Android malware classification",
+   "venue": "Scientific Reports",
+   "year": "2022",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 31 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.nature.com/articles/s41598-022-18402-6"
+  },
+  {
+   "title": "Two-stage cascaded vision transformer with spatial attention for dense settlement detection in remote sensing imagery",
+   "venue": "npj Heritage Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 5 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.nature.com/articles/s40494-025-01787-8"
+  },
+  {
+   "title": "Development and Validation of a Deep Learning Model for Histopathological Slide Analysis in Lung Cancer Diagnosis",
+   "venue": "Cancers",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 8 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2072-6694/16/8/1506"
+  },
+  {
+   "title": "Tailoring Laser Powder Bed Fusion Process Parameters for Standard and Off-Size Ti6Al4V Metal Powders: A Machine Learning Approach Enhanced by Photodiode-Based Melt Pool Monitoring",
+   "venue": "Inventions",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 26 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "Applications of Artificial Intelligence, Deep Learning, and Machine Learning to Support the Analysis of Microscopic Images of Cells and Tissues",
+   "venue": "Journal of Imaging",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 106 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2313-433x/11/2/59"
+  },
+  {
+   "title": "DOA Estimation Method Based on Improved Deep Convolutional Neural Network",
+   "venue": "Sensors",
+   "year": "2022",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/1424-8220/22/4/1305"
+  },
+  {
+   "title": "Limitations of Transfer Learning for Chilean Cherry Tree Health Monitoring: When Lab Results Do Not Translate to the Orchard",
+   "venue": "Processes",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 17 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2227-9717/13/8/2559"
+  },
+  {
+   "title": "A Complete EDA and DL Pipeline for Softwarized 5G Network Intrusion Detection",
+   "venue": "Future Internet",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 55 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/1999-5903/16/9/331"
+  },
+  {
+   "title": "Spatio-Temporal Deep Learning with Adaptive Attention for EEG and sEMG Decoding in Human–Machine Interaction",
+   "venue": "Electronics",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 34 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2079-9292/14/13/2670"
+  },
+  {
+   "title": "A New Approach Based on TensorFlow Deep Neural Networks with ADAM Optimizer and GIS for Spatial Prediction of Forest Fire Danger in Tropical Areas",
+   "venue": "Remote Sensing",
+   "year": "2023",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 28 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://www.mdpi.com/2072-4292/15/14/3458"
+  },
+  {
+   "title": "Multi-scale attention patching encoder network: a deployable model for continuous estimation of hand kinematics from surface electromyographic signals",
+   "venue": "Journal of NeuroEngineering and Rehabilitation",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 33 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11684320/"
+  },
+  {
+   "title": "Assessment of Optimizers and their Performance in Autosegmenting Lung Tumors",
+   "venue": "Journal of Medical Physics",
+   "year": "2023",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 7 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10419743/"
+  },
+  {
+   "title": "Remote sensing data and machine learning models estimate sorghum grain yield in a plant breeding program",
+   "venue": "Plant Phenomics",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 42 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316259/"
+  },
+  {
+   "title": "Pancreatic multi structure segmentation on CT using transformer and deep learning approaches",
+   "venue": "Discover Oncology",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13260489/"
+  },
+  {
+   "title": "Advances in Artificial Intelligence (AI) Models and Generative Algorithms Represent a New Paradigm for Genomics Research",
+   "venue": "International Journal of Molecular Sciences",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 60 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652821/pdf/#page=14"
+  },
+  {
+   "title": "Dynamic display algorithm of sonar data based on grayscale distribution model and computational intelligence",
+   "venue": "Frontiers in Earth Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2025.1526129/full"
+  },
+  {
+   "title": "Predictive model for daily risk alerts in sepsis patients in the ICU: visualization and clinical analysis of risk indicators",
+   "venue": "Precision Clinical Medicine",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 14 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://academic.oup.com/pcm/article/8/1/pbaf003/8005968"
+  },
+  {
+   "title": "scBiG for representation learning of single-cell gene expression data based on bipartite graph embedding",
+   "venue": "NAR Genomics and Bioinformatics",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 23 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://academic.oup.com/nargab/article/6/1/lqae004/7591099"
+  },
+  {
+   "title": "A BERT Based Method for Continuous Estimation of Cross-Subject Hand Kinematics From Surface Electromyographic Signals",
+   "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+   "year": "2023",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Reference 30 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://ieeexplore.ieee.org/ielx7/7333/10031624/09927168.pdf#page=10"
+  },
+  {
+   "title": "Untangling Classification Methods for Melanoma Skin Cancer",
+   "venue": "Frontiers in Big Data",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Journal article",
+   "note": "The introduction and section 2 cite the guide alongside other sources when discussing how trained models classify skin images and comparing approaches to medical image classification.",
+   "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.848614/full"
+  },
+  {
+   "title": "Development of a Multilayer Deep Neural Network Model for Predicting Hourly River Water Temperature From Meteorological Data",
+   "venue": "Frontiers in Environmental Science",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Journal article",
+   "note": "In “Machine Learning Algorithms Development”, footnote 1 links to the guide where the researchers introduce their comparison of deep networks with linear regression for water temperature prediction.",
+   "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2021.738322/full"
+  },
+  {
+   "title": "Analysis of the co-authorship network of Filipino researchers in deep learning",
+   "venue": "Philippine Science Letters",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Journal article",
+   "note": "The references on PDF page 10 credit J. J. Moolayil and link to the article.",
+   "url": "https://altdsi.dlsu.edu.ph/uploads/2020-08-25-lao-fil-dl-network-psl.pdf#page=10"
+  },
+  {
+   "title": "Simulation of Cyber-Physical Systems of Systems: Some Research Areas – Computational Understanding, Awareness, and Wisdom",
+   "venue": "Journal of System Simulation",
+   "year": "2018",
+   "work": "S",
+   "role": "Journal article",
+   "note": "Reference 39 in Tuncer Ören’s article, volume 30, issue 2, lists the full book title.",
+   "url": "https://www.china-simulation.com/EN/Y2018/V30/I2/363"
+  },
+  {
+   "title": "Artificial Intelligence Strategic Roles: Perspectives from Customers, Firms, and Shareholders",
+   "venue": "National Tsing Hua University",
+   "year": "2021",
+   "work": "S",
+   "role": "Doctoral dissertation",
+   "note": "Thanh Tuan Nguyen’s doctoral bibliography lists the 2016 Packt book, shortening the subtitle by one word.",
+   "url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021050788600%22.&searchmode=basic",
+   "country": "Taiwan"
+  },
+  {
+   "title": "التنبؤ باسعار الاسهم باستخدام الشبكات العصبية الاصطناعية: دراسة لعينة من المصارف المدرجة في سوق العراق للاوراق المالية",
+   "venue": "Al-Hasnawi & Al-Hchemi · ResearchGate",
+   "year": "2022",
+   "work": "S",
+   "role": "Research paper",
+   "note": "This study of stock prices at Iraqi banks cites the first edition in reference 12. The linked copy is hosted on ResearchGate.",
+   "url": "https://www.researchgate.net/publication/378906587_altnbw_basar_alashm_bastkhdam_alshbkat_alsbyt_alastnayt_drast_lynt_mn_almsarf_almdrjt_fy_swq_alraq_llawraq_almalyt"
+  },
+  {
+   "title": "Detección de biomarcadores y clasificación de retinopatías asistida por técnicas de aprendizaje profundo",
+   "venue": "Universidad Autónoma de Baja California",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Paul Alexander Meza Zazueta · PDF page 114 lists the convolutional networks guide in this master’s thesis on retinal disease.",
+   "url": "https://repositorioinstitucional.uabc.mx/server/api/core/bitstreams/517c9130-f5ae-4ea3-88c2-cd1f5a100c60/content#page=114",
+   "country": "Mexico"
+  },
+  {
+   "title": "Clasificación de estados de desarrollo de Alzheimer mediante algoritmos de machine learning",
+   "venue": "Universidad Pontificia Comillas",
+   "year": "2024",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Other thesis",
+   "note": "The bibliography on PDF page 55 names Moolayil and the guide.",
+   "url": "https://repositorio.comillas.edu/xmlui/bitstream/handle/11531/83357/TFG-OrtizdeZunigaFaustmann%2CJuan.pdf?isAllowed=y&sequence=1#page=55"
+  },
+  {
+   "title": "Comparison of Neural Network Architectures in Race Prediction: Predicting the Racing Outcomes of the 2021 Formula 1 Season",
+   "venue": "Tilburg University",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Kike Franssen’s master’s thesis links to the guide in its bibliography on PDF page 33.",
+   "url": "https://arno.uvt.nl/show.cgi?fid=160905#page=33",
+   "country": "Netherlands"
+  },
+  {
+   "title": "Automatic Classification of Cardiomegaly Using Deep Convolutional Neural Network",
+   "venue": "Turku University of Applied Sciences",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Other thesis",
+   "note": "Reference 16 on PDF page 41 includes the byline, title and article URL.",
+   "url": "https://www.theseus.fi/bitstream/handle/10024/783174/Hamedian_Maral.pdf?sequence=2#page=41"
+  },
+  {
+   "title": "Timing Predictions in Vasaloppet Using Supervised Machine Learning",
+   "venue": "Uppsala University",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Karl Ekström · PDF page 18 credits the article as the source for a neural network diagram.",
+   "url": "https://uu.diva-portal.org/smash/get/diva2%3A1390946/FULLTEXT01.pdf#page=18",
+   "country": "Sweden"
+  },
+  {
+   "title": "Machine learning with deep neural networks and object tracking applied to motion of airplanes",
+   "venue": "Universitat Politècnica de Catalunya",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Other thesis",
+   "note": "Reference 4 on PDF page 55 points to the guide and identifies page 8 as a citation location.",
+   "url": "https://upcommons.upc.edu/server/api/core/bitstreams/a96f0ab3-62a7-4729-820b-e33cd34b9043/content#page=55"
+  },
+  {
+   "title": "Deep Neural Networks in Hearing Devices",
+   "venue": "The Hearing Review",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Trade article",
+   "note": "Reference 1 gives the article’s author, publication date and direct link.",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/deep-neural-networks"
+  },
+  {
+   "title": "Using Artificial Intelligence Algorithms to Detect Vertebral Fractures",
+   "venue": "SpineUniverse",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Trade article",
+   "note": "Reference 1 on PDF page 5 credits the 2019 guide. The link opens an archived copy.",
+   "url": "https://www.drjunkim.com/wp-content/uploads/2021/05/Using-Artificial-Intelligence-Algorithms-to-Detect-Vertebral-Fractures.pdf#page=5"
+  },
+  {
+   "title": "How to Protect Intellectual Property of Deep Neural Networks",
+   "venue": "University of Minnesota Morris",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Seminar",
+   "note": "Nicolas Robertson’s senior seminar credits Moolayil in the references on slide 27.",
+   "url": "https://umm-csci.github.io/senior-seminar/seminars/spring2021/robertsonslides.pdf#page=27"
+  },
+  {
+   "title": "Uso de machine learning na previsão de saúde fetal",
+   "venue": "Faculdade de Tecnologia de São Paulo",
+   "year": "2022",
+   "work": "S",
+   "role": "Other thesis",
+   "note": "Section 2.2 (PDF p. 20) cites page 208 of Smarter Decisions twice to explain random feature selection and why it can make a forest more stable than a single decision tree.",
+   "url": "https://ric.cps.sp.gov.br/bitstream/123456789/12451/1/ads_2022_2_tiagodesouzacoviello_usodemachinelearning.pdf#page=58"
+  },
+  {
+   "title": "Physics-informed neural network calibration and application for urban cooling",
+   "venue": "Sustainable Cities and Society",
+   "year": "2026",
+   "work": "D",
+   "domain": "Urban climate",
+   "role": "Journal article",
+   "note": "The model implementation paragraph cites the PyTorch chapter. The researchers explain how automatic differentiation lets them calculate heat equation residuals during training.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2210670726004129"
+  },
+  {
+   "title": "The use of deep neural networks for developing generic pavement rutting predictive models",
+   "venue": "International Journal of Pavement Engineering",
+   "year": "2022",
+   "work": "K",
+   "domain": "Civil engineering",
+   "role": "Journal article",
+   "note": "PDF page 8 cites the book under both “Feature scaling” and “Hyperparameter tuning”. The researchers tested two scaling methods and selected standardisation for their pavement model.",
+   "url": "https://scholarworks.aub.edu.lb/bitstream/handle/10938/27020/2022-5786.pdf?isAllowed=y&sequence=1#page=8"
+  },
+  {
+   "title": "Reliability-Oriented Spatiotemporal Machine Learning for High-Impact Power Outage Event Prediction",
+   "venue": "Mansoura Engineering Journal",
+   "year": "2026",
+   "work": "R",
+   "domain": "Power systems",
+   "role": "Journal article",
+   "note": "Section 4.10.1 cites the book to introduce the confusion matrix in Figure 3, which separates correct outage predictions from false alarms and missed events.",
+   "url": "https://mej.researchcommons.org/cgi/viewcontent.cgi?article=3489&context=home#page=9"
+  },
+  {
+   "title": "Aboveground biomass estimates of tropical mangrove forest using Sentinel-1 SAR coherence data - The superiority of deep learning over a semi-empirical model",
+   "venue": "Computers & Geosciences",
+   "year": "2021",
+   "work": "K",
+   "domain": "Remote sensing",
+   "role": "Journal article",
+   "note": "In the discussion of deep networks for geospatial analysis, the authors cite the book to describe the multiple layers used to learn representations of satellite data.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0098300421000479"
+  },
+  {
+   "title": "Early Alzheimer’s disease classification via structure and feature-based graph attention network from multi-center data",
+   "venue": "Neural Networks",
+   "year": "2026",
+   "work": "D",
+   "domain": "Neuroimaging",
+   "role": "Journal article",
+   "note": "Under “Experimental setup”, the authors cite Ketkar and Moolayil when reporting that they implemented all models for early Alzheimer’s classification in PyTorch.",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S089360802501411X"
+  },
+  {
+   "title": "Evaluating the likelihood of slope failure in ageing earthworks using Bayesian updating",
+   "venue": "Infrastructure Asset Management",
+   "year": "2023",
+   "work": "R",
+   "domain": "Geotechnical engineering",
+   "role": "Journal article",
+   "note": "Immediately before Table 1, the study cites the book when discussing how to estimate model performance without bias from the selected slope case histories.",
+   "url": "https://www.sciencedirect.com/org/science/article/pii/S2053025023000155"
+  },
+  {
+   "title": "Dynamic Gaussian Graph Operator: Learning parametric partial differential equations in arbitrary discrete mechanics problems",
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "year": "2025",
+   "work": "D",
+   "domain": "Computational mechanics",
+   "role": "Journal article",
+   "note": "In the comparison of physics-informed and data-driven methods, the authors cite the book to explain how automatic differentiation reconstructs higher-order derivatives.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0952197625004051"
+  },
+  {
+   "title": "Intelligent grading system for mangosteen based on faster-FRNet: Enhancing accuracy and efficiency in post-harvest quality control",
+   "venue": "Journal of Food Composition and Analysis",
+   "year": "2025",
+   "work": "D",
+   "domain": "Food quality",
+   "role": "Journal article",
+   "note": "The discussion of agricultural grading cites Ketkar and Moolayil alongside two other sources on using automated image analysis to reduce manual work and subjective judgements.",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S088915752500208X"
+  },
+  {
+   "title": "Object Detection Networks at the Edge: Hardware Optimization and Intelligent Transportation Systems Applications",
+   "venue": "University of Saskatchewan",
+   "year": "2021",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Juan Fernando Yépez Rodríguez · PDF p. 178. Reference 128 cites the introductory chapter.",
+   "url": "https://harvest.usask.ca/server/api/core/bitstreams/00e0ace9-2e54-4bea-8261-e6d2754a14ed/content#page=178",
+   "country": "Canada"
+  },
+  {
+   "title": "Evaluation of Hydrogen Embrittlement Effect on Mechanical Strength of Modern Martensitic High-Strength Steels – Experimental Analysis and Artificial Neural Network-based Prediction",
+   "venue": "Aalto University",
+   "year": "2024",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Eric Agbemon Komla Fangnon · PDF p. 95. Reference 135 cites the introductory chapter.",
+   "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/e552d470-6565-486f-ba06-1affd6c475bb/content#page=95",
+   "country": "Finland"
+  },
+  {
+   "title": "Developing a predictive model using Twitter dataset for recruiting job-fit candidates in higher education institutions",
+   "venue": "University of KwaZulu-Natal",
+   "year": "2022",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Junior Vela Vela · PDF p. 194. The bibliography lists the 2019 Apress book.",
+   "url": "https://researchspace.ukzn.ac.za/bitstream/10413/22277/1/Vela_Vela_Junior_2022.pdf#page=194",
+   "country": "South Africa"
+  },
+  {
+   "title": "Potential Target Audience of Misinformation on Social Media: Credulous Users",
+   "venue": "Gran Sasso Science Institute",
+   "year": "2020",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Alessandro Balestrucci · PDF p. 169. Reference 117 lists the full title.",
+   "url": "https://iris.gssi.it/retrieve/dfe4cef7-1ddf-ea31-e053-6605fe0a48e4/2020_PhDThesis_Balestrucci.pdf#page=169",
+   "country": "Italy"
+  },
+  {
+   "title": "Quality of Service Compliance Verification Using Federated Learning Empowered by Blockchain",
+   "venue": "Universidade Federal do Espírito Santo",
+   "year": "2025",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "João Paulo de Brito Gonçalves · PDF p. 129. The bibliography points to a citation of the introductory chapter on page 135.",
+   "url": "https://repositorio.ifes.edu.br/xmlui/bitstream/handle/123456789/6495/thesisJoaoPaulo-final_assinado_assinado.pdf?isAllowed=y&sequence=1#page=129",
+   "country": "Brazil"
+  },
+  {
+   "title": "Using and Improving Neurosymbolic AI for Biomedical Applications",
+   "venue": "University of Edinburgh",
+   "year": "2025",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Lauren Nicole DeLong · PDF p. 144. Reference 84 cites the chapter on convolutional neural networks.",
+   "url": "https://era.ed.ac.uk/bitstream/handle/1842/44127/DeLongLN_2025.pdf%3Fsequence%3D1%26isAllowed%3Dy#page=144",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Detection and Differentiation of Circulating Tumor Cells in Liquid Biopsy using Self-Supervised Learning and Human-in-the-Loop Methods",
+   "venue": "University of Hamburg",
+   "year": "2025",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Hümeyra Husseini-Wüsthoff · PDF p. 143. Two chapters appear in the bibliography, on convolutional and feed-forward networks. The cover is dated 2025 and the defense took place in 2026.",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143",
+   "country": "Germany"
+  },
+  {
+   "title": "Utilidad del machine learning para la predicción de la microinvasión del melanoma cutáneo",
+   "venue": "Universidad de Sevilla",
+   "year": "2023",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Juan Carlos Hernández Rodríguez · PDF p. 184. Reference 128 lists Introduction to PyTorch and its DOI.",
+   "url": "https://idus.us.es/bitstreams/769f9adc-4592-4e61-9f81-4c95cd632b9f/download#page=184",
+   "country": "Spain"
+  },
+  {
+   "title": "Previsão das propriedades mecânicas de vergalhões de aço utilizados na construção civil",
+   "venue": "Universidade Federal do Ceará",
+   "year": "2022",
+   "work": "R",
+   "role": "Doctoral dissertation",
+   "note": "Raphaella Hermont Fonseca Murta · PDF p. 86. The bibliography credits both authors for the book on supervised learning in R. Figure 16 (printed p. 48, PDF p. 50) credits Ramasubramanian and Moolayil (2019) as the source for the Portuguese figure on underfitting, overfitting and good fit. The bibliography identifies Applied Supervised Learning with R.",
+   "url": "https://repositorio.ufc.br/bitstream/riufc/65228/3/2022_tese_rhfmurta.pdf#page=86",
+   "country": "Brazil"
+  },
+  {
+   "title": "Facial Emotion Recognition by Hyper Parameter Tuning of Convolutional Neural Network Using Genetic Algorithm",
+   "venue": "Blekinge Institute of Technology",
+   "year": "2021",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Satyachandra Saurabh Bellamkonda · PDF p. 98. Reference 17 gives the book’s DOI.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1609087/FULLTEXT02#page=98",
+   "country": "Sweden"
+  },
+  {
+   "title": "Load Demand Forecasting: A Case Study for Greece",
+   "venue": "University of Gävle",
+   "year": "2019",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Sotirios-Ilias Tsivras · PDF p. 60. Reference 45 lists the 2019 Apress book.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1323972/FULLTEXT02.pdf#page=60",
+   "country": "Sweden"
+  },
+  {
+   "title": "Using machine learning to reveal doxorubicin induced cardiotoxicity pathways in cardiomyocytes",
+   "venue": "University of Skövde",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "John Baxter · PDF p. 53. The bibliography names Moolayil and the book.",
+   "url": "https://his.diva-portal.org/smash/get/diva2%3A1900893/FULLTEXT01.pdf#page=53",
+   "country": "Sweden"
+  },
+  {
+   "title": "Deep Learning-Based Risk Prediction of Atrial Fibrillation Using the 12-lead ECG",
+   "venue": "Uppsala University",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Theogene Habineza · PDF p. 66. Reference 49 lists the book.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1684444/FULLTEXT01.pdf#page=66",
+   "country": "Sweden"
+  },
+  {
+   "title": "Detection and Monitoring of Tailings Dam Surface Erosion Using UAV and Machine Learning",
+   "venue": "University of Nevada, Reno",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Florida Febriana Udam Nasategay · PDF p. 115. The bibliography includes An Introduction to Deep Learning and Keras.",
+   "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/bcf667d2-dfd3-4259-a0bd-155ecb28ce50/content#page=115",
+   "country": "United States"
+  },
+  {
+   "title": "Diagnosis of skin cancer using novel computer vision and deep learning techniques",
+   "venue": "University of Essex",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Sumit Kumar Singh · PDF p. 134. Reference 118 names the book and Apress.",
+   "url": "https://repository.essex.ac.uk/33026/1/Dissertation.pdf#page=134",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Modelling of Artificial Neural Networks with Integrated Photonics",
+   "venue": "Polytechnique Montréal",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Océane Destras · PDF p. 92. Reference 93 lists the book.",
+   "url": "https://publications.polymtl.ca/5553/1/2020_OceaneDestras.pdf#page=92",
+   "country": "Canada"
+  },
+  {
+   "title": "Forecasting the aggregated charging load of electric vehicles at different charging sites",
+   "venue": "TU Dortmund University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Tim Unterluggauer · PDF p. 149. Reference 109 lists the book. The project involved Tampere University.",
+   "url": "https://eldorado.tu-dortmund.de/server/api/core/bitstreams/778e6db6-523b-44ba-9640-d6c6edc9c5bf/content#page=149",
+   "country": "Germany"
+  },
+  {
+   "title": "Deep Learning Approach for Epileptic Seizure Detection",
+   "venue": "University of Oulu",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Niina Mäkinen · PDF p. 80. Reference 96 cites chapter 5 on tuning and deploying neural networks.",
+   "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/17014/nbnfioulu-202005282217.pdf?isAllowed=y&sequence=1#page=80",
+   "country": "Finland"
+  },
+  {
+   "title": "Residual neural network in the identification of rare diseases",
+   "venue": "Tampere University",
+   "year": "2021",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Rasmus Ryyppö · PDF p. 74. The bibliography credits Jojo Moolayil and uses the 2018 publication date.",
+   "url": "https://trepo.tuni.fi/bitstream/handle/10024/135609/Ryyppo%CC%88Rasmus.pdf?isAllowed=y&sequence=2#page=74",
+   "country": "Finland"
+  },
+  {
+   "title": "Interface Gráfica para Desenvolvimento de Redes Neuronais Convolucionais Probabilísticas",
+   "venue": "Universidade da Madeira",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Aníbal João Lopes Chaves · PDF p. 123. Reference 7 cites pages 1–16 of the introductory chapter.",
+   "url": "https://digituma.uma.pt/bitstream/10400.13/4887/1/Anibal_chaves.pdf#page=123",
+   "country": "Portugal"
+  },
+  {
+   "title": "Improving Solar Power Forecasting Through Advanced Feature Engineering",
+   "venue": "Universidade do Porto",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Rui Manuel Gonçalves do Couto · PDF p. 80. Reference 52 names Jojo Moolayil and the book.",
+   "url": "https://sigarra.up.pt/feup/pt/pub_geral.show_file?pi_doc_id=280251#page=80",
+   "country": "Portugal"
+  },
+  {
+   "title": "A data-driven approach to forecasting Bitcoin price using on-chain metrics",
+   "venue": "Ca’ Foscari University of Venice",
+   "year": "2025",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Vrabii Simion · PDF p. 86. Reference 14 lists the book. The thesis covers academic year 2024–25.",
+   "url": "https://unitesi.unive.it/bitstream/20.500.14247/26407/1/Master_Thesis%20VRABII%20SIMION%20and%20FASANO%20GIOVANNI.pdf#page=86",
+   "country": "Italy"
+  },
+  {
+   "title": "Determining Permeability Through Deep Neural Networks Trained with Lattice Boltzmann Data",
+   "venue": "Universidade Federal do Rio de Janeiro",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "João Ricardo Friggo e Barros · PDF p. 90. Reference 129 lists the book.",
+   "url": "https://w1files.solucaoatrio.net.br/atrio/ufrj-peq_upl/THESIS/10004372/24_04_2024_msc_joo_friggo_20240527141020653.pdf#page=90",
+   "country": "Brazil"
+  },
+  {
+   "title": "Otonom sürüş için derin öğrenme ile şerit tespiti",
+   "venue": "Marmara University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Osman Tahir Ekşi · PDF p. 79. Reference 73 lists the 2019 book.",
+   "url": "https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/3E/5f36727771c62.pdf#page=79",
+   "country": "Türkiye"
+  },
+  {
+   "title": "Gerçek zamanlı kaçak elektrik kullanımının derin öğrenme ile tespit edilmesi",
+   "venue": "İstanbul Kültür University",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Baran Bereket Yıldız · PDF p. 45. Reference 28 lists the book.",
+   "url": "https://openaccess.iku.edu.tr/bitstreams/7c0edb85-7343-4c3f-bd3b-de9161c396d8/download#page=45",
+   "country": "Türkiye"
+  },
+  {
+   "title": "Advanced PINN Integration with Multiple PINN Methods",
+   "venue": "KTH Royal Institute of Technology",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Hanseul Kang · PDF p. 62. The bibliography lists both authors and the book.",
+   "url": "https://kth.diva-portal.org/smash/get/diva2%3A1861338/FULLTEXT01.pdf#page=62",
+   "country": "Sweden"
+  },
+  {
+   "title": "Image Recognition for Material Classification: A Study Using Deep Learning to Optimize the Construction Waste Business",
+   "venue": "Uppsala University",
+   "year": "2025",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Olivia Högstedt Petersen and Klara Strömqvist · PDF p. 48. Reference 46 lists the second edition.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1967117/FULLTEXT01.pdf#page=48",
+   "country": "Sweden"
+  },
+  {
+   "title": "Accelerate Deployment and Enhance Robustness of Deep Learning-Based Optical Process Monitoring through Synthetic Image Data Generation: An Insight to Sensitivity",
+   "venue": "Technical University of Darmstadt",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Sascha Andreas Frederick Schönhof · PDF p. 73. Reference KM21 lists the second edition. The thesis was jointly supervised with Universitat Politècnica de Catalunya.",
+   "url": "https://upcommons.upc.edu/server/api/core/bitstreams/6902aaf1-13ed-4841-9747-5a6c2b824c06/content#page=73",
+   "country": "Germany"
+  },
+  {
+   "title": "Extension of fuel performance simulation tools for innovative materials: TRISO and metallic fuel",
+   "venue": "Politecnico di Milano",
+   "year": "2025",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Luca Farina · PDF p. 108. Reference 41 lists the 2021 Apress book.",
+   "url": "https://www.politesi.polimi.it/bitstream/10589/235425/3/2025_04_Farina_Tesi.pdf#page=108",
+   "country": "Italy"
+  },
+  {
+   "title": "Towards Predictive Maintenance using Long Short-Term Memory AutoEncoder and Streaming Explainability",
+   "venue": "Politecnico di Milano",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Michele Mercurio · PDF p. 121. Reference 43 cites Introduction to PyTorch. The cover gives academic year 2022–23.",
+   "url": "https://www.politesi.polimi.it/retrieve/4c924f79-df08-426e-8c03-0d581e8cfc46/2024_04_Mercurio_Tesi_01.pdf#page=121",
+   "country": "Italy"
+  },
+  {
+   "title": "Predicting Protein-Ligand Binding Affinity using Graph Neural Networks",
+   "venue": "Universidade de Lisboa",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Ana Sofia Silva Guerreiro · PDF p. 110. Reference 77 cites Introduction to PyTorch.",
+   "url": "https://fenix.tecnico.ulisboa.pt/downloadFile/2252194950677109/Tese_Sofia_Guerreiro_92620_final.pdf#page=110",
+   "country": "Portugal"
+  },
+  {
+   "title": "Reconhecimento de palavras em língua de sinais baseado em aprendizado profundo e descritores handcrafted de baixo custo",
+   "venue": "Universidade Estadual Paulista",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Álvaro Leandro Cavalcante Carneiro · PDF p. 152. The bibliography lists Introduction to PyTorch.",
+   "url": "https://repositorio.unesp.br/server/api/core/bitstreams/fcc499b5-93e9-4600-a671-70c8c009a268/content#page=152",
+   "country": "Brazil"
+  },
+  {
+   "title": "Classificação de eventos em imagens de dutos rígidos submarinos utilizando visão computacional e aprendizado profundo",
+   "venue": "Instituto Federal do Espírito Santo",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Afonso Brizon Portugal · PDF p. 50. The bibliography names Ketkar and Moolayil for the 2021 book.",
+   "url": "https://repositorio.ifes.edu.br/server/api/core/bitstreams/43d80801-ec94-4d83-b535-508d9a0e9202/content#page=50",
+   "country": "Brazil"
+  },
+  {
+   "title": "Estimativa Volumétrica de Resíduos Sólidos Urbanos em Imagem de Visualização Única",
+   "venue": "Universidade Federal do Pará",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Julio Leite Azancort Neto · PDF p. 88. The bibliography identifies four citations of the convolutional networks chapter on pages 17, 18, 19 and 21.",
+   "url": "https://www.ppgee.propesp.ufpa.br/ARQUIVOS/dissertacoes/DM%2019_2024%20J%C3%BAlio%20Leite%20Azancort%20Neto.pdf#page=88",
+   "country": "Brazil"
+  },
+  {
+   "title": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "venue": "Human-Centric Intelligent Systems",
+   "year": "2023",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  }
+ ],
+ "india": [
+  {
+   "title": "Annamalai University",
+   "venue": "Deep and Reinforcement Learning",
+   "year": "2025",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 68. 25MCAE204, MCA semester II. First textbook.",
+   "url": "https://annamalaiuniversity.ac.in/studport/download/Handbook/2025/M.C.A%20-%20Two%20years%20%28Regulations%202025-26%29.pdf#page=68",
+   "country": "India"
+  },
+  {
+   "title": "Loyola College, Chennai",
+   "venue": "Data Structures and Algorithms",
+   "year": "2025",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 25. PDS1MC10. First textbook and first suggested reading, counted once.",
+   "url": "https://www.loyolacollege.edu/datascience/docs/Syllabus2025.pdf#page=25",
+   "country": "India"
+  },
+  {
+   "title": "St. Vincent Pallotti College of Engineering & Technology",
+   "venue": "Introduction to Data Science",
+   "year": "2025",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 8. 25DS204T. First textbook, B.Tech. CSE (Data Science).",
+   "url": "https://stvincentngp.edu.in/documents/syllabus/2026/CSE_DS_II_Semester_Syllabus.pdf#page=8",
+   "country": "India"
+  },
+  {
+   "title": "Krishna University",
+   "venue": "Advanced Data Analysis (Course 15A)",
+   "year": "2025",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 23. B.Sc. and BCA Data Science syllabus. First textbook.",
+   "url": "https://kru.ac.in/wp-content/uploads/2023/11/B.Sc_.-Data-Science-syllabus-and-model-papers-for-VVIIVIII-semesters_compressed.pdf#page=23",
+   "country": "India"
+  },
+  {
+   "title": "Swami Ramanand Teerth Marathwada University",
+   "venue": "Deep Learning for Computer Vision",
+   "year": "2026",
+   "work": "D",
+   "role": "Suggested reading",
+   "note": "PDF p. 52. SBCAET1351. Second suggested reading in the BCA syllabus hosted by COCSIT. The first item is Chollet’s separate book.",
+   "url": "https://www.cocsit.org.in/download/syllabus/2026-27/B.C.A.-III-Year-Single-Major-Syllabus-2026-27.pdf#page=52",
+   "country": "India"
+  },
+  {
+   "title": "University of Calicut",
+   "venue": "Foundation of Data Science",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 113. ES24 404. First textbook under the 2024 scheme.",
+   "url": "https://iet.uoc.ac.in/downloads/syllabus/ECS%20Final-1.pdf#page=113",
+   "country": "India"
+  },
+  {
+   "title": "DIT University",
+   "venue": "Fundamentals of Data Science",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 33. First textbook in the 2024–28 B.Sc. curriculum.",
+   "url": "https://www.dituniversity.edu.in/assets/frontend/course-structure/2024-28-b-sc-cs-hons-with-research-in-data-science.pdf#page=33",
+   "country": "India"
+  },
+  {
+   "title": "R.M.D. Engineering College",
+   "venue": "Data Analytics for IoT",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 156. 24EC903. First textbook for the 2024–28 batch.",
+   "url": "https://rmd.ac.in/academics/Curriculum/2024/R2024-Curriculum%20%26%20Syllabi%20%282024-2028%29.pdf#page=156",
+   "country": "India"
+  },
+  {
+   "title": "Rashtrasant Tukadoji Maharaj Nagpur University",
+   "venue": "Introduction to Data Science",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 35. BCME4T12. First textbook in the syllabus hosted by Cummins College.",
+   "url": "https://cumminscollege.edu.in/UserData/uploads/pages/175/NEP%20-%20Syllabus%203rd%20and%204th%20Semester.pdf#page=35",
+   "country": "India"
+  },
+  {
+   "title": "Dhanalakshmi Srinivasan Engineering College",
+   "venue": "Deep Learning",
+   "year": "2023",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 264. U23CST008. Second textbook in the CSE syllabus.",
+   "url": "https://dsengg.ac.in/pdf/syllabus/R-2023-COMPUTER-SCIENCE-AND-ENGINEERING.pdf#page=264",
+   "country": "India"
+  },
+  {
+   "title": "Periyar Maniammai Institute of Science & Technology",
+   "venue": "Statistics for Data Science I",
+   "year": "2023",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 57. First entry under Text Book in the 2023 regulations.",
+   "url": "https://www.pmu.edu/cmsadmin/CSMDepartmentPDF/19SsUW.pdf#page=57",
+   "country": "India"
+  },
+  {
+   "title": "Muthayammal Engineering College",
+   "venue": "Foundation of Data Science",
+   "year": "2023",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 106. First textbook in the AI and Data Science curriculum.",
+   "url": "https://mec.edu.in/storage/2025/01/R2023-Curriculum-and-Syllabus-B.E.-Artificial-Intelligence-and-Data-Science.pdf#page=106",
+   "country": "India"
+  },
+  {
+   "title": "Sri Sairam Engineering College",
+   "venue": "Data Science for Internet of Things",
+   "year": "2022",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 191. 20AMEL505. First textbook in the AI and Machine Learning syllabus.",
+   "url": "https://aiml.sairam.edu.in/wp-content/uploads/sites/16/2025/01/AI-ML-SYLLABUS-BOOK-13.12.2024.pdf#page=191",
+   "country": "India"
+  },
+  {
+   "title": "JIS College of Engineering",
+   "venue": "Neural Networks and Deep Learning Lab",
+   "year": "2021",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 106. PEC-CS-D-591. First textbook in the B.Tech. CSE lab syllabus.",
+   "url": "https://www.jiscollege.ac.in/cse/pdfs/cse-ug-syllabus-2021.pdf#page=106",
+   "country": "India"
+  },
+  {
+   "title": "Guru Nanak Institute of Technology",
+   "venue": "Neural Networks and Deep Learning Lab",
+   "year": "2021",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 101. PEC-CS-D-591. First textbook in the B.Tech. CSE lab syllabus.",
+   "url": "https://gnit.ac.in/wp-content/uploads/2021/12/Updated-R21-CSE-Curriculumn-Syllabus.pdf#page=101",
+   "country": "India"
+  },
+  {
+   "title": "Narula Institute of Technology",
+   "venue": "Neural Networks and Deep Learning Lab",
+   "year": "2021",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 113. CS594C. First textbook in the B.Tech. CSE lab syllabus.",
+   "url": "https://www.nit.ac.in/pdf/cse-ug-r-21.pdf#page=113",
+   "country": "India"
+  },
+  {
+   "title": "Nehru Arts and Science College",
+   "venue": "Introduction to Data Science",
+   "year": "2021",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 28. 21U3AMC407. First textbook for core paper XII in B.Sc. AI and Machine Learning.",
+   "url": "https://nasccbe.ac.in/wp-content/uploads/2023/04/2021-AIML.pdf#page=28",
+   "country": "India"
+  },
+  {
+   "title": "Narasaraopeta Engineering College",
+   "venue": "Introduction to Data Science",
+   "year": "2020",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 139. Open Elective I. First textbook in the B.Tech. ECE syllabus.",
+   "url": "https://www.nrtec.in/wp-content/uploads/2023/02/R20-B.Tech_.-ECE-Syllabus.pdf#page=139",
+   "country": "India"
+  },
+  {
+   "title": "Rajeev Gandhi Memorial College of Engineering and Technology",
+   "venue": "Foundations of Data Science",
+   "year": "2020",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 13. A3201203. First textbook in Computer Science and Engineering (Data Science).",
+   "url": "https://rgmcet.edu.in/NAAC/2023/1.2.1/New_Subjects/CSE-DS-R20_Syllabus-2-1.pdf#page=13",
+   "country": "India"
+  },
+  {
+   "title": "Rajeev Gandhi Memorial College of Engineering and Technology",
+   "venue": "Foundations of Data Science",
+   "year": "2019",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 14. D0506191. First textbook in the M.Tech. syllabus.",
+   "url": "https://rgmcet.edu.in/NAAC/2023/1.1.1/Syllabus/CS_M.TECH_R19_SYLLABUS.pdf#page=14",
+   "country": "India"
+  },
+  {
+   "title": "Yeshwantrao Chavan College of Engineering",
+   "venue": "Introduction to Data Science",
+   "year": "2020",
+   "work": "S",
+   "role": "Textbook",
+   "note": "PDF p. 59. IT2323. First textbook in the IT open elective.",
+   "url": "https://ycce.edu/wp-content/uploads/2024/07/3-8_Sem_B.Tech_IT_SoE_Syllabus_2020-After-28AC-uploaded.pdf#page=59",
+   "country": "India"
+  },
+  {
+   "title": "Teegala Krishna Reddy Engineering College",
+   "venue": "Deep Learning with Keras",
+   "year": "2020",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 114. 20AI5PE22. Second textbook, also listed in the lab syllabus.",
+   "url": "https://tkrec.ac.in/wp-content/uploads/2023/11/AIML-R20-Book-01112023.pdf#page=114",
+   "country": "India"
+  },
+  {
+   "title": "Methodist College of Engineering and Technology",
+   "venue": "Deep Learning",
+   "year": "",
+   "work": "K",
+   "role": "Textbook",
+   "note": "PDF p. 123. 1OE602AD. Second textbook in the ECE elective.",
+   "url": "https://methodist.edu.in/web/uploads/files/ECE%20Autonomous%20Syllabus%20Book%20-%20III%2C%20IV%2C%20V%20and%20VI%20semesters.pdf#page=123",
+   "country": "India"
+  },
+  {
+   "title": "University of Madras",
+   "venue": "Deep Learning and Mini Project Lab",
+   "year": "2021",
+   "work": "D",
+   "role": "Recommended text",
+   "note": "PDF p. 35. PHY C421. Recommended text for the M.Sc. Information Technology lab, second edition.",
+   "url": "https://www.unom.ac.in/webportal/uploads/department/syllabus/81_pg_networksystemsandinformationtechnolohy_20230418070647.pdf#page=35",
+   "country": "India"
+  },
+  {
+   "title": "University of Madras",
+   "venue": "Introduction to Data Science",
+   "year": "2023",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 1. 325E6B. First reference in a course shared by BCA and B.Sc. programs.",
+   "url": "https://egovernance.unom.ac.in/ugsyllabus2324/pdf/325E6B.pdf#page=1",
+   "country": "India"
+  },
+  {
+   "title": "Anna University",
+   "venue": "Neural Networks and Deep Learning",
+   "year": "2021",
+   "work": "K",
+   "role": "Reference",
+   "note": "PDF p. 116. CCS355. Fourth reference in B.E. Computer Science and Engineering.",
+   "url": "https://cac.annauniv.edu/aidetails/afug_2021_fu/Revised/IandC/B.E.CSE.pdf#page=116",
+   "country": "India"
+  },
+  {
+   "title": "Anna University",
+   "venue": "Deep Learning Ecosystem",
+   "year": "2025",
+   "work": "K",
+   "role": "Reference",
+   "note": "PDF p. 64. BD25009. Third reference in M.E. Big Data Analytics.",
+   "url": "https://cac.annauniv.edu/aidetails/afpg_2025_fu/CSIE/M.E%20Big%20Data%20Analytics.pdf#page=64",
+   "country": "India"
+  },
+  {
+   "title": "Anna University",
+   "venue": "Deep Learning",
+   "year": "2021",
+   "work": "K",
+   "role": "Reference",
+   "note": "PDF p. 78. OIC432. Second reference in M.E. Communication Systems.",
+   "url": "https://cac.annauniv.edu/aidetails/afpg_2021_fu/FICE/M.E.%20Comm.%20Systems.pdf#page=78",
+   "country": "India"
+  },
+  {
+   "title": "Government College for Women, Guntur",
+   "venue": "Deep Learning",
+   "year": "2023",
+   "work": "D",
+   "role": "Reference",
+   "note": "PDF p. 22. DS308-7C. Second reference in B.Sc. Data Science, semester V. The first is Chollet’s separate book.",
+   "url": "https://mail.gcwguntur.ac.in/images/Data%20Science%20booklet.pdf#page=22",
+   "country": "India"
+  },
+  {
+   "title": "A K University",
+   "venue": "Neural Networks and Deep Learning",
+   "year": "2025",
+   "work": "K",
+   "role": "Reference",
+   "note": "PDF p. 77. Fourth reference in the M.Sc. syllabus.",
+   "url": "https://akuprakasam.ac.in/wp-content/uploads/2026/02/A-K-UNIVERSITY-M.Sc_.-Syllabus-2025-26.pdf#page=77",
+   "country": "India"
+  },
+  {
+   "title": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
+   "venue": "Introduction to Data Analytics",
+   "year": "2024",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 53. MBAE 508 E. First reference in the first-semester MBA syllabus effective June 2024.",
+   "url": "https://nmu.ac.in/Portals/5/Syllabi/MBA/2025-26%20M.B.A.%201st%20%26%202nd%20Semester%20Syllabus.pdf#page=53",
+   "country": "India"
+  },
+  {
+   "title": "Sikkim Manipal Institute of Technology",
+   "venue": "Data Science Laboratory",
+   "year": "2023",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 28. CD202A4. Third reference in the B.Tech. Data Science lab.",
+   "url": "https://www.smu.edu.in/smit/img/documents/coursedetail/cse/BTECH-CSE-DS-Syllabus-10-06-2024-Printcopy-2023-onwards-1.pdf#page=28",
+   "country": "India"
+  },
+  {
+   "title": "GIET University, Gunupur",
+   "venue": "Introduction to Data Science",
+   "year": "2023",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 11. First reference in the 2023–27 B.Tech. CSE (Data Science) syllabus.",
+   "url": "https://www.giet.edu/wp-content/uploads/2024/10/Syllabus-B.Tech-CSE-DS-1.pdf#page=11",
+   "country": "India"
+  },
+  {
+   "title": "K.L.N. College of Engineering",
+   "venue": "Neural Networks and Deep Learning",
+   "year": "2021",
+   "work": "K",
+   "role": "Reference",
+   "note": "PDF p. 159. Fourth reference in the Information Technology syllabus for 2021–22 admissions.",
+   "url": "https://klnce.edu/circular/2020-21/Academics/Admitted/2021_2022/5.IT-%202021-2025%20BATCH%20CURRICULUM%20%26%20SYLLABUS.pdf#page=159",
+   "country": "India"
+  },
+  {
+   "title": "Vivekanandha College of Engineering for Women",
+   "venue": "Foundations of Data Science",
+   "year": "2019",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 125. U19CT611. First reference in semester VI of Computer Science and Technology.",
+   "url": "https://vcenggw.ac.in/pdf/cst/syllabus/2019%20R%20curriculum.pdf#page=125",
+   "country": "India"
+  },
+  {
+   "title": "St. Xavier’s College, Kolkata",
+   "venue": "Foundations of Data Science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "PDF p. 1. MCMS 4315. First reading in the M.Sc. Computer Science syllabus.",
+   "url": "https://www.sxccal.edu/wp-content/uploads/2023/05/MCMS-4315.pdf#page=1",
+   "country": "India"
+  },
+  {
+   "title": "Chhatrapati Shivaji Maharaj University",
+   "venue": "Introduction to Data Science",
+   "year": "2025",
+   "work": "S",
+   "role": "Reading list",
+   "note": "PDF p. 14. CSEM1060. The MCA syllabus lists this first in a combined text and reference section.",
+   "url": "https://csmu.ac.in/wp-content/uploads/2025/07/MCA_Data_Science_Syllabus_2025-26.pdf#page=14",
+   "country": "India"
+  },
+  {
+   "title": "Teegala Krishna Reddy Engineering College",
+   "venue": "Data Science",
+   "year": "2020",
+   "work": "S",
+   "role": "Reading list",
+   "note": "Printed p. 88. 20AI6PC14. First item in a combined textbook and reference list.",
+   "url": "https://tkrec.ac.in/wp-content/uploads/2023/11/AIML-R20-Book-01112023.pdf",
+   "country": "India"
+  },
+  {
+   "title": "Andhra University",
+   "venue": "B.Sc. Data Science · Semester V",
+   "year": "",
+   "work": "S",
+   "role": "Reading list",
+   "note": "Page 57 of the major syllabus includes the 2016 Packt book. The listing uses the variant subtitle “IoT and Data Science”.",
+   "url": "https://www.andhrauniversity.edu.in/syllabus/ug/37%20DATA%20SCIENCE%20%28B.Sc.%29%20MAJOR.pdf#page=57",
+   "country": "India"
+  },
+  {
+   "title": "NRI Institute of Technology",
+   "venue": "Data Science · B.Tech. Computer Science and Engineering",
+   "year": "",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Page 28 lists the book first under Textbooks in the NRIA18 curriculum.",
+   "url": "https://nriit.edu.in/files/CSE-IV-YEAR-Syl.pdf#page=28",
+   "country": "India"
+  },
+  {
+   "title": "Matoshri College of Engineering and Research Centre",
+   "venue": "Data Science · M.Tech. 24P1104-A",
+   "year": "2024–25",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Page 20 lists the book first under Textbooks.",
+   "url": "https://engg.matoshri.edu.in/assets/pdf/computer/syllabus/ME/MCERC_MTech_Data_Science_Syllabus_2024_25.pdf#page=20",
+   "country": "India"
+  },
+  {
+   "title": "IPS Academy, Institute of Engineering & Science",
+   "venue": "Introduction to Data Science · PSCC-MCS101",
+   "year": "",
+   "work": "S",
+   "role": "Reading list",
+   "note": "Page 3 lists the 2016 Packt book first in a combined textbook and reference list for the M.E. Data Science program.",
+   "url": "https://ies.ipsacademy.org/wp-content/uploads/2016/12/ME-CSE-DS-I-SEM-SCHEME-SYLLABUS-New.pdf#page=3",
+   "country": "India"
+  },
+  {
+   "title": "Prestige Institute of Management and Research, Gwalior",
+   "venue": "Data Science Using Python · BCA 703",
+   "year": "2022–26",
+   "work": "S",
+   "role": "Recommended text",
+   "note": "Page 70 names the 2016 Packt book first under Suggested Text Books.",
+   "url": "https://prestigegwl.org/pdf2/Syllabus_2022-26.pdf#page=70",
+   "country": "India"
+  }
+ ],
+ "international": [
+  {
+   "title": "University of Basrah",
+   "venue": "Data Science · CSITCIS402",
+   "year": "2023",
+   "work": "S",
+   "role": "Required textbook",
+   "note": "Page 13 lists the book first under Required Texts, using a shortened subtitle, “IoT and Data Science.”",
+   "url": "https://cloud.uobasrah.edu.iq/uploads/2023/09/14/49694.pdf#page=13",
+   "country": "Iraq"
+  },
+  {
+   "title": "Al-Azhar University–Gaza",
+   "venue": "Data Science · ITSE5306",
+   "year": "",
+   "work": "S",
+   "role": "Essential book",
+   "note": "Page 3 lists the 2016 Packt title under Essential books, with the shortened subtitle “IoT and Data Science.”",
+   "url": "https://gate.alazhar.edu.ps/empcv/desc_rpt.aspx?vcou=ITSE5306#page=3",
+   "country": "Palestine"
+  },
+  {
+   "title": "University of Warwick",
+   "venue": "Artificial Intelligence & Deep Learning · WM9B7-15",
+   "year": "2025–26",
+   "work": "D",
+   "role": "Indicative reading",
+   "note": "Page 3 of the postgraduate module singles out pages 243–285 of the Ketkar and Moolayil edition.",
+   "url": "https://courses.warwick.ac.uk/modules/2025/WM9B7-15.pdf#page=3",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Universidad Politécnica de Madrid",
+   "venue": "Modelización · 105000129",
+   "year": "2025–26",
+   "work": "D",
+   "role": "Course bibliography",
+   "note": "Page 18 links the second edition to digital image classification in the Mathematics and Computer Science degree.",
+   "url": "https://www.upm.es/comun_gauss/publico/guias/2025-26/2S/GA_10ML_105000129_2S_2025-26.pdf#page=18",
+   "country": "Spain"
+  },
+  {
+   "title": "Instituto Politécnico Nacional",
+   "venue": "Neural Networks and Deep Learning",
+   "year": "2022",
+   "work": "K",
+   "role": "Supplementary reading",
+   "note": "Page 6 marks the book as category C in the sixth-semester AI engineering bibliography. The syllabus took effect in August 2022.",
+   "url": "https://www.escom.ipn.mx/docs/oferta/uaIIA2020/redesNeuronalesAprendizajeProfundo_IIA2020.pdf#page=6",
+   "country": "Mexico"
+  },
+  {
+   "title": "University of Rijeka",
+   "venue": "Digital Humanities · Cultural Studies MA",
+   "year": "2020–21",
+   "work": "K",
+   "role": "Supplementary reading",
+   "note": "The graduate curriculum lists Moolayil under Dopunska literatura for the course on data retrieval and cultural knowledge bases. PDF page 129.",
+   "url": "https://arhiva.ffri.uniri.hr/files/studijskiprogrami/2020-2021/KULT-program_dipl-2020_2021.pdf#page=129",
+   "country": "Croatia"
+  },
+  {
+   "title": "Bucharest University of Economic Studies",
+   "venue": "Artificial Neural Networks · 22.0291IF1.1-0003",
+   "year": "2022–23",
+   "work": "D",
+   "role": "Course bibliography",
+   "note": "Page 51 of the Applied Statistics and Data Science syllabi lists the second edition alongside practical PyTorch exercises.",
+   "url": "https://csie.ase.ro/wp-content/uploads/2024/07/ADA_syllabuses.pdf#page=51",
+   "country": "Romania"
+  },
+  {
+   "title": "Universidad Nacional de Entre Ríos",
+   "venue": "Image Recognition with Machine Learning",
+   "year": "",
+   "work": "K",
+   "role": "Course bibliography",
+   "note": "Page 3 of the engineering doctorate’s 30-hour elective lists Moolayil in its bibliography.",
+   "url": "https://www.doctoradoingenieria.uner.edu.ar/archivos/cursos/formulario_cursos_diuner_deep-learning-unmdp-para%20di.pdf#page=3",
+   "country": "Argentina"
+  },
+  {
+   "title": "Universitat Oberta de Catalunya",
+   "venue": "Data Types and Life Cycle · M2.851",
+   "year": "2018–19",
+   "work": "S",
+   "role": "Supplementary reading",
+   "note": "The 2017 course listed the book as support material. The 2018 plan lists it under Bibliografía y fuentes de información as supplementary reading.",
+   "url": "https://cv.uoc.edu/tren/trenacc/web/GAT_EXP.PLANDOCENTE?any_academico=20181&cache=S&cod_asignatura=M2.851&idioma=CAS&pagina=PD_PREV_SECRE",
+   "country": "Spain"
+  },
+  {
+   "title": "University of Crete",
+   "venue": "Human-Computer Interaction Confluence · CS-569",
+   "year": "",
+   "work": "S",
+   "role": "Course bibliography",
+   "note": "Entry 5 in the Computer Science department’s course bibliography.",
+   "url": "https://www.csd.uoc.gr/~hy569/en/bibliography.php",
+   "country": "Greece"
+  },
+  {
+   "title": "Technische Hochschule Ostwestfalen-Lippe",
+   "venue": "Environmental Data Collection · 8812 / EUM",
+   "year": "2024",
+   "work": "S",
+   "role": "Module reading",
+   "note": "The environmental engineering handbook lists the book first in the literature for Erfassen von Umweltdaten, page 105.",
+   "url": "https://www.th-owl.de/files/webs/bu/download/Bauen_und_Umwelt/Umwelt/Unterlagen_Studium/th-owl_Modulhandbuch_UW_2024.pdf#page=105",
+   "country": "Germany"
+  },
+  {
+   "title": "Technische Hochschule Ostwestfalen-Lippe",
+   "venue": "Agriculture for Computer Scientists",
+   "year": "2026",
+   "work": "S",
+   "role": "Module reading",
+   "note": "The Applied Computer Science handbook lists the book under Literatur for Aufbaukurs Agrar für InformatikerInnen on page 11.",
+   "url": "https://www.th-owl.de/files/webs/iat/download/pdf/Studiengaenge/Modulhandbuch/Modulhandbuch_IAT_Ba-AI.pdf#page=11",
+   "country": "Germany"
+  },
+  {
+   "title": "Technische Hochschule Ostwestfalen-Lippe",
+   "venue": "Fundamentals of Agricultural Technology",
+   "year": "2026",
+   "work": "S",
+   "role": "Module reading",
+   "note": "See Grundlagen Landtechnik in the Applied Computer Science handbook, page 44, under Literatur.",
+   "url": "https://www.th-owl.de/files/webs/iat/download/pdf/Studiengaenge/Modulhandbuch/Modulhandbuch_IAT_Ba-AI.pdf#page=44",
+   "country": "Germany"
+  },
+  {
+   "title": "University of Łódź",
+   "venue": "Natural Language Processing · Artificial Neural Networks",
+   "year": "2022–23",
+   "work": "K",
+   "role": "Lecture bibliography",
+   "note": "Instructor Piotr Fulmański cites the book on slide 40 of lecture 8. This documents teaching use by the instructor.",
+   "url": "https://fulmanski.pl/zajecia/nlp/zajecia_20222023/lecture_08_artificial_neural_networks.pdf#page=40",
+   "country": "Poland"
+  },
+  {
+   "title": "Universidad Nacional de Cuyo",
+   "venue": "Industrial Data Analytics for Decision Making",
+   "year": "2020",
+   "work": "S",
+   "role": "Course bibliography",
+   "note": "Faculty of Engineering resolution 120/2020 authorizes this Industrial Engineering doctorate course. See annex I, section 11, page 6.",
+   "url": "https://digesto.ingenieria.uncuyo.edu.ar/view/attachment/regulation/file/10434#page=6",
+   "country": "Argentina"
+  },
+  {
+   "title": "Instituto Politécnico de Setúbal",
+   "venue": "Data Analysis for Management II · 01102410",
+   "year": "2026",
+   "work": "R",
+   "role": "Course bibliography",
+   "note": "The Barreiro School of Technology’s Distribution and Logistics Management degree lists Ramasubramanian and Moolayil in the five-credit course bibliography.",
+   "url": "https://estbarreiro.unips.pt/disciplina-detalhes/?anoletivo=2026&cursoid=513&idUC=16563",
+   "country": "Portugal"
+  }
+ ],
+ "applications": [
+  {
+   "title": "Enhancing high-school dropout identification: a collaborative approach integrating human and machine insights",
+   "venue": "Discover Education",
+   "year": "2024",
+   "work": "K",
+   "domain": "Education",
+   "role": "Methodology",
+   "note": "Section 3.4.2 cites the introductory Keras chapter (ref. 36) for adding dropout to a six-layer sequential classifier to prevent overfitting.",
+   "url": "https://link.springer.com/article/10.1007/s44217-024-00209-4"
+  },
+  {
+   "title": "Uso de machine learning na previsão de saúde fetal",
+   "venue": "Faculdade de Tecnologia de São Paulo",
+   "year": "2022",
+   "work": "S",
+   "domain": "Maternal health",
+   "role": "Technical background",
+   "note": "Section 2.2 (PDF p. 20) cites page 208 of Smarter Decisions twice to explain random feature selection and why it can make a forest more stable than a single decision tree.",
+   "url": "https://ric.cps.sp.gov.br/bitstream/123456789/12451/1/ads_2022_2_tiagodesouzacoviello_usodemachinelearning.pdf#page=20"
+  },
+  {
+   "title": "Classification of elderly pain severity from automated video clip facial action unit analysis: A study from a Thai data repository",
+   "venue": "Frontiers in Artificial Intelligence",
+   "year": "2022",
+   "work": "R",
+   "domain": "Clinical AI",
+   "role": "Data preparation",
+   "note": "On PDF page 4, the authors cite the book for one-hot encoding of pain severity categories before training their facial analysis model.",
+   "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2022.942248/full"
+  },
+  {
+   "title": "Physics-informed neural network calibration and application for urban cooling",
+   "venue": "Sustainable Cities and Society",
+   "year": "2026",
+   "work": "D",
+   "domain": "Urban climate",
+   "role": "Implementation",
+   "note": "The model implementation paragraph cites the PyTorch chapter. The researchers explain how automatic differentiation lets them calculate heat equation residuals during training.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2210670726004129"
+  },
+  {
+   "title": "Untangling Classification Methods for Melanoma Skin Cancer",
+   "venue": "Frontiers in Big Data",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "domain": "Dermatology",
+   "role": "Technical background",
+   "note": "The introduction and section 2 cite the guide alongside other sources when discussing how trained models classify skin images and comparing approaches to medical image classification.",
+   "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.848614/full"
+  },
+  {
+   "title": "The use of deep neural networks for developing generic pavement rutting predictive models",
+   "venue": "International Journal of Pavement Engineering",
+   "year": "2022",
+   "work": "K",
+   "domain": "Civil engineering",
+   "role": "Methodology",
+   "note": "PDF page 8 cites the book under both “Feature scaling” and “Hyperparameter tuning”. The researchers tested two scaling methods and selected standardisation for their pavement model.",
+   "url": "https://scholarworks.aub.edu.lb/bitstream/handle/10938/27020/2022-5786.pdf?isAllowed=y&sequence=1#page=8"
+  },
+  {
+   "title": "Multimodal surface wave inversion with automatic differentiation",
+   "venue": "Geophysical Journal International",
+   "year": "2024",
+   "work": "D",
+   "domain": "Geophysics",
+   "role": "Methodology",
+   "note": "The discussion of automatic differentiation and backpropagation cites the chapter on pages 133–145. The researchers use computational graphs for seismic inversion.",
+   "url": "https://academic.oup.com/gji/article/238/1/290/7659841"
+  },
+  {
+   "title": "Development of machine learning models for predicting the deposition of sulfide scales in oil production wells",
+   "venue": "Journal of King Saud University – Engineering Sciences",
+   "year": "2025",
+   "work": "K",
+   "domain": "Petroleum engineering",
+   "role": "Model validation",
+   "note": "Under “Models’ Verification and Evaluation”, the authors cite Moolayil and three other sources for reserving 20% of well data for testing. Section 5 also cites the book for Python implementation.",
+   "url": "https://link.springer.com/article/10.1007/s44444-025-00045-3"
+  },
+  {
+   "title": "Reliability-Oriented Spatiotemporal Machine Learning for High-Impact Power Outage Event Prediction",
+   "venue": "Mansoura Engineering Journal",
+   "year": "2026",
+   "work": "R",
+   "domain": "Power systems",
+   "role": "Model evaluation",
+   "note": "Section 4.10.1 cites the book to introduce the confusion matrix in Figure 3, which separates correct outage predictions from false alarms and missed events.",
+   "url": "https://mej.researchcommons.org/cgi/viewcontent.cgi?article=3489&context=home#page=9"
+  },
+  {
+   "title": "Fusion inception and transformer network for continuous estimation of finger kinematics from surface electromyography",
+   "venue": "Frontiers in Neurorobotics",
+   "year": "2024",
+   "work": "D",
+   "domain": "Rehabilitation robotics",
+   "role": "Implementation",
+   "note": "In the comparison with earlier models, the researchers cite “Introduction to PyTorch” (ref. 18) when reporting that they implemented all models in PyTorch 2.0.",
+   "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2024.1305605/full"
+  },
+  {
+   "title": "Optimizing gene selection and module identification via ontology-based scoring and deep learning",
+   "venue": "Bioinformatics Advances",
+   "year": "2025",
+   "work": "D",
+   "domain": "Genomics",
+   "role": "Technical background",
+   "note": "Page 4 of the advance article cites the chapter on feed-forward networks to explain how hidden layers are stacked in the gene selection model.",
+   "url": "https://academic.oup.com/bioinformaticsadvances/article/5/1/vbaf034/8043206"
+  },
+  {
+   "title": "Development of a Multilayer Deep Neural Network Model for Predicting Hourly River Water Temperature From Meteorological Data",
+   "venue": "Frontiers in Environmental Science",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "domain": "Hydrology",
+   "role": "Technical background",
+   "note": "In “Machine Learning Algorithms Development”, footnote 1 links to the guide where the researchers introduce their comparison of deep networks with linear regression for water temperature prediction.",
+   "url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2021.738322/full"
+  },
+  {
+   "title": "Aboveground biomass estimates of tropical mangrove forest using Sentinel-1 SAR coherence data - The superiority of deep learning over a semi-empirical model",
+   "venue": "Computers & Geosciences",
+   "year": "2021",
+   "work": "K",
+   "domain": "Remote sensing",
+   "role": "Technical background",
+   "note": "In the discussion of deep networks for geospatial analysis, the authors cite the book to describe the multiple layers used to learn representations of satellite data.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0098300421000479"
+  },
+  {
+   "title": "Análisis e implementación de clustering en casos de dengue mediante algoritmo de aprendizaje no supervisado",
+   "venue": "Revista Colombiana de Tecnologías de Avanzada",
+   "year": "2024",
+   "work": "R",
+   "domain": "Public health",
+   "role": "Methodology",
+   "note": "PDF page 3 cites the book (ref. 12) in the discussion of selecting features and managing dimensionality for unsupervised clustering of dengue cases.",
+   "url": "https://dialnet.unirioja.es/descarga/articulo/9662618.pdf#page=3"
+  },
+  {
+   "title": "Automated segmentation and recognition of C. elegans whole-body cells",
+   "venue": "Bioinformatics",
+   "year": "2024",
+   "work": "D",
+   "domain": "Cell biology",
+   "role": "Implementation",
+   "note": "Section 3 cites Ketkar and Moolayil in the description of the PyTorch implementation of ASR_segmentation, which separates overlapping cells in microscopy images.",
+   "url": "https://academic.oup.com/bioinformatics/article/40/5/btae324/7679076"
+  },
+  {
+   "title": "Early Alzheimer’s disease classification via structure and feature-based graph attention network from multi-center data",
+   "venue": "Neural Networks",
+   "year": "2026",
+   "work": "D",
+   "domain": "Neuroimaging",
+   "role": "Implementation",
+   "note": "Under “Experimental setup”, the authors cite Ketkar and Moolayil when reporting that they implemented all models for early Alzheimer’s classification in PyTorch.",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S089360802501411X"
+  },
+  {
+   "title": "GLNet: global-local feature network for wheat leaf disease image classification",
+   "venue": "Frontiers in Plant Science",
+   "year": "2024",
+   "work": "D",
+   "domain": "Crop health",
+   "role": "Technical background",
+   "note": "In the introduction, the authors cite Ketkar and Moolayil (ref. 13) to explain how successive convolutional layers extract image features for identifying leaf diseases.",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1471705/full"
+  },
+  {
+   "title": "Evaluating the likelihood of slope failure in ageing earthworks using Bayesian updating",
+   "venue": "Infrastructure Asset Management",
+   "year": "2023",
+   "work": "R",
+   "domain": "Geotechnical engineering",
+   "role": "Model evaluation",
+   "note": "Immediately before Table 1, the study cites the book when discussing how to estimate model performance without bias from the selected slope case histories.",
+   "url": "https://www.sciencedirect.com/org/science/article/pii/S2053025023000155"
+  },
+  {
+   "title": "Dynamic Gaussian Graph Operator: Learning parametric partial differential equations in arbitrary discrete mechanics problems",
+   "venue": "Engineering Applications of Artificial Intelligence",
+   "year": "2025",
+   "work": "D",
+   "domain": "Computational mechanics",
+   "role": "Technical background",
+   "note": "In the comparison of physics-informed and data-driven methods, the authors cite the book to explain how automatic differentiation reconstructs higher-order derivatives.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0952197625004051"
+  },
+  {
+   "title": "Intelligent grading system for mangosteen based on faster-FRNet: Enhancing accuracy and efficiency in post-harvest quality control",
+   "venue": "Journal of Food Composition and Analysis",
+   "year": "2025",
+   "work": "D",
+   "domain": "Food quality",
+   "role": "Technical background",
+   "note": "The discussion of agricultural grading cites Ketkar and Moolayil alongside two other sources on using automated image analysis to reduce manual work and subjective judgements.",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S088915752500208X"
+  },
+  {
+   "title": "Portuguese translation of a model-fit figure in a doctoral dissertation",
+   "venue": "Universidade Federal do Ceará",
+   "year": "2022",
+   "work": "R",
+   "role": "Translated figure",
+   "note": "Figure 16 (printed p. 48, PDF p. 50) credits Ramasubramanian and Moolayil (2019) as the source for the Portuguese figure on underfitting, overfitting and good fit. The bibliography identifies Applied Supervised Learning with R.",
+   "url": "https://repositorio.ufc.br/bitstream/riufc/65228/3/2022_tese_rhfmurta.pdf#page=50",
+   "proof": "https://repositorio.ufc.br/bitstream/riufc/65228/3/2022_tese_rhfmurta.pdf#page=86",
+   "country": "Brazil"
+  }
+ ],
+ "theses": [
+  {
+   "title": "Object Detection Networks at the Edge: Hardware Optimization and Intelligent Transportation Systems Applications",
+   "venue": "University of Saskatchewan",
+   "year": "2021",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Juan Fernando Yépez Rodríguez · PDF p. 178. Reference 128 cites the introductory chapter.",
+   "url": "https://harvest.usask.ca/server/api/core/bitstreams/00e0ace9-2e54-4bea-8261-e6d2754a14ed/content#page=178",
+   "country": "Canada"
+  },
+  {
+   "title": "Evaluation of Hydrogen Embrittlement Effect on Mechanical Strength of Modern Martensitic High-Strength Steels – Experimental Analysis and Artificial Neural Network-based Prediction",
+   "venue": "Aalto University",
+   "year": "2024",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Eric Agbemon Komla Fangnon · PDF p. 95. Reference 135 cites the introductory chapter.",
+   "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/e552d470-6565-486f-ba06-1affd6c475bb/content#page=95",
+   "country": "Finland"
+  },
+  {
+   "title": "Developing a predictive model using Twitter dataset for recruiting job-fit candidates in higher education institutions",
+   "venue": "University of KwaZulu-Natal",
+   "year": "2022",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Junior Vela Vela · PDF p. 194. The bibliography lists the 2019 Apress book.",
+   "url": "https://researchspace.ukzn.ac.za/bitstream/10413/22277/1/Vela_Vela_Junior_2022.pdf#page=194",
+   "country": "South Africa"
+  },
+  {
+   "title": "Potential Target Audience of Misinformation on Social Media: Credulous Users",
+   "venue": "Gran Sasso Science Institute",
+   "year": "2020",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Alessandro Balestrucci · PDF p. 169. Reference 117 lists the full title.",
+   "url": "https://iris.gssi.it/retrieve/dfe4cef7-1ddf-ea31-e053-6605fe0a48e4/2020_PhDThesis_Balestrucci.pdf#page=169",
+   "country": "Italy"
+  },
+  {
+   "title": "Quality of Service Compliance Verification Using Federated Learning Empowered by Blockchain",
+   "venue": "Universidade Federal do Espírito Santo",
+   "year": "2025",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "João Paulo de Brito Gonçalves · PDF p. 129. The bibliography points to a citation of the introductory chapter on page 135.",
+   "url": "https://repositorio.ifes.edu.br/xmlui/bitstream/handle/123456789/6495/thesisJoaoPaulo-final_assinado_assinado.pdf?isAllowed=y&sequence=1#page=129",
+   "country": "Brazil"
+  },
+  {
+   "title": "Using and Improving Neurosymbolic AI for Biomedical Applications",
+   "venue": "University of Edinburgh",
+   "year": "2025",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Lauren Nicole DeLong · PDF p. 144. Reference 84 cites the chapter on convolutional neural networks.",
+   "url": "https://era.ed.ac.uk/bitstream/handle/1842/44127/DeLongLN_2025.pdf%3Fsequence%3D1%26isAllowed%3Dy#page=144",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Detection and Differentiation of Circulating Tumor Cells in Liquid Biopsy using Self-Supervised Learning and Human-in-the-Loop Methods",
+   "venue": "University of Hamburg",
+   "year": "2025",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Hümeyra Husseini-Wüsthoff · PDF p. 143. Two chapters appear in the bibliography, on convolutional and feed-forward networks. The cover is dated 2025 and the defense took place in 2026.",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143",
+   "country": "Germany"
+  },
+  {
+   "title": "Utilidad del machine learning para la predicción de la microinvasión del melanoma cutáneo",
+   "venue": "Universidad de Sevilla",
+   "year": "2023",
+   "work": "D",
+   "role": "Doctoral dissertation",
+   "note": "Juan Carlos Hernández Rodríguez · PDF p. 184. Reference 128 lists Introduction to PyTorch and its DOI.",
+   "url": "https://idus.us.es/bitstreams/769f9adc-4592-4e61-9f81-4c95cd632b9f/download#page=184",
+   "country": "Spain"
+  },
+  {
+   "title": "Previsão das propriedades mecânicas de vergalhões de aço utilizados na construção civil",
+   "venue": "Universidade Federal do Ceará",
+   "year": "2022",
+   "work": "R",
+   "role": "Doctoral dissertation",
+   "note": "Raphaella Hermont Fonseca Murta · PDF p. 86. The bibliography credits both authors for the book on supervised learning in R. Figure 16 (printed p. 48, PDF p. 50) credits Ramasubramanian and Moolayil (2019) as the source for the Portuguese figure on underfitting, overfitting and good fit. The bibliography identifies Applied Supervised Learning with R.",
+   "url": "https://repositorio.ufc.br/bitstream/riufc/65228/3/2022_tese_rhfmurta.pdf#page=86",
+   "country": "Brazil"
+  },
+  {
+   "title": "Facial Emotion Recognition by Hyper Parameter Tuning of Convolutional Neural Network Using Genetic Algorithm",
+   "venue": "Blekinge Institute of Technology",
+   "year": "2021",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Satyachandra Saurabh Bellamkonda · PDF p. 98. Reference 17 gives the book’s DOI.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1609087/FULLTEXT02#page=98",
+   "country": "Sweden"
+  },
+  {
+   "title": "Load Demand Forecasting: A Case Study for Greece",
+   "venue": "University of Gävle",
+   "year": "2019",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Sotirios-Ilias Tsivras · PDF p. 60. Reference 45 lists the 2019 Apress book.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1323972/FULLTEXT02.pdf#page=60",
+   "country": "Sweden"
+  },
+  {
+   "title": "Using machine learning to reveal doxorubicin induced cardiotoxicity pathways in cardiomyocytes",
+   "venue": "University of Skövde",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "John Baxter · PDF p. 53. The bibliography names Moolayil and the book.",
+   "url": "https://his.diva-portal.org/smash/get/diva2%3A1900893/FULLTEXT01.pdf#page=53",
+   "country": "Sweden"
+  },
+  {
+   "title": "Deep Learning-Based Risk Prediction of Atrial Fibrillation Using the 12-lead ECG",
+   "venue": "Uppsala University",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Theogene Habineza · PDF p. 66. Reference 49 lists the book.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1684444/FULLTEXT01.pdf#page=66",
+   "country": "Sweden"
+  },
+  {
+   "title": "Detection and Monitoring of Tailings Dam Surface Erosion Using UAV and Machine Learning",
+   "venue": "University of Nevada, Reno",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Florida Febriana Udam Nasategay · PDF p. 115. The bibliography includes An Introduction to Deep Learning and Keras.",
+   "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/bcf667d2-dfd3-4259-a0bd-155ecb28ce50/content#page=115",
+   "country": "United States"
+  },
+  {
+   "title": "Diagnosis of skin cancer using novel computer vision and deep learning techniques",
+   "venue": "University of Essex",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Sumit Kumar Singh · PDF p. 134. Reference 118 names the book and Apress.",
+   "url": "https://repository.essex.ac.uk/33026/1/Dissertation.pdf#page=134",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Modelling of Artificial Neural Networks with Integrated Photonics",
+   "venue": "Polytechnique Montréal",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Océane Destras · PDF p. 92. Reference 93 lists the book.",
+   "url": "https://publications.polymtl.ca/5553/1/2020_OceaneDestras.pdf#page=92",
+   "country": "Canada"
+  },
+  {
+   "title": "Forecasting the aggregated charging load of electric vehicles at different charging sites",
+   "venue": "TU Dortmund University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Tim Unterluggauer · PDF p. 149. Reference 109 lists the book. The project involved Tampere University.",
+   "url": "https://eldorado.tu-dortmund.de/server/api/core/bitstreams/778e6db6-523b-44ba-9640-d6c6edc9c5bf/content#page=149",
+   "country": "Germany"
+  },
+  {
+   "title": "Deep Learning Approach for Epileptic Seizure Detection",
+   "venue": "University of Oulu",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Niina Mäkinen · PDF p. 80. Reference 96 cites chapter 5 on tuning and deploying neural networks.",
+   "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/17014/nbnfioulu-202005282217.pdf?isAllowed=y&sequence=1#page=80",
+   "country": "Finland"
+  },
+  {
+   "title": "Residual neural network in the identification of rare diseases",
+   "venue": "Tampere University",
+   "year": "2021",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Rasmus Ryyppö · PDF p. 74. The bibliography credits Jojo Moolayil and uses the 2018 publication date.",
+   "url": "https://trepo.tuni.fi/bitstream/handle/10024/135609/Ryyppo%CC%88Rasmus.pdf?isAllowed=y&sequence=2#page=74",
+   "country": "Finland"
+  },
+  {
+   "title": "Interface Gráfica para Desenvolvimento de Redes Neuronais Convolucionais Probabilísticas",
+   "venue": "Universidade da Madeira",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Aníbal João Lopes Chaves · PDF p. 123. Reference 7 cites pages 1–16 of the introductory chapter.",
+   "url": "https://digituma.uma.pt/bitstream/10400.13/4887/1/Anibal_chaves.pdf#page=123",
+   "country": "Portugal"
+  },
+  {
+   "title": "Improving Solar Power Forecasting Through Advanced Feature Engineering",
+   "venue": "Universidade do Porto",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Rui Manuel Gonçalves do Couto · PDF p. 80. Reference 52 names Jojo Moolayil and the book.",
+   "url": "https://sigarra.up.pt/feup/pt/pub_geral.show_file?pi_doc_id=280251#page=80",
+   "country": "Portugal"
+  },
+  {
+   "title": "A data-driven approach to forecasting Bitcoin price using on-chain metrics",
+   "venue": "Ca’ Foscari University of Venice",
+   "year": "2025",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Vrabii Simion · PDF p. 86. Reference 14 lists the book. The thesis covers academic year 2024–25.",
+   "url": "https://unitesi.unive.it/bitstream/20.500.14247/26407/1/Master_Thesis%20VRABII%20SIMION%20and%20FASANO%20GIOVANNI.pdf#page=86",
+   "country": "Italy"
+  },
+  {
+   "title": "Determining Permeability Through Deep Neural Networks Trained with Lattice Boltzmann Data",
+   "venue": "Universidade Federal do Rio de Janeiro",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "João Ricardo Friggo e Barros · PDF p. 90. Reference 129 lists the book.",
+   "url": "https://w1files.solucaoatrio.net.br/atrio/ufrj-peq_upl/THESIS/10004372/24_04_2024_msc_joo_friggo_20240527141020653.pdf#page=90",
+   "country": "Brazil"
+  },
+  {
+   "title": "Otonom sürüş için derin öğrenme ile şerit tespiti",
+   "venue": "Marmara University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Osman Tahir Ekşi · PDF p. 79. Reference 73 lists the 2019 book.",
+   "url": "https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/3E/5f36727771c62.pdf#page=79",
+   "country": "Türkiye"
+  },
+  {
+   "title": "Gerçek zamanlı kaçak elektrik kullanımının derin öğrenme ile tespit edilmesi",
+   "venue": "İstanbul Kültür University",
+   "year": "2022",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Baran Bereket Yıldız · PDF p. 45. Reference 28 lists the book.",
+   "url": "https://openaccess.iku.edu.tr/bitstreams/7c0edb85-7343-4c3f-bd3b-de9161c396d8/download#page=45",
+   "country": "Türkiye"
+  },
+  {
+   "title": "Advanced PINN Integration with Multiple PINN Methods",
+   "venue": "KTH Royal Institute of Technology",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Hanseul Kang · PDF p. 62. The bibliography lists both authors and the book.",
+   "url": "https://kth.diva-portal.org/smash/get/diva2%3A1861338/FULLTEXT01.pdf#page=62",
+   "country": "Sweden"
+  },
+  {
+   "title": "Image Recognition for Material Classification: A Study Using Deep Learning to Optimize the Construction Waste Business",
+   "venue": "Uppsala University",
+   "year": "2025",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Olivia Högstedt Petersen and Klara Strömqvist · PDF p. 48. Reference 46 lists the second edition.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1967117/FULLTEXT01.pdf#page=48",
+   "country": "Sweden"
+  },
+  {
+   "title": "Accelerate Deployment and Enhance Robustness of Deep Learning-Based Optical Process Monitoring through Synthetic Image Data Generation: An Insight to Sensitivity",
+   "venue": "Technical University of Darmstadt",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Sascha Andreas Frederick Schönhof · PDF p. 73. Reference KM21 lists the second edition. The thesis was jointly supervised with Universitat Politècnica de Catalunya.",
+   "url": "https://upcommons.upc.edu/server/api/core/bitstreams/6902aaf1-13ed-4841-9747-5a6c2b824c06/content#page=73",
+   "country": "Germany"
+  },
+  {
+   "title": "Extension of fuel performance simulation tools for innovative materials: TRISO and metallic fuel",
+   "venue": "Politecnico di Milano",
+   "year": "2025",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Luca Farina · PDF p. 108. Reference 41 lists the 2021 Apress book.",
+   "url": "https://www.politesi.polimi.it/bitstream/10589/235425/3/2025_04_Farina_Tesi.pdf#page=108",
+   "country": "Italy"
+  },
+  {
+   "title": "Towards Predictive Maintenance using Long Short-Term Memory AutoEncoder and Streaming Explainability",
+   "venue": "Politecnico di Milano",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Michele Mercurio · PDF p. 121. Reference 43 cites Introduction to PyTorch. The cover gives academic year 2022–23.",
+   "url": "https://www.politesi.polimi.it/retrieve/4c924f79-df08-426e-8c03-0d581e8cfc46/2024_04_Mercurio_Tesi_01.pdf#page=121",
+   "country": "Italy"
+  },
+  {
+   "title": "Predicting Protein-Ligand Binding Affinity using Graph Neural Networks",
+   "venue": "Universidade de Lisboa",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Ana Sofia Silva Guerreiro · PDF p. 110. Reference 77 cites Introduction to PyTorch.",
+   "url": "https://fenix.tecnico.ulisboa.pt/downloadFile/2252194950677109/Tese_Sofia_Guerreiro_92620_final.pdf#page=110",
+   "country": "Portugal"
+  },
+  {
+   "title": "Reconhecimento de palavras em língua de sinais baseado em aprendizado profundo e descritores handcrafted de baixo custo",
+   "venue": "Universidade Estadual Paulista",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Álvaro Leandro Cavalcante Carneiro · PDF p. 152. The bibliography lists Introduction to PyTorch.",
+   "url": "https://repositorio.unesp.br/server/api/core/bitstreams/fcc499b5-93e9-4600-a671-70c8c009a268/content#page=152",
+   "country": "Brazil"
+  },
+  {
+   "title": "Classificação de eventos em imagens de dutos rígidos submarinos utilizando visão computacional e aprendizado profundo",
+   "venue": "Instituto Federal do Espírito Santo",
+   "year": "2023",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Afonso Brizon Portugal · PDF p. 50. The bibliography names Ketkar and Moolayil for the 2021 book.",
+   "url": "https://repositorio.ifes.edu.br/server/api/core/bitstreams/43d80801-ec94-4d83-b535-508d9a0e9202/content#page=50",
+   "country": "Brazil"
+  },
+  {
+   "title": "Estimativa Volumétrica de Resíduos Sólidos Urbanos em Imagem de Visualização Única",
+   "venue": "Universidade Federal do Pará",
+   "year": "2024",
+   "work": "D",
+   "role": "Master’s thesis",
+   "note": "Julio Leite Azancort Neto · PDF p. 88. The bibliography identifies four citations of the convolutional networks chapter on pages 17, 18, 19 and 21.",
+   "url": "https://www.ppgee.propesp.ufpa.br/ARQUIVOS/dissertacoes/DM%2019_2024%20J%C3%BAlio%20Leite%20Azancort%20Neto.pdf#page=88",
+   "country": "Brazil"
+  },
+  {
+   "title": "Artificial Intelligence Strategic Roles: Perspectives from Customers, Firms, and Shareholders",
+   "venue": "National Tsing Hua University",
+   "year": "2021",
+   "work": "S",
+   "role": "Doctoral dissertation",
+   "note": "Thanh Tuan Nguyen’s doctoral bibliography lists the 2016 Packt book, shortening the subtitle by one word.",
+   "url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021050788600%22.&searchmode=basic",
+   "country": "Taiwan"
+  },
+  {
+   "title": "Detección de biomarcadores y clasificación de retinopatías asistida por técnicas de aprendizaje profundo",
+   "venue": "Universidad Autónoma de Baja California",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Paul Alexander Meza Zazueta · PDF page 114 lists the convolutional networks guide in this master’s thesis on retinal disease.",
+   "url": "https://repositorioinstitucional.uabc.mx/server/api/core/bitstreams/517c9130-f5ae-4ea3-88c2-cd1f5a100c60/content#page=114",
+   "country": "Mexico"
+  },
+  {
+   "title": "Comparison of Neural Network Architectures in Race Prediction: Predicting the Racing Outcomes of the 2021 Formula 1 Season",
+   "venue": "Tilburg University",
+   "year": "2022",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Kike Franssen’s master’s thesis links to the guide in its bibliography on PDF page 33.",
+   "url": "https://arno.uvt.nl/show.cgi?fid=160905#page=33",
+   "country": "Netherlands"
+  },
+  {
+   "title": "Timing Predictions in Vasaloppet Using Supervised Machine Learning",
+   "venue": "Uppsala University",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Master’s thesis",
+   "note": "Karl Ekström · PDF page 18 credits the article as the source for a neural network diagram.",
+   "url": "https://uu.diva-portal.org/smash/get/diva2%3A1390946/FULLTEXT01.pdf#page=18",
+   "country": "Sweden"
+  }
+ ],
+ "reviews": [
+  {
+   "title": "Mastering Machine Learning with Python in Six Steps: A Practical Implementation Guide to Predictive Data Analytics Using Python",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Manohar Swamynathan. PDF p. 2 lists Moolayil and p. 14 acknowledges his technical feedback. The 2019 second edition also credits him.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2866-1/1",
+   "secondUrl": "https://link.springer.com/content/pdf/bfm:978-1-4842-4947-5/1",
+   "secondYear": "2019",
+   "secondTitle": "Mastering Machine Learning with Python in Six Steps: A Practical Implementation Guide to Predictive Data Analytics Using Python"
+  },
+  {
+   "title": "Python Unit Test Automation: Practical Techniques for Python Developers and Testers",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Ashwin Pajankar. PDF p. 2 lists Moolayil alongside Unmesh Gundecha. The author thanks both reviewers on p. 12.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2677-3/1"
+  },
+  {
+   "title": "Business Analytics Using R: A Practical Approach",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Umesh R. Hodeghatta and Umesha Nayak. Credits on PDF p. 2 and reviewer biography on p. 16.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2514-1/1"
+  },
+  {
+   "title": "Deep Learning with Python: A Hands-on Introduction",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Nikhil Ketkar. First edition only. The reviewer biography on PDF p. 11 confirms the correct spelling of Moolayil, misspelled on p. 2. He coauthored the second edition.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2766-4/1"
+  },
+  {
+   "title": "Machine Learning Using R",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Karthik Ramasubramanian and Abhishek Singh. The first edition credits Jojo Moolayil on PDF p. 2 and profiles him on p. 18.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2334-5/1"
+  },
+  {
+   "title": "Machine Learning and Cognition in Enterprises: Business Intelligence Transformed",
+   "venue": "Apress",
+   "year": "2017",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Rohit Kumar. The credits on PDF p. 2 name Jojo John Moolayil as the technical reviewer.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-3069-5/1"
+  },
+  {
+   "title": "Build Android-Based Smart Applications: Using Rules Engines, NLP and Automation Frameworks",
+   "venue": "Apress",
+   "year": "2018",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Chinmoy Mukherjee. PDF p. 2 gives his full name and p. 9 includes a reviewer profile.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-3327-6/1"
+  },
+  {
+   "title": "Machine Learning for Decision Makers: Cognitive Computing Fundamentals for Better Decision Making",
+   "venue": "Apress",
+   "year": "2018",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Patanjali Kashyap. PDF p. 2 credits Jojo John Moolayil. The first edition appeared in January 2018 with a 2017 copyright.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2988-0/1"
+  },
+  {
+   "title": "Practical Machine Learning with Python: A Problem-Solver's Guide to Building Real-World Intelligent Systems",
+   "venue": "Apress",
+   "year": "2018",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Dipanjan Sarkar, Raghav Bali and Tushar Sharma. PDF p. 2 names Jojo Moolayil in the technical review credit.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-3207-1/1"
+  },
+  {
+   "title": "Applied Deep Learning: A Case-Based Approach to Understanding Deep Neural Networks",
+   "venue": "Apress",
+   "year": "2018",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Umberto Michelucci. The reviewer profile appears on PDF p. 11. On p. 13 Michelucci credits Moolayil with checking the code and explanations. The 2022 second edition also credits him.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-3790-8/1",
+   "secondUrl": "https://link.springer.com/content/pdf/bfm:978-1-4842-8020-1/1",
+   "secondYear": "2022",
+   "secondTitle": "Applied Deep Learning with TensorFlow 2: Learn to Implement Advanced Deep Learning Techniques with Python"
+  },
+  {
+   "title": "Introduction to Deep Learning Business Applications for Developers: From Conversational Bots in Customer Service to Medical Image Processing",
+   "venue": "Apress",
+   "year": "2018",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Armando Vieira and Bernardete Ribeiro. The technical reviewer profile on PDF p. 12 names Jojo Moolayil.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-3453-2/1"
+  },
+  {
+   "title": "Advanced Applied Deep Learning: Convolutional Neural Networks and Object Detection",
+   "venue": "Apress",
+   "year": "2019",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Umberto Michelucci. PDF p. 10 profiles Moolayil. On p. 11 Michelucci thanks him for reviewing and running the code.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-4976-5/1"
+  },
+  {
+   "title": "Practical Data Science with Python 3: Synthesizing Actionable Insights from Data",
+   "venue": "Apress",
+   "year": "2019",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Ervin Varga. The author thanks Moolayil for his review comments on PDF p. 12, following the reviewer profile on p. 11.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-4859-1/1"
+  },
+  {
+   "title": "Beginning Anomaly Detection Using Python-Based Deep Learning: With Keras and PyTorch",
+   "venue": "Apress",
+   "year": "2019",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Sridhar Alla and Suman Kalyan Adari. PDF p. 9 profiles Moolayil as one of the technical reviewers.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-5177-5/1"
+  },
+  {
+   "title": "Learn TensorFlow 2.0: Implement Machine Learning and Deep Learning Models with Python",
+   "venue": "Apress",
+   "year": "2020",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Pramod Singh and Avinash Manure. The technical reviewer profile on PDF p. 10 identifies Jojo Moolayil.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-5558-2/1"
+  },
+  {
+   "title": "Hands-on Scikit-Learn for Machine Learning Applications: Data Science Fundamentals with Python",
+   "venue": "Apress",
+   "year": "2020",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "David Paper. PDF p. 8 contains Moolayil’s technical reviewer profile.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-5373-1/1"
+  },
+  {
+   "title": "Building an Effective Data Science Practice: A Framework to Bootstrap and Manage a Successful Data Science Practice",
+   "venue": "Apress",
+   "year": "2022",
+   "work": "",
+   "role": "Technical reviewer",
+   "note": "Vineet Raina and Srinath Krishnamurthy. The authors credit Jojo John Moolayil with reviewing early drafts and suggesting improvements on PDF p. 18. His profile appears on p. 17.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-7419-4/1"
+  }
+ ],
+ "industry": [
+  {
+   "title": "SkyNet issue detection across three online services",
+   "venue": "ByteDance and The Hong Kong Polytechnic University",
+   "year": "2024",
+   "work": "R",
+   "role": "Production system",
+   "note": "In section 4.2, the authors cite reference 34 for hyperparameter tuning, including random search followed by grid search. Their data availability statement confirms that the first author’s company integrated SkyNet into its production issue tracker. The citation concerns the method, with no claim of direct code reuse.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-57259-3_8"
+  },
+  {
+   "title": "Laser settings for 3D printing with titanium powders",
+   "venue": "University of Waterloo and AP&C, Colibrium Additive (GE Aerospace)",
+   "year": "2024",
+   "work": "D",
+   "role": "Industry research",
+   "note": "A joint manufacturing study cites the chapter “Feed-Forward Neural Networks” as reference 26 when explaining how backpropagation reduces error during training. The study investigates laser powder bed fusion.",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "Deep Learning for Everyone",
+   "venue": "Pearson on O’Reilly Learning",
+   "year": "",
+   "work": "K",
+   "role": "Course recommendation",
+   "note": "The instructor lists Learn Keras under Recommended Follow-up for this beginner-to-intermediate live training course.",
+   "url": "https://www.oreilly.com/live-events/deep-learning-for-everyone/0636920274599/"
+  },
+  {
+   "title": "Advanced Machine Learning: How to Effectively Work with Imbalanced Data",
+   "venue": "Pearson on O’Reilly Learning",
+   "year": "",
+   "work": "K",
+   "role": "Course recommendation",
+   "note": "The live event page recommends the book as follow-up reading after training on imbalanced datasets and cost-sensitive classification.",
+   "url": "https://www.oreilly.com/live-events/advanced-machine-learning-how-to-effectively-work-with-imbalanced-data/0636920388593/"
+  },
+  {
+   "title": "Deep Learning: Overview and Basics",
+   "venue": "Argonne National Laboratory · ATPESC",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Training slides",
+   "note": "Kyle Gerard Felker links to the guide in slides 31–34 of the Argonne Training Program on Extreme-Scale Computing, alongside diagrams explaining neural network architecture.",
+   "url": "https://wordpress.cels.anl.gov/atpesc/wp-content/uploads/sites/96/2020/08/ATPESC-2020-Track-8-Talk-1-Felker-IntrotoDeepLearning-1.pdf#page=31"
+  },
+  {
+   "title": "OTC Hearing Aids: Is Innovation Leaving the Rule Behind?",
+   "venue": "audioXpress",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Trade publication",
+   "note": "Figure 4 cites the guide as reference 7 for its illustration of a deep neural network with multiple hidden layers.",
+   "url": "https://audioxpress.com/article/otc-hearing-aids-is-innovation-leaving-the-rule-behind"
+  },
+  {
+   "title": "Deep Neural Networks in Hearing Devices",
+   "venue": "The Hearing Review",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Trade publication",
+   "note": "Lars Bramsløw and Douglas L. Beck cite the guide by name in their introduction to AI for hearing care professionals. See reference 1.",
+   "url": "https://hearingreview.com/hearing-products/hearing-aids/deep-neural-networks"
+  },
+  {
+   "title": "Machine learning as a service with AWS SageMaker",
+   "venue": "Dhyey Joshi on Medium",
+   "year": "2023",
+   "work": "Why Do We Need AWS SageMaker?",
+   "role": "Tutorial",
+   "note": "Joshi credits Moolayil for the illustration accompanying the explanation of separate infrastructure needs for building, training and deploying models. This is an independent tutorial.",
+   "url": "https://dhyey-joshi12.medium.com/mlaas-ml-as-a-service-using-aws-sagemaker-to-solve-machine-learning-ai-problems-1210ecb7d568"
+  },
+  {
+   "title": "Advancing Air Mobility in Illinois",
+   "venue": "Illinois Center for Transportation · Northwestern University",
+   "year": "2024",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Technical report",
+   "note": "The bibliography on PDF page 143 of transportation report FHWA-ICT-24-006 links to the neural networks guide. This establishes a reference only.",
+   "url": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=143"
+  },
+  {
+   "title": "Using Artificial Intelligence Algorithms to Detect Vertebral Fractures",
+   "venue": "SpineUniverse",
+   "year": "2021",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Trade publication",
+   "note": "Kristen Lovell’s article for spine specialists lists the guide as reference 1 on page 5 of the archived PDF. Jun S. Kim, MD, reviewed the article.",
+   "url": "https://www.drjunkim.com/wp-content/uploads/2021/05/Using-Artificial-Intelligence-Algorithms-to-Detect-Vertebral-Fractures.pdf#page=5"
+  },
+  {
+   "title": "A Chinese-language learning guide to AI frameworks",
+   "venue": "AI-awesome · fltenwall",
+   "year": "",
+   "work": "K",
+   "role": "Community reading list",
+   "note": "The AI frameworks section of this public GitHub reading list names the Chinese translation and Jojo Moolayil alongside other Keras resources.",
+   "url": "https://github.com/fltenwall/AI-awesome",
+   "country": ""
+  }
+ ],
+ "holdings": [
+  {
+   "title": "Hanoi University of Industry",
+   "venue": "University Library",
+   "year": "",
+   "work": "K",
+   "role": "Print",
+   "note": "Two print copies, one in reading room 3A and one for lending. Barcodes 071200019 and 161200150.",
+   "url": "https://lib.haui.edu.vn/Opac80/Detail.aspx?f=ddc&id=29576&v=006.31",
+   "country": "Vietnam"
+  },
+  {
+   "title": "Tohoku University",
+   "venue": "Research Institute of Electrical Communication Library",
+   "year": "",
+   "work": "D",
+   "role": "Print",
+   "note": "Japan’s CiNii catalog identifies the second edition as a paperback held under 06210000678.",
+   "url": "https://ci.nii.ac.jp/ncid/BC11994402",
+   "country": "Japan"
+  },
+  {
+   "title": "Indian Institute of Management Ahmedabad",
+   "venue": "Vikram Sarabhai Library",
+   "year": "2017",
+   "work": "S",
+   "role": "Print",
+   "note": "May 15–21 new arrivals, page 8, item 23. Call number 004.678 M6S6, accession 194393, with a hold option.",
+   "url": "https://library.iima.ac.in/public/newarrival/books/15_05_2017_b.pdf#page=8",
+   "country": "India"
+  },
+  {
+   "title": "Zhejiang University",
+   "venue": "University Library",
+   "year": "2020",
+   "work": "K",
+   "role": "Print",
+   "note": "The Chinese edition Keras深度神经网络 appears in the October 14 list with shelf mark TP183/CM8 and copy counts.",
+   "url": "https://libdb.zju.edu.cn/s/libai/book/index/1444/20/2020/ING1NDVI83DQ6XRVSU82UUV78D8KMVM6FSRSTYBF4P6CYGFIER-29422",
+   "country": "China"
+  },
+  {
+   "title": "Telkom University",
+   "venue": "Open Library",
+   "year": "",
+   "work": "D",
+   "role": "Digital holding",
+   "note": "Record 173014 lists a single PDF copy of the second edition, ISBN 9781484253649.",
+   "url": "https://openlibrary.telkomuniversity.ac.id/pustaka/173014/deep-learning-with-python-learn-best-practices-of-deep-learning-models-with-pytorch-second-edition-.html",
+   "country": "Indonesia"
+  },
+  {
+   "title": "Knowledge University",
+   "venue": "University E-Library",
+   "year": "",
+   "work": "D",
+   "role": "Digital holding",
+   "note": "Accession CS023 in Computer & IT identifies the 2021 second edition as electronic and available.",
+   "url": "https://knu.edu.iq/book_detail?bookId=3017",
+   "country": "Iraq"
+  },
+  {
+   "title": "Universidad de Manizales",
+   "venue": "Biblioteca Universidad de Manizales",
+   "year": "",
+   "work": "K",
+   "role": "Digital holding",
+   "note": "Record 102982 describes SpringerLink access to the whole book or individual chapters in PDF, HTML and ePub.",
+   "url": "https://biblioteca.umanizales.edu.co/ils/opac_css/index.php?id=102982&lvl=notice_display",
+   "country": "Colombia"
+  },
+  {
+   "title": "Chaitanya Bharathi Institute of Technology",
+   "venue": "Packt database",
+   "year": "2024",
+   "work": "S",
+   "role": "Subscription",
+   "note": "The library’s subscribed e-book list identifies the title on page 153, row 5019, ISBN 9781785886485.",
+   "url": "https://www.library.cbit.ac.in/2024-CBIT-PACKT%20E.Books%20List.pdf#page=153",
+   "country": "India"
+  },
+  {
+   "title": "Chaitanya Bharathi Institute of Technology",
+   "venue": "Packt database",
+   "year": "2024",
+   "work": "R",
+   "role": "Subscription",
+   "note": "Subscribed e-books, page 9, row 273, ISBN 9781838557164.",
+   "url": "https://www.library.cbit.ac.in/2024-CBIT-PACKT%20E.Books%20List.pdf#page=9",
+   "country": "India"
+  },
+  {
+   "title": "University of Nevada, Las Vegas",
+   "venue": "University Libraries",
+   "year": "2021",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "The November new books list classifies this 2019 Packt book as an online resource under Q325.",
+   "url": "https://www.library.unlv.edu/collections/new-books/index.php?catid=54&yrmonth=202111",
+   "country": "United States"
+  },
+  {
+   "title": "Texas Tech University Health Sciences Center",
+   "venue": "Libraries · ProQuest",
+   "year": "2021",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "December’s ProQuest additions list includes this title under Ramasubramanian in the A–B section.",
+   "url": "https://ttuhsc.libguides.com/c.php?g=802486&p=8086053",
+   "country": "United States"
+  },
+  {
+   "title": "International Institute of Information Technology Hyderabad",
+   "venue": "EBSCO ITCore",
+   "year": "2024",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "Title list, page 80, entry EB1146. The database identifier is 2156663.",
+   "url": "https://cdn.iiit.ac.in/cdn/library.iiit.ac.in/EBSCO-eBooks-ITCore-Collection-Title-List%20ad%20urls%2023102024.pdf#page=80",
+   "country": "India"
+  },
+  {
+   "title": "Indian Institute of Management Bangalore",
+   "venue": "Library · Packt e-books",
+   "year": "",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "The publisher guide lists both authors under Machine Learning and gives ISBN 9781838557164.",
+   "url": "https://library.iimb.ac.in/ebpw/pkt-list",
+   "country": "India"
+  },
+  {
+   "title": "Indian Institute of Management Kozhikode",
+   "venue": "Library & Information Centre",
+   "year": "",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "The e-book collection identifies both authors, 502 pages and ISBN 9781838557164.",
+   "url": "https://library.iimk.ac.in/eb-collections/4?page=9",
+   "country": "India"
+  },
+  {
+   "title": "University of Delhi",
+   "venue": "Delhi University Library System",
+   "year": "",
+   "work": "K",
+   "role": "E-book listing",
+   "note": "The e-Books Gateway lists the Springer title with ISBN 9781484242407. Search by ISBN if page numbering changes.",
+   "url": "https://eb.du.ac.in/web/book-details/index?page=9934&sort=-title_of_book",
+   "country": "India"
+  },
+  {
+   "title": "Cambridge Institute of Technology",
+   "venue": "Packt e-books",
+   "year": "2025–26",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "The collection list on page 5 identifies the book as item 321, Packt product 426487.",
+   "url": "https://engg.cambridge.edu.in/wp-content/uploads/2025/12/2025-26-Packt-7246-e-Books.pdf#page=5",
+   "country": "India"
+  },
+  {
+   "title": "Cambridge Institute of Technology",
+   "venue": "Packt e-books",
+   "year": "2025–26",
+   "work": "S",
+   "role": "E-book listing",
+   "note": "Item 6729 lists the shortened title and the date July 29, 2016.",
+   "url": "https://engg.cambridge.edu.in/wp-content/uploads/2025/12/2025-26-Packt-7246-e-Books.pdf",
+   "country": "India"
+  },
+  {
+   "title": "Servicio Nacional de Aprendizaje",
+   "venue": "IRIS · EBSCO Discovery Service",
+   "year": "",
+   "work": "S",
+   "role": "E-book listing",
+   "note": "Colombia’s national training service catalog offers PDF and ePub links for record 1295341. Access may require authentication.",
+   "url": "https://iris.sena.edu.co/EdsRecord/e000xww,1295341",
+   "country": "Colombia"
+  },
+  {
+   "title": "Shandong Agricultural University",
+   "venue": "University Library",
+   "year": "2020",
+   "work": "K",
+   "role": "Acquisition list",
+   "note": "October batches 056–058 list the Chinese translation published by Tsinghua University Press, call number TP183/M626.",
+   "url": "https://library.sdau.edu.cn/2020/1204/c12074a194131/page.htm",
+   "country": "China"
+  },
+  {
+   "title": "Indian Institute of Technology Palakkad",
+   "venue": "Central Library",
+   "year": "2026",
+   "work": "K",
+   "role": "Acquisition list",
+   "note": "The February 9 new arrivals list gives the full title and Jojo Moolayil as author. Format unspecified.",
+   "url": "https://lib.iitpkd.ac.in/node/57",
+   "country": "India"
+  },
+  {
+   "title": "Mahatma Gandhi University",
+   "venue": "University Library",
+   "year": "2023",
+   "work": "D",
+   "role": "Acquisition list",
+   "note": "February–March additions, page 4. Accession 65222, class 005.262 PYT R1, with both authors identified.",
+   "url": "https://library.mgu.ac.in/wp-content/uploads/2023/07/New-Additios-Feb-March-2023-.pdf#page=4",
+   "country": "India"
+  },
+  {
+   "title": "Sindh Madressatul Islam University",
+   "venue": "KBHE Library",
+   "year": "2020",
+   "work": "K",
+   "role": "Acquisition list",
+   "note": "The fresh arrivals bulletin on page 19 includes a synopsis, author and chapter outline.",
+   "url": "https://smiu.edu.pk/themes/smiu/files/Arrival-2020.pdf#page=19",
+   "country": "Pakistan"
+  },
+  {
+   "title": "Saxon State and University Library Dresden",
+   "venue": "SLUB catalog",
+   "year": "",
+   "work": "K",
+   "role": "Catalog only",
+   "note": "The record describes the 182-page print edition but shows zero copies. No local holding is confirmed.",
+   "url": "https://katalog.slub-dresden.de/id/0-1046866702",
+   "country": "Germany"
+  },
+  {
+   "title": "New Mansoura University",
+   "venue": "University Library",
+   "year": "",
+   "work": "K",
+   "role": "Catalog only",
+   "note": "The Python subject listing identifies the 2019 title and author without a verified copy count.",
+   "url": "https://library.nmu.edu.eg/NMU/Libraries/start.aspx?ExactSearch=1&ScopeID=&SearchText1=python+&criteria1=3.&fn=ApplySearch",
+   "country": "Egypt"
+  },
+  {
+   "title": "Cairo Higher Institute for Computer Science and Management",
+   "venue": "Computer science book list",
+   "year": "",
+   "work": "K",
+   "role": "Catalog only",
+   "note": "The computer science list names Jojo Moolayil and Apress. See PDF page 68.",
+   "url": "https://chi.edu.eg/wp-content/uploads/2021/04/3-%D9%82%D8%B3%D9%85-%D8%B9%D9%84%D9%88%D9%85-%D8%AD%D8%A7%D8%B3%D8%A8.pdf#page=68",
+   "country": "Egypt"
+  },
+  {
+   "title": "Institut Informatika dan Bisnis Darmajaya",
+   "venue": "Institutional repository",
+   "year": "",
+   "work": "K",
+   "role": "Catalog only",
+   "note": "The 2019 index lists Moolayil and the e-book ISBN 9781484242407. The entry repeats the title.",
+   "url": "https://repo.darmajaya.ac.id/view/year/2019.html",
+   "country": "Indonesia"
+  },
+  {
+   "title": "Taiwan Academic E-Book Consortium",
+   "venue": "National Taiwan Normal University Library platform",
+   "year": "",
+   "work": "D",
+   "role": "Catalog only",
+   "note": "The consortium’s selection catalog identifies both authors and the PyTorch subtitle. Selection alone does not confirm purchase.",
+   "url": "https://bookchoice.lib.ntnu.edu.tw/search.result.jsp?class=subject_name&datas=Machine+learning.&fulltext=&index_1=classno&index_2=&index_3=&logic1=and&logic2=and&page_size=15&query_term1=49&query_term2=&query_term3=&start_rec=225",
+   "country": "Taiwan"
+  },
+  {
+   "title": "Taiwan Academic E-Book Consortium",
+   "venue": "National Taiwan Normal University Library platform",
+   "year": "",
+   "work": "K",
+   "role": "Catalog only",
+   "note": "The selection catalog lists the book under 006.31. Member libraries’ licenses are unverified.",
+   "url": "https://bookchoice.lib.ntnu.edu.tw/search.result.jsp?class=classno&datas=006.31&fulltext=&index_1=classno&index_2=&index_3=&logic1=AND&logic2=AND&page_size=15&query_term1=67%2C68&query_term2=&query_term3=&start_rec=51",
+   "country": "Taiwan"
+  },
+  {
+   "title": "Hunan College of Information",
+   "venue": "Library inventory",
+   "year": "",
+   "work": "K",
+   "role": "Print",
+   "note": "Page 321 identifies the translated edition by ISBN 9787302551638 and records five copies at TP183/18.",
+   "url": "https://www.hniu.cn/__local/1/44/37/52129579818673F29ACCEFCA610_0BE2731A_2BA21B.pdf?e=.pdf#page=321",
+   "country": "China"
+  },
+  {
+   "title": "Institute of Science Tokyo",
+   "venue": "O’Reilly Safari Academic Edition",
+   "year": "2025",
+   "work": "R",
+   "role": "E-book listing",
+   "note": "The library-hosted ProQuest title list includes both authors and the Packt title on page 93. The list does not establish current access.",
+   "url": "https://www.libra.titech.ac.jp/sites/default/files/2025-06/OHEandOPL_TitleList.pdf#page=93",
+   "country": "Japan"
+  },
+  {
+   "title": "Colgate University",
+   "venue": "University Libraries",
+   "year": "2018",
+   "work": "K",
+   "role": "E-book listing",
+   "note": "December acquisitions, Q334-342EB. Although the page heading says print only, the individual entry identifies this title as an electronic resource.",
+   "url": "https://cul.colgate.edu/node/3186",
+   "country": "United States"
+  },
+  {
+   "title": "Zhejiang University",
+   "venue": "University Library",
+   "year": "2019",
+   "work": "S",
+   "role": "Catalog listing",
+   "note": "The library catalog lists the 2019 Chinese edition of Smarter Decisions under TP393.4/CM25.",
+   "url": "https://libdb.zju.edu.cn/s/libai/book/index/664/20/2019/ING1NDVI83DQ6XRVSU82UUV78D8KMVM6FSRSTYBF4P6CYGFIER-29422",
+   "country": "China"
+  },
+  {
+   "title": "Nanjing Audit University",
+   "venue": "University Library",
+   "year": "2019",
+   "work": "S",
+   "role": "Acquisition record",
+   "note": "The May 2019 acquisitions list records one copy of the Chinese edition of Smarter Decisions under TP393.4 M858.",
+   "url": "https://www.nai.edu.cn/lib/info/1032/9131.htm",
+   "country": "China"
+  }
+ ],
+ "editions": [
+  {
+   "title": "当大数据遇见物联网——智能决策解决之道",
+   "venue": "Tsinghua University Press",
+   "year": "2019",
+   "work": "S",
+   "role": "Simplified Chinese translation",
+   "note": "Chinese edition of Smarter Decisions, translated by Wang Shengxia (王胜夏). ISBN 9787302516538. The bookseller identifies Jojo Moolayil in the author biography. Zhejiang University and Nanjing Audit University list the edition in their library records.",
+   "url": "https://www.megbook.com.tw/mall/detail.jsp?proID=3321773",
+   "proof": "https://libdb.zju.edu.cn/s/libai/book/index/664/20/2019/ING1NDVI83DQ6XRVSU82UUV78D8KMVM6FSRSTYBF4P6CYGFIER-29422",
+   "country": "China"
+  },
+  {
+   "title": "Keras深度神经网络",
+   "venue": "Tsinghua University Press",
+   "year": "2020",
+   "work": "K",
+   "role": "Simplified Chinese translation",
+   "note": "Published in May 2020. Translators 敖富江 (Ao Fujiang), 周云彦 (Zhou Yunyan) and 杜静 (Du Jing) are credited by name. ISBN 9787302551638, 144 pages.",
+   "url": "https://book.douban.com/subject/35069203/",
+   "country": "China"
+  },
+  {
+   "title": "Глубокие нейросети: руководство для начинающих",
+   "venue": "Nuances of Programming",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Russian article translation",
+   "note": "Published on June 19, 2020. The translation credit after the conclusion names Jojo John Moolayil and links to his original Towards Data Science article.",
+   "url": "https://nuancesprog.ru/p/8421/",
+   "country": "Russia"
+  },
+  {
+   "title": "Глубокие свёрточные нейросети: руководство для начинающих",
+   "venue": "Nuances of Programming",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Russian article translation",
+   "note": "Published on July 18, 2020. The translation credit after the conclusion names Jojo John Moolayil and links to his original Towards Data Science article.",
+   "url": "https://nuancesprog.ru/p/8802/",
+   "country": "Russia"
+  },
+  {
+   "title": "Chinese translation of A Layman’s Guide to Deep Neural Networks",
+   "venue": "ApacheCN on CNBlogs",
+   "year": "",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Chinese community article translation",
+   "note": "The Chinese translation collection links directly to the original article (ID ddcea24847fb). Publisher authorization has not been verified.",
+   "url": "https://www.cnblogs.com/apachecn/p/18462431#:~:text=ddcea24847fb",
+   "country": "China"
+  },
+  {
+   "title": "Chinese translation of A Layman’s Guide to Deep Convolutional Neural Networks",
+   "venue": "ApacheCN on CNBlogs",
+   "year": "",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Chinese community article translation",
+   "note": "The Chinese translation collection links directly to the original article (ID 7e937628605f). Publisher authorization has not been verified.",
+   "url": "https://www.cnblogs.com/apachecn/p/18463797#:~:text=7e937628605f",
+   "country": "China"
+  },
+  {
+   "title": "我们为什么需要 AWS SageMaker？",
+   "venue": "ApacheCN on CNBlogs",
+   "year": "",
+   "work": "Why Do We Need AWS SageMaker?",
+   "role": "Chinese community article translation",
+   "note": "The Chinese translation collection links directly to the original article (ID 79bce465f19f). Publisher authorization has not been verified.",
+   "url": "https://www.cnblogs.com/apachecn/p/18462402#:~:text=79bce465f19f",
+   "country": "China"
+  }
+ ],
+ "publications": [
+  {
+   "title": "Deep Learning with Python",
+   "venue": "Apress",
+   "year": "2021",
+   "work": "D",
+   "role": "Book",
+   "note": "Second edition with Nikhil Ketkar. Learn Best Practices of Deep Learning Models with PyTorch. DOI 10.1007/978-1-4842-5364-9.",
+   "url": "https://link.springer.com/book/10.1007/978-1-4842-5364-9"
+  },
+  {
+   "title": "Learn Keras for Deep Neural Networks",
+   "venue": "Apress",
+   "year": "2019",
+   "work": "K",
+   "role": "Book",
+   "note": "Sole author. A Fast-Track Approach to Modern Deep Learning with Python. DOI 10.1007/978-1-4842-4240-7.",
+   "url": "https://link.springer.com/book/10.1007/978-1-4842-4240-7"
+  },
+  {
+   "title": "Applied Supervised Learning with R",
+   "venue": "Packt",
+   "year": "2019",
+   "work": "R",
+   "role": "Book",
+   "note": "With Karthik Ramasubramanian. Supervised models, evaluation and deployment in R. ISBN 9781838556334.",
+   "url": "https://www.oreilly.com/library/view/applied-supervised-learning/9781838556334/"
+  },
+  {
+   "title": "Smarter Decisions",
+   "venue": "Packt",
+   "year": "2016",
+   "work": "S",
+   "role": "Book",
+   "note": "Sole author. The Intersection of Internet of Things and Decision Science. ISBN 9781785884191.",
+   "url": "https://www.packtpub.com/en-us/product/smarter-decisions-the-intersection-of-internet-of-things-and-decision-science-9781785884191"
+  },
+  {
+   "title": "No-Code ML Platforms: Boon or Bane?",
+   "venue": "Towards Data Science",
+   "year": "2023",
+   "work": "No-Code ML Platforms: Boon or Bane?",
+   "role": "Article",
+   "note": "When no-code tools can help organizations adopt machine learning.",
+   "url": "https://medium.com/data-science/no-code-ml-platforms-boon-or-bane-eee27290245d"
+  },
+  {
+   "title": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "venue": "Towards Data Science",
+   "year": "2020",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Article",
+   "note": "A visual explanation of convolutional networks.",
+   "url": "https://medium.com/data-science/a-laymans-guide-to-deep-convolutional-neural-networks-7e937628605f"
+  },
+  {
+   "title": "Demystifying the Data Science Job Families",
+   "venue": "Towards Data Science",
+   "year": "2019",
+   "work": "Demystifying the Data Science Job Families",
+   "role": "Article",
+   "note": "Comparing research, applied science and business intelligence roles.",
+   "url": "https://medium.com/data-science/demystifying-the-data-science-job-families-c74f2294b1bd"
+  },
+  {
+   "title": "Is the Apple Card a Big Deal?",
+   "venue": "The Startup",
+   "year": "2019",
+   "work": "Is the Apple Card a Big Deal?",
+   "role": "Article",
+   "note": "An examination of Apple’s entry into consumer credit.",
+   "url": "https://medium.com/swlh/is-the-apple-card-a-big-deal-e56ad70140a8"
+  },
+  {
+   "title": "A Layman’s Guide to Deep Neural Networks",
+   "venue": "Towards Data Science",
+   "year": "2019",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Article",
+   "note": "An introduction to neural networks using PyTorch.",
+   "url": "https://medium.com/data-science/a-laymans-guide-to-deep-neural-networks-ddcea24847fb"
+  },
+  {
+   "title": "What I Learned from Publishing 3 Technical Books on Machine Learning & Deep Learning",
+   "venue": "The Startup",
+   "year": "2019",
+   "work": "What I Learned from Publishing 3 Technical Books on Machine Learning & Deep Learning",
+   "role": "Article",
+   "note": "Advice for new technical authors.",
+   "url": "https://medium.com/swlh/what-i-learned-from-publishing-3-technical-books-on-machine-learning-deep-learning-60fc787a9e32"
+  },
+  {
+   "title": "Why Do We Need AWS SageMaker?",
+   "venue": "Towards Data Science",
+   "year": "2019",
+   "work": "Why Do We Need AWS SageMaker?",
+   "role": "Article",
+   "note": "The case for managed machine learning in large enterprises.",
+   "url": "https://medium.com/data-science/why-do-we-need-aws-sagemaker-79bce465f19f"
+  },
+  {
+   "title": "Demystifying Industrial A.I.",
+   "venue": "LinkedIn",
+   "year": "2017",
+   "work": "Demystifying Industrial A.I.",
+   "role": "Article",
+   "note": "Written with Prajesh Kumar S. How industrial AI connects to smart factories.",
+   "url": "https://www.linkedin.com/pulse/demystifying-industrial-ai-prajesh-kumar-s"
+  },
+  {
+   "title": "IoT and Decision Science",
+   "venue": "Packt",
+   "year": "2016",
+   "work": "IoT and Decision Science",
+   "role": "Article",
+   "note": "Using connected-device data to inform decisions.",
+   "url": "https://www.packtpub.com/en-PT/learning/how-to-tutorials/iot-and-decision-science"
+  },
+  {
+   "title": "Published My First Book on Decision Science for Internet of Things",
+   "venue": "LinkedIn",
+   "year": "2016",
+   "work": "Published My First Book on Decision Science for Internet of Things",
+   "role": "Article",
+   "note": "An account of publishing Smarter Decisions.",
+   "url": "https://www.linkedin.com/pulse/published-my-first-book-decision-science-ineternet-things-moolayil"
+  },
+  {
+   "title": "Digging Deeper into the IoT Stack [Part 1]",
+   "venue": "LinkedIn",
+   "year": "2015",
+   "work": "Digging Deeper into the IoT Stack [Part 1]",
+   "role": "Article",
+   "note": "An introduction to the layers of an IoT system.",
+   "url": "https://www.linkedin.com/pulse/digging-deeper-iot-stack-part-1-jojo-john-moolayil"
+  },
+  {
+   "title": "Demystifying M2M, IoT and IoE",
+   "venue": "LinkedIn",
+   "year": "2015",
+   "work": "Demystifying M2M, IoT and IoE",
+   "role": "Article",
+   "note": "Machine-to-machine communication and the Internet of Everything.",
+   "url": "https://www.linkedin.com/pulse/demystifying-m2m-iot-ioe-jojo-john-moolayil"
+  },
+  {
+   "title": "SmartWatch – A Booster for Internet of Things",
+   "venue": "LinkedIn",
+   "year": "2015",
+   "work": "SmartWatch – A Booster for Internet of Things",
+   "role": "Article",
+   "note": "Wearables as a connection between people and devices.",
+   "url": "https://www.linkedin.com/pulse/smartwatch-booster-internet-things-jojo-john-moolayil"
+  }
+ ],
+ "reach": [
+  {
+   "title": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "venue": "Human-Centric Intelligent Systems",
+   "year": "2023",
+   "work": "K",
+   "role": "Springer",
+   "note": "Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16. Springer displayed 303 citations to this paper when checked December 15, 2026.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y",
+   "metric": 303,
+   "proof": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "Systematic review of deep learning image analyses for the diagnosis and monitoring of skin disease",
+   "venue": "npj Digital Medicine",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "role": "Scopus via King’s College London",
+   "note": "Reference 11 in Choy et al.’s systematic review links to the convolutional networks guide. Scopus via King’s College London displayed 113 citations to this paper when checked December 15, 2026.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533565/",
+   "metric": 113,
+   "proof": "https://kclpure.kcl.ac.uk/portal/en/publications/systematic-review-of-deep-learning-image-analyses-for-the-diagnos/"
+  },
+  {
+   "title": "An overview of large AI models and their applications",
+   "venue": "Visual Intelligence",
+   "year": "2024",
+   "work": "D",
+   "role": "Springer",
+   "note": "Reference 156 identifies the 2021 PyTorch edition. Springer displayed 111 citations to this paper when checked December 15, 2026.",
+   "url": "https://link.springer.com/article/10.1007/s44267-024-00065-8",
+   "metric": 111,
+   "proof": "https://link.springer.com/article/10.1007/s44267-024-00065-8"
+  }
+ ],
+ "institutions": [
+  {
+   "title": "Los Alamos National Laboratory",
+   "venue": "Differentiable multiphase flow model for physics-informed machine learning in reservoir pressure management",
+   "role": "Author affiliation",
+   "note": "Harun Ur Rashid is named in the authorship or affiliation record. The accepted manuscript cites “Introduction to PyTorch” (pp. 27–91) twice, in references 34 and 69. Counted once for this paper.",
+   "url": "https://www.nature.com/articles/s41598-026-37063-3_reference.pdf#page=14",
+   "year": "2026",
+   "work": "D",
+   "country": "United States",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/41730933/"
+  },
+  {
+   "title": "Tsinghua University",
+   "venue": "RandMScan: accelerating parallel scan via matrix computation and random-jump strategy",
+   "role": "Author affiliation",
+   "note": "Shujun Peng is named in the authorship or affiliation record. Reference 30 cites “Convolutional Neural Networks” (pp. 197–242). Published online in December 2025 and assigned to the 2026 volume.",
+   "url": "https://www.nature.com/articles/s41598-025-32283-5.pdf#page=10",
+   "year": "2025",
+   "work": "D",
+   "country": "China",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/41444332/"
+  },
+  {
+   "title": "Shanghai Artificial Intelligence Laboratory",
+   "venue": "RandMScan: accelerating parallel scan via matrix computation and random-jump strategy",
+   "role": "Author affiliation",
+   "note": "Yu Zhang is named in the authorship or affiliation record. Reference 30 cites “Convolutional Neural Networks” (pp. 197–242). Published online in December 2025 and assigned to the 2026 volume.",
+   "url": "https://www.nature.com/articles/s41598-025-32283-5.pdf#page=10",
+   "year": "2025",
+   "work": "D",
+   "country": "China",
+   "proof": "https://www.nature.com/articles/s41598-025-32283-5"
+  },
+  {
+   "title": "University of California, Riverside",
+   "venue": "scBiG for representation learning of single-cell gene expression data based on bipartite graph embedding",
+   "role": "Author affiliation",
+   "note": "Wei Vivian Li is named in the authorship or affiliation record. Reference 23 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://academic.oup.com/nargab/article/6/1/lqae004/7591099",
+   "year": "2024",
+   "work": "D",
+   "country": "United States",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/38288376/"
+  },
+  {
+   "title": "ByteDance",
+   "venue": "Smart Issue Detection for Large-Scale Online Service Systems Using Multi-Channel Data",
+   "role": "Author affiliation",
+   "note": "Liushan Chen is named in the authorship or affiliation record. In section 4.2, the authors cite reference 34 for hyperparameter tuning, including random search followed by grid search. Their data availability statement confirms that the first author’s company integrated SkyNet into its production issue tracker. The citation concerns the method, with no claim of direct code reuse.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-57259-3_8",
+   "year": "2024",
+   "work": "R",
+   "country": "China",
+   "proof": "https://ira.lib.polyu.edu.hk/bitstream/10397/110290/1/978-3-031-57259-3_8.pdf"
+  },
+  {
+   "title": "The Hong Kong Polytechnic University",
+   "venue": "Smart Issue Detection for Large-Scale Online Service Systems Using Multi-Channel Data",
+   "role": "Author affiliation",
+   "note": "Yu Pei is named in the authorship or affiliation record. In section 4.2, the authors cite reference 34 for hyperparameter tuning, including random search followed by grid search. Their data availability statement confirms that the first author’s company integrated SkyNet into its production issue tracker. The citation concerns the method, with no claim of direct code reuse.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-57259-3_8",
+   "year": "2024",
+   "work": "R",
+   "country": "Hong Kong",
+   "proof": "https://ira.lib.polyu.edu.hk/bitstream/10397/110290/1/978-3-031-57259-3_8.pdf"
+  },
+  {
+   "title": "University of Waterloo",
+   "venue": "Tailoring Laser Powder Bed Fusion Process Parameters for Standard and Off-Size Ti6Al4V Metal Powders: A Machine Learning Approach Enhanced by Photodiode-Based Melt Pool Monitoring",
+   "role": "Author affiliation",
+   "note": "Farima Liravi is named in the authorship or affiliation record. Reference 26 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87",
+   "year": "2024",
+   "work": "D",
+   "country": "Canada",
+   "proof": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "AP&C, Colibrium Additive",
+   "venue": "Tailoring Laser Powder Bed Fusion Process Parameters for Standard and Off-Size Ti6Al4V Metal Powders: A Machine Learning Approach Enhanced by Photodiode-Based Melt Pool Monitoring",
+   "role": "Author affiliation",
+   "note": "Mahdi Habibnejad-Korayem is named in the authorship or affiliation record. Reference 26 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87",
+   "year": "2024",
+   "work": "D",
+   "country": "Canada",
+   "proof": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "University of Tasmania",
+   "venue": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "role": "Author affiliation",
+   "note": "Wenli Yang is named in the authorship or affiliation record. Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y",
+   "year": "2023",
+   "work": "K",
+   "country": "Australia",
+   "proof": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "King’s College London",
+   "venue": "Systematic review of deep learning image analyses for the diagnosis and monitoring of skin disease",
+   "role": "Author affiliation",
+   "note": "Satveer K. Mahil is named in the authorship or affiliation record. Reference 11 in Choy et al.’s systematic review links to the convolutional networks guide.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533565/",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "country": "United Kingdom",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/37758829/"
+  },
+  {
+   "title": "University of Edinburgh",
+   "venue": "Using and Improving Neurosymbolic AI for Biomedical Applications",
+   "role": "Thesis institution",
+   "note": "Lauren Nicole DeLong is named in the authorship or affiliation record. Lauren Nicole DeLong · PDF p. 144. Reference 84 cites the chapter on convolutional neural networks.",
+   "url": "https://era.ed.ac.uk/bitstream/handle/1842/44127/DeLongLN_2025.pdf%3Fsequence%3D1%26isAllowed%3Dy#page=144",
+   "year": "2025",
+   "work": "D",
+   "country": "United Kingdom",
+   "proof": "https://era.ed.ac.uk/handle/1842/44127"
+  },
+  {
+   "title": "University of Hamburg",
+   "venue": "Detection and Differentiation of Circulating Tumor Cells in Liquid Biopsy using Self-Supervised Learning and Human-in-the-Loop Methods",
+   "role": "Thesis institution",
+   "note": "Hümeyra Husseini-Wüsthoff is named in the authorship or affiliation record. Hümeyra Husseini-Wüsthoff · PDF p. 143. Two chapters appear in the bibliography, on convolutional and feed-forward networks. The cover is dated 2025 and the defense took place in 2026.",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143",
+   "year": "2025",
+   "work": "D",
+   "country": "Germany",
+   "proof": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143"
+  }
+ ],
+ "funding": [
+  {
+   "title": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "venue": "IITP · Korean Ministry of Science and ICT",
+   "role": "Public funding disclosure",
+   "note": "Acknowledgments identify public grant 2022-0-00078. Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y",
+   "year": "2023",
+   "work": "K",
+   "country": "South Korea",
+   "proof": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "Systematic review of deep learning image analyses for the diagnosis and monitoring of skin disease",
+   "venue": "National Institute for Health and Care Research",
+   "role": "Public funding disclosure",
+   "note": "The Guy’s and St Thomas’ Biomedical Research Centre funded the review. NIHR302258 is an individual fellowship listed separately. Reference 11 in Choy et al.’s systematic review links to the convolutional networks guide.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533565/",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "country": "United Kingdom",
+   "proof": "https://www.nature.com/articles/s41746-023-00914-8.pdf#page=11"
+  },
+  {
+   "title": "An Excess Kurtosis People Counting System Based on 1DCNN-LSTM Using Impulse Radio Ultra-Wide Band Radar Signals",
+   "venue": "National Natural Science Foundation of China",
+   "role": "Public funding disclosure",
+   "note": "Funding lists NSFC grant 62162056 and Gansu grant 2021CYZC-06. Reference 44 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2079-9292/12/17/3581",
+   "year": "2023",
+   "work": "K",
+   "country": "China",
+   "proof": "https://www.mdpi.com/2079-9292/12/17/3581"
+  },
+  {
+   "title": "Identification and Forecast of Potential Fishing Grounds for Anchovy (Engraulis ringens) in Northern Chile Using Neural Networks Modeling",
+   "venue": "CONICYT and ANID",
+   "role": "Public funding disclosure",
+   "note": "Funding lists doctoral support T7819110004 and partial support from Centro COPAS Coastal ANID FB210021. Reference 21 cites the full book.",
+   "url": "https://www.mdpi.com/2410-3888/7/4/204",
+   "year": "2022",
+   "work": "K",
+   "country": "Chile",
+   "proof": "https://www.mdpi.com/2410-3888/7/4/204"
+  },
+  {
+   "title": "Estimation of Aboveground Carbon Density of Forests Using Deep Learning and Multisource Remote Sensing",
+   "venue": "National Natural Science Foundation of China",
+   "role": "Public funding disclosure",
+   "note": "Funding lists grants 41801244, 42074008 and 51979040. Reference 51 cites the full book.",
+   "url": "https://www.mdpi.com/2072-4292/14/13/3022",
+   "year": "2022",
+   "work": "K",
+   "country": "China",
+   "proof": "https://www.mdpi.com/2072-4292/14/13/3022"
+  },
+  {
+   "title": "Graphical User Interface for the Development of Probabilistic Convolutional Neural Networks",
+   "venue": "ARDITI and European Social Fund",
+   "role": "Public funding disclosure",
+   "note": "Funding lists postdoctoral fellowship M1420-09-5369-FSE-000002, cofinanced by the European Social Fund under Madeira 14-20. Reference 6 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2624-6120/4/2/16",
+   "year": "2023",
+   "work": "K",
+   "country": "Portugal",
+   "proof": "https://www.mdpi.com/2624-6120/4/2/16"
+  },
+  {
+   "title": "Tailoring Laser Powder Bed Fusion Process Parameters for Standard and Off-Size Ti6Al4V Metal Powders: A Machine Learning Approach Enhanced by Photodiode-Based Melt Pool Monitoring",
+   "venue": "Federal Economic Development Agency for Southern Ontario",
+   "role": "Public funding disclosure",
+   "note": "The Funding section names FedDev Ontario. Reference 26 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87",
+   "year": "2024",
+   "work": "D",
+   "country": "Canada",
+   "proof": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "DOA Estimation Method Based on Improved Deep Convolutional Neural Network",
+   "venue": "National Natural Science Foundation of China",
+   "role": "Public funding disclosure",
+   "note": "The Funding section reports grant 6207011332. Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/1424-8220/22/4/1305",
+   "year": "2022",
+   "work": "D",
+   "country": "China",
+   "proof": "https://www.mdpi.com/1424-8220/22/4/1305"
+  },
+  {
+   "title": "Advancing Air Mobility in Illinois",
+   "venue": "Illinois Department of Transportation",
+   "year": "2024",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Public contract",
+   "note": "The technical report lists Illinois DOT as sponsor under R27-241. Its bibliography links to the neural networks guide on PDF page 143.",
+   "url": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=143",
+   "country": "United States",
+   "proof": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=3"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "OBoctNet: Enhancing Ophthalmic Biomarker Detection Through Active Learning and Explainable AI in Radiological Analysis",
+   "venue": "Cognitive Computation",
+   "year": "2025",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 41 identifies “Introduction to PyTorch”, pages 27–91.",
+   "url": "https://link.springer.com/article/10.1007/s12559-025-10451-z"
+  },
+  {
+   "title": "swAFL: A Library of High-Performance Activation Function for the Sunway Architecture",
+   "venue": "Electronics",
+   "year": "2022",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "References 2 and 7 cite “Introduction to PyTorch” and the opening pages of Learn Keras.",
+   "url": "https://www.mdpi.com/2079-9292/11/19/3141"
+  },
+  {
+   "title": "Automated segmentation and recognition of C. elegans whole-body cells",
+   "venue": "Bioinformatics",
+   "year": "2024",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Section 3 cites Ketkar and Moolayil in the description of the PyTorch implementation of ASR_segmentation, which separates overlapping cells in microscopy images.",
+   "url": "https://academic.oup.com/bioinformatics/article/40/5/btae324/7679076"
+  },
+  {
+   "title": "Fusion inception and transformer network for continuous estimation of finger kinematics from surface electromyography",
+   "venue": "Frontiers in Neurorobotics",
+   "year": "2024",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "In the comparison with earlier models, the researchers cite “Introduction to PyTorch” (ref. 18) when reporting that they implemented all models in PyTorch 2.0.",
+   "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2024.1305605/full"
+  },
+  {
+   "title": "GLNet: global-local feature network for wheat leaf disease image classification",
+   "venue": "Frontiers in Plant Science",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "In the introduction, the authors cite Ketkar and Moolayil (ref. 13) to explain how successive convolutional layers extract image features for identifying leaf diseases.",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1471705/full"
+  },
+  {
+   "title": "Dual graph attention network for robust fault diagnosis in photovoltaic inverters",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 45 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://www.nature.com/articles/s41598-025-16551-y.pdf#page=17"
+  },
+  {
+   "title": "Differentiable multiphase flow model for physics-informed machine learning in reservoir pressure management",
+   "venue": "Scientific Reports",
+   "year": "2026",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "The accepted manuscript cites “Introduction to PyTorch” (pp. 27–91) twice, in references 34 and 69. Counted once for this paper.",
+   "url": "https://www.nature.com/articles/s41598-026-37063-3_reference.pdf#page=14"
+  },
+  {
+   "title": "A novel hybrid deep learning approach combining deep feature attention and statistical validation for enhanced thyroid ultrasound segmentation",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 29 identifies “Introduction to PyTorch” by its chapter DOI. The page range printed in this paper differs from the book.",
+   "url": "https://www.nature.com/articles/s41598-025-12602-6.pdf#page=20"
+  },
+  {
+   "title": "A New Approach Based on TensorFlow Deep Neural Networks with ADAM Optimizer and GIS for Spatial Prediction of Forest Fire Danger in Tropical Areas",
+   "venue": "Remote Sensing",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 28 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://www.mdpi.com/2072-4292/15/14/3458"
+  },
+  {
+   "title": "Multi-scale attention patching encoder network: a deployable model for continuous estimation of hand kinematics from surface electromyographic signals",
+   "venue": "Journal of NeuroEngineering and Rehabilitation",
+   "year": "2024",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 33 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11684320/"
+  },
+  {
+   "title": "Assessment of Optimizers and their Performance in Autosegmenting Lung Tumors",
+   "venue": "Journal of Medical Physics",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 7 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10419743/"
+  },
+  {
+   "title": "Remote sensing data and machine learning models estimate sorghum grain yield in a plant breeding program",
+   "venue": "Plant Phenomics",
+   "year": "2026",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 42 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13316259/"
+  },
+  {
+   "title": "Predictive model for daily risk alerts in sepsis patients in the ICU: visualization and clinical analysis of risk indicators",
+   "venue": "Precision Clinical Medicine",
+   "year": "2025",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 14 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://academic.oup.com/pcm/article/8/1/pbaf003/8005968"
+  },
+  {
+   "title": "scBiG for representation learning of single-cell gene expression data based on bipartite graph embedding",
+   "venue": "NAR Genomics and Bioinformatics",
+   "year": "2024",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 23 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://academic.oup.com/nargab/article/6/1/lqae004/7591099"
+  },
+  {
+   "title": "A BERT Based Method for Continuous Estimation of Cross-Subject Hand Kinematics From Surface Electromyographic Signals",
+   "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Reference 30 cites the chapter “Introduction to PyTorch” (pp. 27–91).",
+   "url": "https://ieeexplore.ieee.org/ielx7/7333/10031624/09927168.pdf#page=10"
+  },
+  {
+   "title": "Physics-informed neural network calibration and application for urban cooling",
+   "venue": "Sustainable Cities and Society",
+   "year": "2026",
+   "work": "D",
+   "domain": "Urban climate",
+   "role": "Introduction to PyTorch",
+   "note": "The model implementation paragraph cites the PyTorch chapter. The researchers explain how automatic differentiation lets them calculate heat equation residuals during training.",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2210670726004129"
+  },
+  {
+   "title": "Object Detection Networks at the Edge: Hardware Optimization and Intelligent Transportation Systems Applications",
+   "venue": "University of Saskatchewan",
+   "year": "2021",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Juan Fernando Yépez Rodríguez · PDF p. 178. Reference 128 cites the introductory chapter.",
+   "url": "https://harvest.usask.ca/server/api/core/bitstreams/00e0ace9-2e54-4bea-8261-e6d2754a14ed/content#page=178",
+   "country": "Canada"
+  },
+  {
+   "title": "Evaluation of Hydrogen Embrittlement Effect on Mechanical Strength of Modern Martensitic High-Strength Steels – Experimental Analysis and Artificial Neural Network-based Prediction",
+   "venue": "Aalto University",
+   "year": "2024",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Eric Agbemon Komla Fangnon · PDF p. 95. Reference 135 cites the introductory chapter.",
+   "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/e552d470-6565-486f-ba06-1affd6c475bb/content#page=95",
+   "country": "Finland"
+  },
+  {
+   "title": "Utilidad del machine learning para la predicción de la microinvasión del melanoma cutáneo",
+   "venue": "Universidad de Sevilla",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Juan Carlos Hernández Rodríguez · PDF p. 184. Reference 128 lists Introduction to PyTorch and its DOI.",
+   "url": "https://idus.us.es/bitstreams/769f9adc-4592-4e61-9f81-4c95cd632b9f/download#page=184",
+   "country": "Spain"
+  },
+  {
+   "title": "Towards Predictive Maintenance using Long Short-Term Memory AutoEncoder and Streaming Explainability",
+   "venue": "Politecnico di Milano",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Michele Mercurio · PDF p. 121. Reference 43 cites Introduction to PyTorch. The cover gives academic year 2022–23.",
+   "url": "https://www.politesi.polimi.it/retrieve/4c924f79-df08-426e-8c03-0d581e8cfc46/2024_04_Mercurio_Tesi_01.pdf#page=121",
+   "country": "Italy"
+  },
+  {
+   "title": "Predicting Protein-Ligand Binding Affinity using Graph Neural Networks",
+   "venue": "Universidade de Lisboa",
+   "year": "2023",
+   "work": "D",
+   "role": "Introduction to PyTorch",
+   "note": "Ana Sofia Silva Guerreiro · PDF p. 110. Reference 77 cites Introduction to PyTorch.",
+   "url": "https://fenix.tecnico.ulisboa.pt/downloadFile/2252194950677109/Tese_Sofia_Guerreiro_92620_final.pdf#page=110",
+   "country": "Portugal"
+  },
+  {
+   "title": "Tracing the Evolution and Impact of Artificial Intelligence: Insights into Algorithms, Networks, and Applications",
+   "venue": "Springer",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "The review cites the chapter “Convolutional Neural Networks”.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-00125-2_1"
+  },
+  {
+   "title": "Artificial intelligence-based smart galliformes farm management system",
+   "venue": "Journal of Umm Al-Qura University for Engineering and Architecture",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 24 cites the chapter “Convolutional Neural Networks”.",
+   "url": "https://link.springer.com/article/10.1007/s43995-024-00089-7"
+  },
+  {
+   "title": "A Comparative Analysis of Deep Learning-Based Approaches for Classifying Dental Implants Decision Support System",
+   "venue": "Journal of Imaging Informatics in Medicine",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "References 43 and 44 cite both the convolutional networks chapter and the book. Counted once for this paper.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522249/pdf/10278_2024_Article_1086.pdf#page=21"
+  },
+  {
+   "title": "RandMScan: accelerating parallel scan via matrix computation and random-jump strategy",
+   "venue": "Scientific Reports",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 30 cites “Convolutional Neural Networks” (pp. 197–242). Published online in December 2025 and assigned to the 2026 volume.",
+   "url": "https://www.nature.com/articles/s41598-025-32283-5.pdf#page=10"
+  },
+  {
+   "title": "Predicting Thamudic inscriptions pre and post-sequence using deep learning",
+   "venue": "npj Heritage Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 42 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.nature.com/articles/s40494-025-02020-2"
+  },
+  {
+   "title": "Two-stage cascaded vision transformer with spatial attention for dense settlement detection in remote sensing imagery",
+   "venue": "npj Heritage Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 5 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.nature.com/articles/s40494-025-01787-8"
+  },
+  {
+   "title": "Development and Validation of a Deep Learning Model for Histopathological Slide Analysis in Lung Cancer Diagnosis",
+   "venue": "Cancers",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 8 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2072-6694/16/8/1506"
+  },
+  {
+   "title": "Applications of Artificial Intelligence, Deep Learning, and Machine Learning to Support the Analysis of Microscopic Images of Cells and Tissues",
+   "venue": "Journal of Imaging",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 106 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2313-433x/11/2/59"
+  },
+  {
+   "title": "DOA Estimation Method Based on Improved Deep Convolutional Neural Network",
+   "venue": "Sensors",
+   "year": "2022",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/1424-8220/22/4/1305"
+  },
+  {
+   "title": "Limitations of Transfer Learning for Chilean Cherry Tree Health Monitoring: When Lab Results Do Not Translate to the Orchard",
+   "venue": "Processes",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 17 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/2227-9717/13/8/2559"
+  },
+  {
+   "title": "A Complete EDA and DL Pipeline for Softwarized 5G Network Intrusion Detection",
+   "venue": "Future Internet",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 55 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.mdpi.com/1999-5903/16/9/331"
+  },
+  {
+   "title": "Pancreatic multi structure segmentation on CT using transformer and deep learning approaches",
+   "venue": "Discover Oncology",
+   "year": "2026",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13260489/"
+  },
+  {
+   "title": "Advances in Artificial Intelligence (AI) Models and Generative Algorithms Represent a New Paradigm for Genomics Research",
+   "venue": "International Journal of Molecular Sciences",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 60 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652821/pdf/#page=14"
+  },
+  {
+   "title": "Dynamic display algorithm of sonar data based on grayscale distribution model and computational intelligence",
+   "venue": "Frontiers in Earth Science",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Reference 20 cites the chapter “Convolutional Neural Networks” (pp. 197–242).",
+   "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2025.1526129/full"
+  },
+  {
+   "title": "Using and Improving Neurosymbolic AI for Biomedical Applications",
+   "venue": "University of Edinburgh",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Lauren Nicole DeLong · PDF p. 144. Reference 84 cites the chapter on convolutional neural networks.",
+   "url": "https://era.ed.ac.uk/bitstream/handle/1842/44127/DeLongLN_2025.pdf%3Fsequence%3D1%26isAllowed%3Dy#page=144",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Detection and Differentiation of Circulating Tumor Cells in Liquid Biopsy using Self-Supervised Learning and Human-in-the-Loop Methods",
+   "venue": "University of Hamburg",
+   "year": "2025",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Hümeyra Husseini-Wüsthoff · PDF p. 143. Two chapters appear in the bibliography, on convolutional and feed-forward networks. The cover is dated 2025 and the defense took place in 2026.",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143",
+   "country": "Germany"
+  },
+  {
+   "title": "Detection and Monitoring of Tailings Dam Surface Erosion Using UAV and Machine Learning",
+   "venue": "University of Nevada, Reno",
+   "year": "2020",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Florida Febriana Udam Nasategay · PDF p. 115. The bibliography includes An Introduction to Deep Learning and Keras.",
+   "url": "https://scholarwolf.unr.edu/server/api/core/bitstreams/bcf667d2-dfd3-4259-a0bd-155ecb28ce50/content#page=115",
+   "country": "United States"
+  },
+  {
+   "title": "Estimativa Volumétrica de Resíduos Sólidos Urbanos em Imagem de Visualização Única",
+   "venue": "Universidade Federal do Pará",
+   "year": "2024",
+   "work": "D",
+   "role": "Convolutional Neural Networks",
+   "note": "Julio Leite Azancort Neto · PDF p. 88. The bibliography identifies four citations of the convolutional networks chapter on pages 17, 18, 19 and 21.",
+   "url": "https://www.ppgee.propesp.ufpa.br/ARQUIVOS/dissertacoes/DM%2019_2024%20J%C3%BAlio%20Leite%20Azancort%20Neto.pdf#page=88",
+   "country": "Brazil"
+  },
+  {
+   "title": "Optimizing gene selection and module identification via ontology-based scoring and deep learning",
+   "venue": "Bioinformatics Advances",
+   "year": "2025",
+   "work": "D",
+   "role": "Feed-Forward Neural Networks",
+   "note": "Page 4 of the advance article cites the chapter on feed-forward networks to explain how hidden layers are stacked in the gene selection model.",
+   "url": "https://academic.oup.com/bioinformaticsadvances/article/5/1/vbaf034/8043206"
+  },
+  {
+   "title": "Convolution neural network with batch normalization and inception-residual modules for Android malware classification",
+   "venue": "Scientific Reports",
+   "year": "2022",
+   "work": "D",
+   "role": "Feed-Forward Neural Networks",
+   "note": "Reference 31 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.nature.com/articles/s41598-022-18402-6"
+  },
+  {
+   "title": "Tailoring Laser Powder Bed Fusion Process Parameters for Standard and Off-Size Ti6Al4V Metal Powders: A Machine Learning Approach Enhanced by Photodiode-Based Melt Pool Monitoring",
+   "venue": "Inventions",
+   "year": "2024",
+   "work": "D",
+   "role": "Feed-Forward Neural Networks",
+   "note": "Reference 26 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "Spatio-Temporal Deep Learning with Adaptive Attention for EEG and sEMG Decoding in Human–Machine Interaction",
+   "venue": "Electronics",
+   "year": "2025",
+   "work": "D",
+   "role": "Feed-Forward Neural Networks",
+   "note": "Reference 34 cites the chapter “Feed-Forward Neural Networks” (pp. 93–131).",
+   "url": "https://www.mdpi.com/2079-9292/14/13/2670"
+  },
+  {
+   "title": "Detection and Differentiation of Circulating Tumor Cells in Liquid Biopsy using Self-Supervised Learning and Human-in-the-Loop Methods",
+   "venue": "University of Hamburg",
+   "year": "2025",
+   "work": "D",
+   "role": "Feed-Forward Neural Networks",
+   "note": "Hümeyra Husseini-Wüsthoff · PDF p. 143. Two chapters appear in the bibliography, on convolutional and feed-forward networks. The cover is dated 2025 and the defense took place in 2026.",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/12186/1/Dissertation.pdf#page=143",
+   "country": "Germany"
+  },
+  {
+   "title": "Multimodal surface wave inversion with automatic differentiation",
+   "venue": "Geophysical Journal International",
+   "year": "2024",
+   "work": "D",
+   "role": "Automatic Differentiation in Deep Learning",
+   "note": "The discussion of automatic differentiation and backpropagation cites the chapter on pages 133–145. The researchers use computational graphs for seismic inversion.",
+   "url": "https://academic.oup.com/gji/article/238/1/290/7659841"
+  },
+  {
+   "title": "Enhancing high-school dropout identification: a collaborative approach integrating human and machine insights",
+   "venue": "Discover Education",
+   "year": "2024",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Section 3.4.2 cites the introductory Keras chapter (ref. 36) for adding dropout to a six-layer sequential classifier to prevent overfitting.",
+   "url": "https://link.springer.com/article/10.1007/s44217-024-00209-4"
+  },
+  {
+   "title": "An Excess Kurtosis People Counting System Based on 1DCNN-LSTM Using Impulse Radio Ultra-Wide Band Radar Signals",
+   "venue": "Electronics",
+   "year": "2023",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 44 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2079-9292/12/17/3581"
+  },
+  {
+   "title": "Enhanced Convolutional Neural Network Model for Cassava Leaf Disease Identification and Classification",
+   "venue": "Mathematics",
+   "year": "2022",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 52 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2227-7390/10/4/580"
+  },
+  {
+   "title": "Using Transfer Learning to Train a Binary Classifier for Lorrca Ektacytometery Microscopic Images of Sickle Cells and Healthy Red Blood Cells",
+   "venue": "Data",
+   "year": "2022",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 42 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2306-5729/7/9/126"
+  },
+  {
+   "title": "Explainable Transformer-Based Modelling for Pathogen-Oriented Food Safety Inspection Grade Prediction Using New York State Open Data",
+   "venue": "Foods",
+   "year": "2026",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 35 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2304-8158/15/2/223/pdf#page=20"
+  },
+  {
+   "title": "swAFL: A Library of High-Performance Activation Function for the Sunway Architecture",
+   "venue": "Electronics",
+   "year": "2022",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "References 2 and 7 cite “Introduction to PyTorch” and the opening pages of Learn Keras.",
+   "url": "https://www.mdpi.com/2079-9292/11/19/3141"
+  },
+  {
+   "title": "Graphical User Interface for the Development of Probabilistic Convolutional Neural Networks",
+   "venue": "Signals",
+   "year": "2023",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 6 cites “An Introduction to Deep Learning and Keras”.",
+   "url": "https://www.mdpi.com/2624-6120/4/2/16"
+  },
+  {
+   "title": "A novel hybrid deep learning framework for customer churn prediction using RFM and embedding clustering",
+   "venue": "Scientific Reports",
+   "year": "2026",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "The bibliography identifies chapter 1 by DOI and page range (1–16).",
+   "url": "https://www.nature.com/articles/s41598-026-53220-0"
+  },
+  {
+   "title": "Meshless optical mode solving using scalable deep deconvolutional neural network",
+   "venue": "Scientific Reports",
+   "year": "2023",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "The bibliography links to the introductory Keras chapter using its DOI.",
+   "url": "https://www.nature.com/articles/s41598-022-25613-4"
+  },
+  {
+   "title": "A new approach in identifying the psychological impact of COVID-19",
+   "venue": "PubMed Central",
+   "year": "2021",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 29 cites the introductory chapter, pages 1–16.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8556546/pdf/#page=12"
+  },
+  {
+   "title": "Interface Gráfica para Desenvolvimento de Redes Neuronais Convolucionais Probabilísticas",
+   "venue": "Universidade da Madeira",
+   "year": "2022",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Aníbal João Lopes Chaves · PDF p. 123. Reference 7 cites pages 1–16 of the introductory chapter.",
+   "url": "https://digituma.uma.pt/bitstream/10400.13/4887/1/Anibal_chaves.pdf#page=123",
+   "country": "Portugal"
+  },
+  {
+   "title": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "venue": "Human-Centric Intelligent Systems",
+   "year": "2023",
+   "work": "K",
+   "role": "An Introduction to Deep Learning and Keras",
+   "note": "Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "AI for Sustainability in the Early Project Stages",
+   "venue": "Building Tomorrow · Springer",
+   "year": "2025",
+   "work": "K",
+   "role": "Keras in Action",
+   "note": "The bibliography cites “Keras in Action”, pages 17–52.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-77197-2_3"
+  },
+  {
+   "title": "Pan-Cancer Classification of Gene Expression Data Based on Artificial Neural Network Model",
+   "venue": "Applied Sciences",
+   "year": "2023",
+   "work": "K",
+   "role": "Tuning and Deploying Deep Neural Networks",
+   "note": "Reference 24 cites “Tuning and Deploying Deep Neural Networks”.",
+   "url": "https://www.mdpi.com/2076-3417/13/13/7355"
+  },
+  {
+   "title": "Deep Learning Approach for Epileptic Seizure Detection",
+   "venue": "University of Oulu",
+   "year": "2020",
+   "work": "K",
+   "role": "Tuning and Deploying Deep Neural Networks",
+   "note": "Niina Mäkinen · PDF p. 80. Reference 96 cites chapter 5 on tuning and deploying neural networks.",
+   "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/17014/nbnfioulu-202005282217.pdf?isAllowed=y&sequence=1#page=80",
+   "country": "Finland"
+  }
+ ],
+ "findings": [
+  {
+   "title": "An explainable AI survey cites the opening Keras chapter",
+   "venue": "Survey on Explainable AI: From Approaches, Limitations and Applications Aspects",
+   "year": "2023",
+   "work": "K",
+   "role": "Scholarly reach",
+   "note": "Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16. Springer displayed 303 citations to this paper when checked December 15, 2026.",
+   "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y",
+   "metric": 303,
+   "proof": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "ByteDance cites the R book for tuning a production system",
+   "venue": "SkyNet issue detection across three online services",
+   "year": "2024",
+   "work": "R",
+   "role": "Industry",
+   "note": "In section 4.2, the authors cite reference 34 for hyperparameter tuning, including random search followed by grid search. Their data availability statement confirms that the first author’s company integrated SkyNet into its production issue tracker. The citation concerns the method, with no claim of direct code reuse.",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-031-57259-3_8"
+  },
+  {
+   "title": "Los Alamos researchers cite the PyTorch chapter",
+   "venue": "Los Alamos National Laboratory",
+   "role": "Institution",
+   "note": "Harun Ur Rashid is named in the authorship or affiliation record. The accepted manuscript cites “Introduction to PyTorch” (pp. 27–91) twice, in references 34 and 69. Counted once for this paper.",
+   "url": "https://www.nature.com/articles/s41598-026-37063-3_reference.pdf#page=14",
+   "year": "2026",
+   "work": "D",
+   "country": "United States",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/41730933/"
+  },
+  {
+   "title": "Warwick lists 43 pages from the PyTorch book",
+   "venue": "University of Warwick",
+   "year": "2025–26",
+   "work": "D",
+   "role": "Teaching",
+   "note": "Page 3 of the postgraduate module singles out pages 243–285 of the Ketkar and Moolayil edition.",
+   "url": "https://courses.warwick.ac.uk/modules/2025/WM9B7-15.pdf#page=3",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Tsinghua University Press publishes a Chinese edition",
+   "venue": "Keras深度神经网络",
+   "year": "2020",
+   "work": "K",
+   "role": "Translation",
+   "note": "Published in May 2020. Translators 敖富江 (Ao Fujiang), 周云彦 (Zhou Yunyan) and 杜静 (Du Jing) are credited by name. ISBN 9787302551638, 144 pages.",
+   "url": "https://book.douban.com/subject/35069203/",
+   "country": "China"
+  },
+  {
+   "title": "An Edinburgh doctorate cites the CNN chapter",
+   "venue": "Using and Improving Neurosymbolic AI for Biomedical Applications",
+   "year": "2025",
+   "work": "D",
+   "role": "Doctoral research",
+   "note": "Lauren Nicole DeLong · PDF p. 144. Reference 84 cites the chapter on convolutional neural networks.",
+   "url": "https://era.ed.ac.uk/bitstream/handle/1842/44127/DeLongLN_2025.pdf%3Fsequence%3D1%26isAllowed%3Dy#page=144",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "An NIHR-funded skin imaging review cites the CNN guide",
+   "venue": "Systematic review of deep learning image analyses for the diagnosis and monitoring of skin disease",
+   "role": "Publicly funded research",
+   "note": "The Guy’s and St Thomas’ Biomedical Research Centre funded the review. NIHR302258 is an individual fellowship listed separately. Reference 11 in Choy et al.’s systematic review links to the convolutional networks guide.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533565/",
+   "year": "2023",
+   "work": "A Layman’s Guide to Deep Convolutional Neural Networks",
+   "country": "United Kingdom",
+   "proof": "https://www.nature.com/articles/s41746-023-00914-8.pdf#page=11"
+  },
+  {
+   "title": "A seismology paper cites automatic differentiation",
+   "venue": "Multimodal surface wave inversion with automatic differentiation",
+   "year": "2024",
+   "work": "D",
+   "domain": "Geophysics",
+   "role": "Documented use",
+   "note": "The discussion of automatic differentiation and backpropagation cites the chapter on pages 133–145. The researchers use computational graphs for seismic inversion.",
+   "url": "https://academic.oup.com/gji/article/238/1/290/7659841"
+  },
+  {
+   "title": "A dropout prediction study cites the Keras chapter",
+   "venue": "Enhancing high-school dropout identification: a collaborative approach integrating human and machine insights",
+   "year": "2024",
+   "work": "K",
+   "domain": "Education",
+   "role": "Documented use",
+   "note": "Section 3.4.2 cites the introductory Keras chapter (ref. 36) for adding dropout to a six-layer sequential classifier to prevent overfitting.",
+   "url": "https://link.springer.com/article/10.1007/s44217-024-00209-4"
+  },
+  {
+   "title": "A Waterloo and AP&C study cites the feed-forward networks chapter",
+   "venue": "Laser settings for 3D printing with titanium powders",
+   "year": "2024",
+   "work": "D",
+   "role": "Industry",
+   "note": "A joint manufacturing study cites the chapter “Feed-Forward Neural Networks” as reference 26 when explaining how backpropagation reduces error during training. The study investigates laser powder bed fusion.",
+   "url": "https://www.mdpi.com/2411-5134/9/4/87"
+  },
+  {
+   "title": "Basrah lists Smarter Decisions as required reading",
+   "venue": "University of Basrah",
+   "year": "2023",
+   "work": "S",
+   "role": "Teaching",
+   "note": "Page 13 lists the book first under Required Texts, using a shortened subtitle, “IoT and Data Science.”",
+   "url": "https://cloud.uobasrah.edu.iq/uploads/2023/09/14/49694.pdf#page=13",
+   "country": "Iraq"
+  },
+  {
+   "title": "Setúbal lists the R book in a management course",
+   "venue": "Instituto Politécnico de Setúbal",
+   "year": "2026",
+   "work": "R",
+   "role": "Teaching",
+   "note": "The Barreiro School of Technology’s Distribution and Logistics Management degree lists Ramasubramanian and Moolayil in the five-credit course bibliography.",
+   "url": "https://estbarreiro.unips.pt/disciplina-detalhes/?anoletivo=2026&cursoid=513&idUC=16563",
+   "country": "Portugal"
+  },
+  {
+   "title": "Annamalai lists Learn Keras as its first textbook",
+   "venue": "Annamalai University",
+   "year": "2025",
+   "work": "K",
+   "role": "Teaching",
+   "note": "PDF p. 68. 25MCAE204, MCA semester II. First textbook.",
+   "url": "https://annamalaiuniversity.ac.in/studport/download/Handbook/2025/M.C.A%20-%20Two%20years%20%28Regulations%202025-26%29.pdf#page=68",
+   "country": "India"
+  },
+  {
+   "title": "Technical review on the first edition and coauthorship on the second",
+   "venue": "Deep Learning with Python: A Hands-on Introduction",
+   "year": "2017",
+   "work": "",
+   "role": "Technical review",
+   "note": "Nikhil Ketkar. First edition only. The reviewer biography on PDF p. 11 confirms the correct spelling of Moolayil, misspelled on p. 2. He coauthored the second edition.",
+   "url": "https://link.springer.com/content/pdf/bfm:978-1-4842-2766-4/1"
+  },
+  {
+   "title": "Hanoi’s library records two print copies of Learn Keras",
+   "venue": "Hanoi University of Industry",
+   "year": "",
+   "work": "K",
+   "role": "Library collection",
+   "note": "Two print copies, one in reading room 3A and one for lending. Barcodes 071200019 and 161200150.",
+   "url": "https://lib.haui.edu.vn/Opac80/Detail.aspx?f=ddc&id=29576&v=006.31",
+   "country": "Vietnam"
+  },
+  {
+   "title": "An Illinois transportation report cites the neural networks guide",
+   "venue": "Advancing Air Mobility in Illinois",
+   "year": "2024",
+   "work": "A Layman’s Guide to Deep Neural Networks",
+   "role": "Publicly funded research",
+   "note": "The technical report lists Illinois DOT as sponsor under R27-241. Its bibliography links to the neural networks guide on PDF page 143.",
+   "url": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=143",
+   "country": "United States",
+   "proof": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=3"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250">
+<defs>
+<linearGradient id="paper" x2=".85" y2=".3"><stop stop-color="#fffffa"/><stop offset=".65" stop-color="#f3f7ef"/><stop offset="1" stop-color="#b6d7ce"/></linearGradient>
+<pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#72aca3"/></pattern>
+<g id="wing" stroke="#155c59" stroke-linejoin="round">
+<path d="M220 214Q207 222 191 208L33 198 68 135 220 161Z" fill="#0e5752" stroke-width="2"/>
+<path d="M220 209Q205 216 193 203L34 193 68 131 220 160Z" fill="#3e9687"/>
+<path d="M220 204Q181 182 45 188L75 125Q143 122 220 163Z" fill="#daeae0" stroke-width="2"/>
+<path d="M220 202Q179 178 47 184M220 201Q175 174 49 180M220 200Q171 170 51 176M220 199Q175 165 54 172" fill="none" stroke="#569486"/>
+<path d="M220 198Q162 156 55 167L82 108Q170 103 220 159Z" fill="#fdfff8" stroke-width="1.5"/>
+<path d="M220 198Q157 149 64 159L99 93Q166 90 220 159Z" fill="url(#paper)" stroke-width="1.6"/>
+<path d="M220 198Q175 147 76 148L113 85Q173 87 220 159Z" fill="url(#paper)" stroke-width="1.5"/>
+<path d="M106 133Q157 138 196 166M109 128Q157 133 193 158M112 123Q154 127 188 150M115 118Q146 121 171 134M118 113Q145 117 165 127" fill="none" stroke="#8eb4a9"/>
+</g></defs>
+<ellipse cx="220" cy="215" rx="185" ry="8" fill="#e4eeea"/>
+<circle cx="220" cy="125" r="105" fill="#e7f4f0"/><path fill="url(#dots)" d="M30 53h106v97H30zm265 7h107v126H295z"/>
+<g fill="none" stroke="#76aa9f"><path d="M33 155Q198 -55 396 147M48 115Q239 -65 387 164" stroke-dasharray="3 5"/>
+<path d="M87 119 154 69 207 94 245 32 291 79 350 60 316 129 252 107 220 175 207 94 181 129 154 69 245 32 252 107 291 79 316 129M207 94 252 107M154 69 120 40 87 119M181 129 220 175 291 79M350 60 391 119 316 129"/></g>
+<g fill="#19776c" stroke="#fff" stroke-width="2"><circle cx="120" cy="40" r="5"/><circle cx="154" cy="69" r="9"/><circle cx="207" cy="94" r="7"/><circle cx="291" cy="79" r="10"/><circle cx="350" cy="60" r="6"/><circle cx="391" cy="119" r="5"/><g fill="#d08b39"><circle cx="245" cy="32" r="8"/><circle cx="252" cy="107" r="6"/><circle cx="87" cy="119" r="6"/></g></g>
+<use href="#wing"/><use href="#wing" transform="translate(440) scale(-1 1)"/><path d="M220 159v41" stroke="#124d49" stroke-width="2"/><path d="M144 165 114 212 108 200 91 208 123 161Z" fill="#d49b46" stroke="#835623"/></svg>
