@@ -1125,6 +1125,319 @@
    "role": "Journal article",
    "note": "Reference 155 cites An Introduction to Deep Learning and Keras, pages 1–16.",
    "url": "https://link.springer.com/article/10.1007/s44230-023-00038-y"
+  },
+  {
+   "title": "Forecasting af finansielle aktiver",
+   "venue": "Aalborg University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Methodological reliance: appendix explains use of the book to guide LSTM model design and tuning, including a 128-neuron initial layer, comparisons among ten architectures, layer width and dropout heuristics. Official PDF, appendix p. 78 (printed 71); bibliography p. 68.",
+   "url": "https://projekter.aau.dk/projekter/files/334630449/Speciale_10_semester.pdf#page=78",
+   "country": "Denmark"
+  },
+  {
+   "title": "Prediksjon av strømforbruk for private husholdninger: En sammenligning av maskinlæringsmodeller",
+   "venue": "Inland Norway University of Applied Sciences (Handelshøgskolen Innlandet)",
+   "year": "2024",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "Repeated in-text use for regression, ensembles, random forest, gradient boosting, MAE and fitting; book in bibliography. Official thesis PDF, p. 21 (printed p. 20), ensembles.",
+   "url": "https://brage.inn.no/inn-xmlui/bitstream/handle/11250/3136908/no.inn%3Ainspera%3A222954099%3A229286357.pdf?isAllowed=y&sequence=1#page=21",
+   "country": "Norway"
+  },
+  {
+   "title": "Vorhersage von Aktienkursbewegungen der Energiebranche mithilfe maschinellen Lernens und Stimmungserkennung von Beiträgen aus sozialen Medien",
+   "venue": "Hochschule Ruhr West",
+   "year": "2021",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "Figure 2.3, printed p. 19, credits book p. 329 for visual explanation of underfitting, overfitting, and appropriate model fit. Bibliography verified. Official thesis PDF, figure index p. 7.",
+   "url": "https://repositorium.hs-ruhrwest.de/frontdoor/deliver/index/docId/741/file/Masterthesis_Vogt_Digitalversion.pdf#page=7",
+   "country": "Germany"
+  },
+  {
+   "title": "ΕΦΑΡΜΟΓΗ ΑΛΓΟΡΙΘΜΩΝ ΜΗΧΑΝΙΚΗΣ ΜΑΘΗΣΗΣ ΓΙΑ ΤΗΝ ΟΜΑΔΟΠΟΙΗΣΗ ΠΕΛΑΤΩΝ",
+   "venue": "University of Macedonia",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Reference 10, DOI 10.1007/978-1-4842-4240-7_1. Official PDF, bibliography p. 94.",
+   "url": "https://dspace.lib.uom.gr/bitstream/2159/30448/3/MoschotoglouStylianosMsc2024.pdf#page=94",
+   "country": "Greece"
+  },
+  {
+   "title": "Hardware-Software Support for Data Stream Processing in Cloud–Fog Computing Concept",
+   "venue": "University of Kragujevac",
+   "year": "2025",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Reference 126, exact chapter DOI. Official dissertation PDF, p. 120 (printed 109).",
+   "url": "https://www.ftn.kg.ac.rs/download/disertacije/Doktorska_disertacija-Dusan_Markovic.pdf#page=120",
+   "country": "Serbia"
+  },
+  {
+   "title": "Perbandingan Kinerja 3 Model Bahasa IndoBERT untuk Peringkasan Teks pada Dokumen Bahasa Indonesia",
+   "venue": "UIN Sunan Kalijaga Yogyakarta",
+   "year": "2023",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Chapter DOI in bibliography. Official repository PDF, p. 34. Cover and signed committee page identify author; internal Word filename is misleading.",
+   "url": "https://digilib.uin-suka.ac.id/id/eprint/59064/1/21206052001_BAB-I_IV-atau-V_DAFTAR-PUSTAKA.pdf#page=34",
+   "country": "Indonesia"
+  },
+  {
+   "title": "Implémentation et évaluation d’un modèle d’apprentissage automatique pour l’estimation de la valeur marchande de propriétés immobilières",
+   "venue": "Mouloud Mammeri University of Tizi-Ouzou",
+   "year": "2019",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Reference 6, exact title; author fields malformed (duplicate author / S. John). Official repository PDF, bibliography p. 70.",
+   "url": "https://dspace.ummto.dz/server/api/core/bitstreams/8c9e2b00-cfd5-4286-8070-17b4d906b523/content#page=70",
+   "country": "Algeria"
+  },
+  {
+   "title": "Aplicación de técnicas de deep learning en la ayuda al diagnóstico de la enfermedad de Alzheimer",
+   "venue": "University of Valladolid",
+   "year": "2020",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Printed pp. 55–56 cite optimization methods SGD and Adam. Official PDF, bibliography p. 128; exact date not confirmed on cover.",
+   "url": "https://uvadoc.uva.es/bitstream/handle/10324/43256/TFG-G4442.pdf?sequence=1#page=128",
+   "country": "Spain"
+  },
+  {
+   "title": "Reconocimiento automático de emociones en la música utilizando aprendizaje máquina",
+   "venue": "University of Seville",
+   "year": "2021",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Reference 39. Official PDF, p. 65.",
+   "url": "https://idus.us.es/server/api/core/bitstreams/9455acd5-763f-4b5c-9a28-6f0932992365/content#page=65",
+   "country": "Spain"
+  },
+  {
+   "title": "Fine-grained Type Prediction of Entities using Knowledge Graph Embeddings",
+   "venue": "Karlsruhe Institute of Technology",
+   "year": "2019",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Reference 15. Official PDF, p. 54 (printed 40).",
+   "url": "https://publikationen.bibliothek.kit.edu/1000100007/48226265#page=54",
+   "country": "Germany"
+  },
+  {
+   "title": "Accelerating cavity fault prediction using deep learning at Jefferson Laboratory",
+   "venue": "Machine Learning: Science and Technology",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6, reference 22, exact DOI. Official lab manuscript PDF p. 13 (printed 12).",
+   "url": "https://misportal.jlab.org/sti/publications/21003/attachments/12869/Rahman_2024_Mach._Learn.__Sci._Technol._5_035078.pdf#page=13",
+   "country": "United States",
+   "proof": "https://misportal.jlab.org/sti/publications/21003"
+  },
+  {
+   "title": "Impact of Parameter Tuning for Optimizing Deep Neural Network Models for Predicting Software Faults",
+   "venue": "Scientific Programming",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "K5 reference 36; literature review discusses regularization, model hyperparameters and deployment.",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1155/2021/6662932"
+  },
+  {
+   "title": "A facial expression recognition network using hybrid feature extraction",
+   "venue": "PLOS ONE",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 reference 3, including chapter pages.",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0312359"
+  },
+  {
+   "title": "Mapping burnt areas using very high-resolution imagery and deep learning algorithms - a case study in Bandipur, India",
+   "venue": "PLOS ONE",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 reference 42.",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0327125",
+   "country": "India"
+  },
+  {
+   "title": "CNN-LSTM-RF integration for predicting Mississippi River discharge dynamics",
+   "venue": "Acta Geophysica",
+   "year": "2025",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6, publisher references contain exact chapter title and page range.",
+   "url": "https://link.springer.com/article/10.1007/s11600-025-01719-x"
+  },
+  {
+   "title": "Efficient Vision Transformers for Autonomous Off-Road Perception Systems",
+   "venue": "Journal of Computer and Communications",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 ref 8. Acknowledgments report NSF and US Army research support; this does not establish direct adoption by either funder.",
+   "url": "https://www.scirp.net/journal/paperinformation?paperid=136447",
+   "country": "United States"
+  },
+  {
+   "title": "Multi-Class Classification for Predicting Customer Satisfaction: Application of machine learning methods to predict customer satisfaction at IKEA",
+   "venue": "Umeå University",
+   "year": "2023",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "R, bibliography PDF p. 51; in-text discussion of random search for hyperparameter optimization, printed p. 16, cites book pp. 341–352. Thesis uses IKEA data; not evidence of corporate textbook adoption.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1766655/FULLTEXT01.pdf#page=51",
+   "country": "Sweden"
+  },
+  {
+   "title": "Resonant inelastic x-ray scattering in warm-dense Fe compounds beyond the SASE FEL resolution limit",
+   "venue": "Communications Physics",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D2, ref 33, Introduction to PyTorch. Author affiliations include Oxford, UK STFC Rutherford Appleton Laboratory Central Laser Facility; Germany European XFEL, HZDR/CASUS; French CNRS and Sorbonne; University of Rochester Laboratory for Laser Energetics; Osaka University, among others. Acknowledgments include STFC, EPSRC, Royal Society, US DOE NNSA award DE-NA0004144 and ERC Horizon 2020 grant 670787 (specific author support as noted in paper). One paper, not one citation per institution.",
+   "url": "https://doi.org/10.1038/s42005-024-01752-0",
+   "proof": "https://www.nature.com/articles/s42005-024-01752-0.pdf#page=8"
+  },
+  {
+   "title": "A Deep Fusion uNet for Mapping Forests at Tree Species Levels with Multi-Temporal High Spatial Resolution Satellite Imagery",
+   "venue": "Remote Sensing",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "K1, reference 43. Chinese Academy of Forestry and NFGA key laboratory; Ministry of Natural Resources affiliation. Funding CAFYBB2021ZB002 and 21-Y20B01-9001-19/22.",
+   "url": "https://www.mdpi.com/2072-4292/13/18/3613",
+   "country": "China"
+  },
+  {
+   "title": "A revision of NASA SeaDAS atmospheric correction algorithm over turbid waters with artificial Neural Networks estimated remote-sensing reflectance in the near-infrared",
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Learn Keras cited in section 2.2.2 for Keras framework. Author affiliations include State Key Laboratory of Marine Environmental Science at Xiamen University, UMass Boston and Ocean University of China. NSFC and SanMing New Infrastructure Industry Development Limited Company funding. NASA Ocean Biology Processing Group acknowledged for data/software, NOT NASA authorship, funding or adoption.",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2022.10.014",
+   "country": "China",
+   "proof": "https://cocc.xmu.edu.cn/1-s2.0-S0924271622002829-main.pdf#page=3"
+  },
+  {
+   "title": "On the use of graph neural networks and shape-function-based gradient computation in the deep energy method",
+   "venue": "International Journal for Numerical Methods in Engineering",
+   "year": "2023",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D4, reference 29, Automatic Differentiation in Deep Learning. Diab Abueidda and Seid Koric listed with National Center for Supercomputing Applications, University of Illinois Urbana-Champaign. NCSA is a university-based supercomputing research center, not a US DOE national laboratory.",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1002/nme.7146",
+   "country": "United States"
+  },
+  {
+   "title": "Development of Artificial Intelligence/Machine Learning (AI/ML) Models for Methane Emissions Forecasting in Seaweed",
+   "venue": "Methane",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6, reference 28, Convolutional Neural Networks. Funding explicitly US DOE Minority Serving Institution Partnership Program, managed by Savannah River National Laboratory, BSRA TOA 0000603090. This is funded research, not proof of SRNL staff authorship or course adoption.",
+   "url": "https://www.mdpi.com/2674-0389/3/3/28"
+  },
+  {
+   "title": "Compressive Strength Prediction of Fly Ash-Based Concrete Using Single and Hybrid Machine Learning Models",
+   "venue": "Buildings",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 ref 60; in-text citation alongside ref 61 in explanation of updating convolution kernel weights and bias. Weiping Li affiliated with Taizhou Dongsheng Construction Investment Corporation, China; other authors Jeonju University and Northwest Normal University. Industry-coauthored experimental research, not deployed production.",
+   "url": "https://www.mdpi.com/2075-5309/14/10/3299",
+   "country": "China"
+  },
+  {
+   "title": "Efficient prediction of runway visual range by using a hybrid CNN-LSTM network architecture for aviation services",
+   "venue": "Theoretical and Applied Climatology",
+   "year": "2024",
+   "work": "K",
+   "role": "Journal article",
+   "note": "K1 in publisher bibliography. Section 4 cites Moolayil for Keras implementation. Anand Shankar affiliated with India Meteorological Department, Ministry of Earth Sciences, Government of India, and NIT Patna. Actual weather observations from Jay Prakash Narayan International Airport Patna; research/experimental models, not confirmed operational use by airport. Related early-warning paper DOI 10.1007/s42452-023-05350-7 not counted (no author reference found).",
+   "url": "https://link.springer.com/article/10.1007/s00704-023-04751-3",
+   "country": "India",
+   "proof": "https://www.researchgate.net/publication/376046610_Efficient_prediction_of_runway_visual_range_by_using_a_hybrid_CNN-LSTM_network_architecture_for_aviation_services"
+  },
+  {
+   "title": "Towards Migrating Neural Network Implementations",
+   "venue": "ACM AIware",
+   "year": "2026",
+   "work": "D",
+   "role": "Conference paper",
+   "note": "D6 ref 25 in accessible preprint (2026 revision); institutional portal confirms ACM AIware 2026 proceedings, pp. 268–277. Authors affiliated with Luxembourg Institute of Science and Technology and University of Luxembourg. Conference page explicitly lists Honorable Mention Paper Award. Evaluated automated framework migration, no evidence commercial deployment. Published version reference text still to recheck; preprint/publication counted as one.",
+   "url": "https://arxiv.org/pdf/2511.02610#page=11",
+   "country": "Luxembourg",
+   "proof": "https://researchportal.list.lu/publications/detail/towards-migrating-neural-network-implementations"
+  },
+  {
+   "title": "Application of Machine Learning to Predict the Mechanical Properties of High Strength Steel at Elevated Temperature",
+   "venue": "ce/papers",
+   "year": "2022",
+   "work": "K",
+   "role": "Conference paper",
+   "note": "K ref 25, malformed author list but exact title and year match. Loughborough University and University of Southampton. Construction engineering application; academic authorship. Related expanded 2023 paper DOI 10.1016/j.istruc.2023.03.085 not yet verified for separate citation; do not double count.",
+   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cepa.1773",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Detección de perturbaciones en reactores nucleares utilizando redes neuronales",
+   "venue": "Universitat Politècnica de València",
+   "year": "2023",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Universitat Politècnica de València, Escuela Técnica Superior de Ingeniería Industrial. K cited in bibliography printed p77 and illustrations 8, 9, 10, 17 (printed pp12, 13, 14, 27). Simulation-based engineering thesis; not power company deployment or course adoption.",
+   "url": "https://riunet.upv.es/server/api/core/bitstreams/113fc30c-a56b-4b69-a823-74c895451d38/content#page=88",
+   "country": "Spain"
+  },
+  {
+   "title": "Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes",
+   "venue": "German Aerospace Center · arXiv",
+   "year": "2026",
+   "work": "D",
+   "role": "Preprint",
+   "note": "Menti & Lázaro, Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes, arXiv:2603.21730v1 full text, ref 18, section III-B, PDF. · German Aerospace Center (DLR), Institute of Communications and Navigation. D6 exact 2021 coauthored chapter cited in technical discussion of CNNs and neural quantum error correction. Preprint submitted to IEEE; no verified acceptance or publication. Not proof of agency endorsement or operational deployment.",
+   "url": "https://arxiv.org/html/2603.21730v1",
+   "country": "Germany",
+   "proof": "https://arxiv.org/pdf/2603.21730"
+  },
+  {
+   "title": "Assessing the advantages and limitations of quantum neural networks in regression tasks",
+   "venue": "Quantum Machine Intelligence",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "de Lima et al., Assessing the advantages and limitations of quantum neural networks in regression tasks, Quantum Machine Intelligence 8,20 (2026), Springer DOI 10.1007/s42484-026-00370-z, section 3, D4 cited in gradient/automatic differentiation discussion. UFSCar QUANTA group listing. · Quantum ML research in Brazil. Published version confirmed; 2025 arXiv:2509.00854 is the same work, do not double count.",
+   "url": "https://link.springer.com/article/10.1007/s42484-026-00370-z",
+   "country": "Brazil",
+   "proof": "https://quanta.ufscar.br/all-publications/"
+  },
+  {
+   "title": "Advancing workpiece dimension measurement: Integrating AI-based edge detection with machine vision and coordinate measuring systems",
+   "venue": "PLOS ONE",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Saif et al., Advancing workpiece dimension measurement: Integrating AI-based edge detection with machine vision and coordinate measuring systems, PLOS ONE 21(3), 2026, publisher DOI 10.1371/journal.pone.0342797, ref 25; PubMed affiliations. · D book exact authors/2021 edition. Manufacturing measurement research with affiliations UTHM (Malaysia), Sejong University (South Korea) and others; experimental application, not company deployment.",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342797",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/41871139/"
+  },
+  {
+   "title": "Developing machine learning models from multisourced real-world datasets to enhance smart-farming practices",
+   "venue": "Computers and Electronics in Agriculture",
+   "year": "2025",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Lacueva-Pérez et al., Developing machine learning models from multisourced real-world datasets to enhance smart-farming practices, Computers and Electronics in Agriculture 231,110018 (2025), publisher DOI 10.1016/j.compag.2025.110018, author-uploaded full text. · K1 exact chapter DOI, both bibliography and methods text citing Keras in model training. University of Zaragoza, Instituto Tecnológico de Aragón and associated research institutes in Spain. Actual grapevine data and decision support research, not verified commercial deployment.",
+   "url": "https://doi.org/10.1016/j.compag.2025.110018",
+   "country": "Spain",
+   "proof": "https://www.researchgate.net/publication/388849452_Developing_Machine_Learning_Models_from_Multisourced_Real-World_Datasets_to_Enhance_Smart-Farming_Practices"
   }
  ],
  "india": [
@@ -1557,6 +1870,436 @@
    "note": "Page 70 names the 2016 Packt book first under Suggested Text Books.",
    "url": "https://prestigegwl.org/pdf2/Syllabus_2022-26.pdf#page=70",
    "country": "India"
+  },
+  {
+   "title": "Holy Cross College, Tiruchirappalli",
+   "venue": "BCA · Data Science",
+   "year": "2021",
+   "work": "S",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 90. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://hcctrichy.ac.in/contents/academics/syllabus/CA/BCA/2021-2024.pdf#page=90",
+   "country": "India"
+  },
+  {
+   "title": "St. Joseph’s College, Devagiri",
+   "venue": "B.Sc. Computer Science Honours · FYUGP",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 336. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.sjdevagiri.ac.in/uploads/syllabus_tag/231391748_297290116.pdf#page=336",
+   "country": "India"
+  },
+  {
+   "title": "Parishkar College of Global Excellence",
+   "venue": "BCA AI · Introduction to Data Science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 14. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://pcge.parishkar.org/Syllabi/ComputerScience/Syllabus/SyllabusBCAArtificialIntelligence.pdf#page=14",
+   "country": "India"
+  },
+  {
+   "title": "R. A. Podar College of Commerce and Economics",
+   "venue": "M.Com Business Analytics · Introduction to Data Science I",
+   "year": "2023",
+   "work": "S",
+   "role": "Suggested reading",
+   "note": "Institution-hosted syllabus, PDF p. 10. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.rapodar.ac.in/pdf/M.Com%20BA%20Syllabus-%202023-24.pdf#page=10",
+   "country": "India"
+  },
+  {
+   "title": "Sacred Heart College",
+   "venue": "B.Sc. Computer Science Honours · FYUGP",
+   "year": "2024",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 145. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://sacredheartcollege.ac.in/wp-content/uploads/2022/07/BSc-Computer-science-Syllabus-2024.pdf#page=145",
+   "country": "India"
+  },
+  {
+   "title": "Yeshwantrao Chavan College of Engineering",
+   "venue": "B.Tech AI & Data Science · deep learning curriculum",
+   "year": "2023",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 167. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://ycce.edu/wp-content/uploads/2026/07/FinaI_1-8-Sem_SoE_Syllab_2023_ADS_23-24_onwards.pdf#page=167",
+   "country": "India"
+  },
+  {
+   "title": "Chaudhary Devi Lal University",
+   "venue": "B.Tech AIML · Introduction to Data Science",
+   "year": "2023",
+   "work": "S",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 282. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://cdlu.ac.in/assets/admin/miscellaneous/depsyllabi/Annexure%20TTT%20Final_Scheme___Syllabus_B._Tech_AIML__2023-24_Sem._III_to_VIII.pdf#page=282",
+   "country": "India"
+  },
+  {
+   "title": "Guru Nanak Institute of Technology",
+   "venue": "B.Tech IT · Data Science (IT801A)",
+   "year": "2021",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 217. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://gnit.ac.in/wp-content/uploads/2025/07/IT_R21_Full-Syllabus_JISCE_NIT_GNITUpdated-on-23.07.2025.pdf#page=217",
+   "country": "India"
+  },
+  {
+   "title": "Loyola-ICAM College of Engineering and Technology",
+   "venue": "BE CSE · R2024 curriculum",
+   "year": "2024",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 191. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://licet.ac.in/wp-content/uploads/2026/07/R2024_CSE_Curriculum_Syllabus_09072026.pdf#page=191",
+   "country": "India"
+  },
+  {
+   "title": "CARE College of Engineering",
+   "venue": "ME CSE (AI & ML) · R2026 curriculum",
+   "year": "2026",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 26. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://care.ac.in/engineering/wp-content/uploads/sites/7/2026/07/R2026-ME-CSE_Curriculum-and-Syllabi-with-cover.pdf#page=26",
+   "country": "India"
+  },
+  {
+   "title": "Gurukula Kangri (Deemed to be University)",
+   "venue": "B.Tech CSE · data science syllabus",
+   "year": "2019",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 139. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://gkv.ac.in/fileupload/syllabus/CSE/Year3.pdf#page=139",
+   "country": "India"
+  },
+  {
+   "title": "Dr. D. Y. Patil School of Science and Technology",
+   "venue": "B.Tech Computer Science and Design · data analytics",
+   "year": "2023",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 67. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://dypsst.dpu.edu.in/documents/syllabus/syllabus-btcsd-2023-24.pdf#page=67",
+   "country": "India"
+  },
+  {
+   "title": "Sethu Institute of Technology",
+   "venue": "AI & ML curriculum",
+   "year": "2025",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 168. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://sethu.ac.in/dept/AIML/ot/26b.pdf#page=168",
+   "country": "India"
+  },
+  {
+   "title": "The Apollo University",
+   "venue": "B.Tech CSE AI & Data Science · Foundation of Data Science",
+   "year": "2024",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 125. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://apollouniversity.edu.in/wp-content/uploads/2024/07/CSE_AI_DS_UoL_syllabus.pdf#page=125",
+   "country": "India"
+  },
+  {
+   "title": "Bengaluru City University",
+   "venue": "BCA Data Science · Foundations of Data Science (24BCA32)",
+   "year": "",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 9. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://bcu.ac.in/uploads/syllabus/ug_sep/III_and_IV_Sem_SEP_Syllabus/Science%20Faculty/BCA%20(DS)%20UG%20SEP-%20III%20&%20IV%20Sem.pdf#page=9",
+   "country": "India"
+  },
+  {
+   "title": "PRIST University",
+   "venue": "B.Tech CSE AIML · deep learning",
+   "year": "2024",
+   "work": "K",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 84. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.prist.ac.in/wp-content/uploads/2025/03/B.Tech_.CSEAIML-2024-Reg.pdf#page=84",
+   "country": "India"
+  },
+  {
+   "title": "Nalla Narasimha Reddy Education Society’s Group of Institutions",
+   "venue": "B.Tech CSE · Introduction to Data Science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 67. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.nrcmec.org/pdf/Syllabus/CSE/R20/CSE-NR20.pdf#page=67",
+   "country": "India"
+  },
+  {
+   "title": "Dr. Mahalingam College of Engineering and Technology",
+   "venue": "BE CSE · data science curriculum",
+   "year": "2023",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 155. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://drmcet.ac.in/wp-content/uploads/2025/07/2023_B.E.CSE_.pdf#page=155",
+   "country": "India"
+  },
+  {
+   "title": "Mepco Schlenk Engineering College",
+   "venue": "B.Tech IT · R2023 deep learning curriculum",
+   "year": "2023",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 263. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.mepcoeng.ac.in/docs/syllabus/R2023/UG/R2023-IT-BIT.pdf#page=263",
+   "country": "India"
+  },
+  {
+   "title": "KCG College of Technology",
+   "venue": "ME CSE · deep learning curriculum",
+   "year": "2021",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 67. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://kcgcollege.ac.in/pdf/cse/ME-CSE-curriculum-and-syllabus-2021.pdf#page=67",
+   "country": "India"
+  },
+  {
+   "title": "GRT Institute of Engineering and Technology",
+   "venue": "B.Tech AI & Data Science · deep learning curriculum",
+   "year": "2026",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 220. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://grt.edu.in/wp-content/uploads/2026/07/AIDS-Curriculum-and-Syllabi.pdf#page=220",
+   "country": "India"
+  },
+  {
+   "title": "Lingaya’s Vidyapeeth",
+   "venue": "MCA curriculum",
+   "year": "2022",
+   "work": "S",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 49. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.lingayasvidyapeeth.edu.in/sanmax/wp-content/uploads/2024/01/MCA-2022-2024.pdf#page=49",
+   "country": "India"
+  },
+  {
+   "title": "Invertis University",
+   "venue": "B.Tech CSE Cloud Computing · data science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 16. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.invertisuniversity.ac.in/uploads/pdf/b.tech.cse-cloud-computing4year.pdf#page=16",
+   "country": "India"
+  },
+  {
+   "title": "Dr. D. Y. Patil School of Science and Technology",
+   "venue": "MCA · data science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 4. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://dypsst.dpu.edu.in/documents/syllabus/mca-programme-from-2nd-year-semester-iii-vi.pdf#page=4",
+   "country": "India"
+  },
+  {
+   "title": "Chaudhary Devi Lal University",
+   "venue": "B.Tech CSE · Introduction to Data Science",
+   "year": "2022",
+   "work": "S",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 221. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://cdlu.ac.in/assets/admin/miscellaneous/examination/Annexure%20QQQ%20Final%20Scheme%20&%20Syllabus%20B.%20Tech.%20(CSE)%202022-23%20%20Sem.%20V%20to%20VIII%20(1).pdf#page=221",
+   "country": "India"
+  },
+  {
+   "title": "Rohini College of Engineering and Technology",
+   "venue": "MCA · deep learning curriculum",
+   "year": "2024",
+   "work": "K",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 159. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.rcet.org.in/uploads/files/Syllabus/MCA-CURRICULUM-2024.pdf#page=159",
+   "country": "India"
+  },
+  {
+   "title": "Kamaraj College",
+   "venue": "M.Sc. Computer Science with AI · deep learning",
+   "year": "2025",
+   "work": "K",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 70. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://kamarajcollege.ac.in/wp-content/uploads/M.Sc.,%20Computer%20Science%20%20with%20Artificial%20Intelligene%20Semester%20I%20-%20IV%202025-26.pdf#page=70",
+   "country": "India"
+  },
+  {
+   "title": "SAFI Institute of Advanced Study",
+   "venue": "B.Sc. Computer Science · FYUGP",
+   "year": "",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 333. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.sias.edu.in/docs/syllabus/B-Sc-Computer-Science.pdf#page=333",
+   "country": "India"
+  },
+  {
+   "title": "Rajalakshmi Engineering College",
+   "venue": "B.Tech AI & Data Science · open elective data science",
+   "year": "2023",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 216. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://cms.rajalakshmi.org/api/media/file/R2023-BTechAIDS-CurriculumandSyllabus.pdf#page=216",
+   "country": "India"
+  },
+  {
+   "title": "S. A. Engineering College",
+   "venue": "BE CSE AIML · R2020A curriculum",
+   "year": "2020",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 104. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.saec.ac.in/assets/images/aiml/curriculum/B.E-CSEAIML-2020A-syallbus.pdf#page=104",
+   "country": "India"
+  },
+  {
+   "title": "Indra Ganesan College of Engineering",
+   "venue": "ME CSE · Deep Learning (24PCS027)",
+   "year": "2024",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 42. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://igceng.com/assets/pdf/syllabus/r2024/me-cse-r2024.pdf#page=42",
+   "country": "India"
+  },
+  {
+   "title": "Anand Institute of Higher Technology",
+   "venue": "B.Tech AI & Data Science · R2025 curriculum",
+   "year": "2025",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 171. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://aiht.ac.in/vendor/pdf/R2025/B.Tech%20AIDS%20R2025%20Syllabus.pdf#page=171",
+   "country": "India"
+  },
+  {
+   "title": "Sri Siddhartha Institute of Technology",
+   "venue": "M.Tech CSE curriculum",
+   "year": "",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 43. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://ssahe.edu.in/ssit/BE_Syllabus/MTECH/MTech_Year-I_CSE.pdf#page=43",
+   "country": "India"
+  },
+  {
+   "title": "PSG Institute of Technology and Applied Research",
+   "venue": "Neural Networks and Deep Learning (25CSP24)",
+   "year": "2026",
+   "work": "K",
+   "role": "Listed reading",
+   "note": "Institution-hosted syllabus, PDF p. 108. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://psgitech.ac.in/assets/pdf/autonomous_syllabi/2026/SYLLABI/rev5/CSE.pdf#page=108",
+   "country": "India"
+  },
+  {
+   "title": "National College, Tiruchirappalli",
+   "venue": "B.Sc. CS · Introduction to Data Science (U22CS12E)",
+   "year": "",
+   "work": "S",
+   "role": "Textbook",
+   "note": "Institution-hosted syllabus, PDF p. 29. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.nct.ac.in/pdf/B.Sc%20CS_Syllabus%20with%20mapping.pdf#page=29",
+   "country": "India"
+  },
+  {
+   "title": "Sona College of Technology",
+   "venue": "MCA · Introduction to Data Science",
+   "year": "",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 4. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.sonatech.ac.in/assets/documents/skills-programmes/Data%20Analytics.pdf#page=4",
+   "country": "India"
+  },
+  {
+   "title": "Kavayitri Bahinabai Chaudhari North Maharashtra University",
+   "venue": "MCA · Data Science (MCA-428 A)",
+   "year": "2024",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 39. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://nmu.ac.in/Portals/7/Examination/Syllabi/SOCS%20NEP_MCA_I_2024-25_26-10-2024.pdf#page=39",
+   "country": "India"
+  },
+  {
+   "title": "Anand Institute of Higher Technology",
+   "venue": "ME CSE · R2024 curriculum",
+   "year": "2024",
+   "work": "K",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 82. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://aiht.ac.in/vendor/pdf/R2024/M.E-CSE-REGULATIONS%202024.pdf#page=82",
+   "country": "India"
+  },
+  {
+   "title": "J. B. Institute of Engineering and Technology",
+   "venue": "B.Tech AI & DS · Introduction to Data Science (BTA1DO1)",
+   "year": "2022",
+   "work": "S",
+   "role": "Reference",
+   "note": "Institution-hosted syllabus, PDF p. 194. Exact author and book title appear in the reading bibliography. Role reflects the heading where clear; not proof of purchase or classroom use.",
+   "url": "https://www.jbiet.edu.in/acadamics/R22_AIDS.pdf#page=194",
+   "country": "India"
+  },
+  {
+   "title": "University of Delhi",
+   "venue": "CC7, Introduction to Big Data Analytics; Basics of ML, DL methods algorithms (60 hours), PG Diploma in Bioinformatics, Computational Biology and Drug Discovery",
+   "year": "2022",
+   "work": "K",
+   "role": "Reference",
+   "note": "Approved Academic Council syllabus dated 3 Aug 2022; p. 30, reference for units 1–6. Previously Delhi was recorded as a library holding, not this teaching record.",
+   "url": "https://acbrdu.edu/pdf/06092022_148_Appendix-CXLVIII-Approved_Syllabus_AC_EC.pdf#page=30",
+   "country": "India"
+  },
+  {
+   "title": "Changu Kana Thakur Arts, Commerce & Science College",
+   "venue": "M.Sc. II Computer Science, semester IV, Deep Learning (4 credits, 60 hours)",
+   "year": "2023",
+   "work": "K",
+   "role": "Textbook",
+   "note": "Listed third under Text Books. PDF p. 96. College-hosted combined postgraduate syllabus.",
+   "url": "https://www.ckthakurcollege.net/maindesign/assets/pdf_files/Academics/Departments/Science/ComputerSciencePGSyllabus26-05-2023-16-11-37-318.pdf#page=96",
+   "country": "India"
+  },
+  {
+   "title": "Changu Kana Thakur Arts, Commerce & Science College",
+   "venue": "M.Sc. I Data Analytics, semester II, Python Programming II, PDA2PY2 (4 credits)",
+   "year": "2023",
+   "work": "K",
+   "role": "Reference",
+   "note": "Reference books section, following the three teaching units; exact document page not independently recovered.",
+   "url": "https://www.ckthakurcollege.net/maindesign/assets/pdf_files/Academics/Departments/Science/ComputerSciencePGSyllabus26-05-2023-16-11-37-318.pdf",
+   "country": "India"
+  },
+  {
+   "title": "Changu Kana Thakur Arts, Commerce & Science College",
+   "venue": "M.Sc. II Data Analytics, semester III, Deep Learning, Paper I (4 credits)",
+   "year": "2023",
+   "work": "K",
+   "role": "Textbook",
+   "note": "Third textbook. Exact document page not independently recovered.",
+   "url": "https://www.ckthakurcollege.net/maindesign/assets/pdf_files/Academics/Departments/Science/ComputerSciencePGSyllabus26-05-2023-16-11-37-318.pdf",
+   "country": "India"
   }
  ],
  "international": [
@@ -1579,16 +2322,6 @@
    "note": "Page 3 lists the 2016 Packt title under Essential books, with the shortened subtitle “IoT and Data Science.”",
    "url": "https://gate.alazhar.edu.ps/empcv/desc_rpt.aspx?vcou=ITSE5306#page=3",
    "country": "Palestine"
-  },
-  {
-   "title": "University of Warwick",
-   "venue": "Artificial Intelligence & Deep Learning · WM9B7-15",
-   "year": "2025–26",
-   "work": "D",
-   "role": "Indicative reading",
-   "note": "Page 3 of the postgraduate module singles out pages 243–285 of the Ketkar and Moolayil edition.",
-   "url": "https://courses.warwick.ac.uk/modules/2025/WM9B7-15.pdf#page=3",
-   "country": "United Kingdom"
   },
   {
    "title": "Universidad Politécnica de Madrid",
@@ -1668,7 +2401,8 @@
    "role": "Module reading",
    "note": "The environmental engineering handbook lists the book first in the literature for Erfassen von Umweltdaten, page 105.",
    "url": "https://www.th-owl.de/files/webs/bu/download/Bauen_und_Umwelt/Umwelt/Unterlagen_Studium/th-owl_Modulhandbuch_UW_2024.pdf#page=105",
-   "country": "Germany"
+   "country": "Germany",
+   "proof": "https://www.th-owl.de/files/webs/llg/download/20-PrecisionFarming/Modulhandbuch_20240108.pdf#page=30"
   },
   {
    "title": "Technische Hochschule Ostwestfalen-Lippe",
@@ -2314,6 +3048,127 @@
    "note": "Karl Ekström · PDF page 18 credits the article as the source for a neural network diagram.",
    "url": "https://uu.diva-portal.org/smash/get/diva2%3A1390946/FULLTEXT01.pdf#page=18",
    "country": "Sweden"
+  },
+  {
+   "title": "Forecasting af finansielle aktiver",
+   "venue": "Aalborg University",
+   "year": "2020",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Alex Korsgaard Pedersen and Michael Linddal Thomsen; master's thesis, 2020; *Forecasting af finansielle aktiver* (Forecasting Financial Assets); supervisor Roman Jurowetzki · Methodological reliance: appendix explains use of the book to guide LSTM model design and tuning, including a 128-neuron initial layer, comparisons among ten architectures, layer width and dropout heuristics. Official PDF, appendix p. 78 (printed 71); bibliography p. 68.",
+   "url": "https://projekter.aau.dk/projekter/files/334630449/Speciale_10_semester.pdf#page=78",
+   "country": "Denmark",
+   "proof": "https://projekter.aau.dk/projekter/files/334630449/Speciale_10_semester.pdf#page=68"
+  },
+  {
+   "title": "Prediksjon av strømforbruk for private husholdninger: En sammenligning av maskinlæringsmodeller",
+   "venue": "Inland Norway University of Applied Sciences (Handelshøgskolen Innlandet)",
+   "year": "2024",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "Kristin Høisveen Evensen and Elena Mathisen; master's, 2024, economics and leadership / digital leadership and business analytics; *Prediksjon av strømforbruk for private husholdninger: En sammenligning av maskinlæringsmodeller* · Repeated in-text use for regression, ensembles, random forest, gradient boosting, MAE and fitting; book in bibliography. Official thesis PDF, p. 21 (printed p. 20), ensembles.",
+   "url": "https://brage.inn.no/inn-xmlui/bitstream/handle/11250/3136908/no.inn%3Ainspera%3A222954099%3A229286357.pdf?isAllowed=y&sequence=1#page=21",
+   "country": "Norway"
+  },
+  {
+   "title": "Vorhersage von Aktienkursbewegungen der Energiebranche mithilfe maschinellen Lernens und Stimmungserkennung von Beiträgen aus sozialen Medien",
+   "venue": "Hochschule Ruhr West",
+   "year": "2021",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "Jan Vogt; master's Informatik, 2021; *Vorhersage von Aktienkursbewegungen der Energiebranche mithilfe maschinellen Lernens und Stimmungserkennung von Beiträgen aus sozialen Medien* · Figure 2.3, printed p. 19, credits book p. 329 for visual explanation of underfitting, overfitting, and appropriate model fit. Bibliography verified. Official thesis PDF, figure index p. 7.",
+   "url": "https://repositorium.hs-ruhrwest.de/frontdoor/deliver/index/docId/741/file/Masterthesis_Vogt_Digitalversion.pdf#page=7",
+   "country": "Germany"
+  },
+  {
+   "title": "ΕΦΑΡΜΟΓΗ ΑΛΓΟΡΙΘΜΩΝ ΜΗΧΑΝΙΚΗΣ ΜΑΘΗΣΗΣ ΓΙΑ ΤΗΝ ΟΜΑΔΟΠΟΙΗΣΗ ΠΕΛΑΤΩΝ",
+   "venue": "University of Macedonia",
+   "year": "2024",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Stylianos Moschotoglou; master's Information Systems, March 2024; *ΕΦΑΡΜΟΓΗ ΑΛΓΟΡΙΘΜΩΝ ΜΗΧΑΝΙΚΗΣ ΜΑΘΗΣΗΣ ΓΙΑ ΤΗΝ ΟΜΑΔΟΠΟΙΗΣΗ ΠΕΛΑΤΩΝ* (ML algorithms for customer grouping) · Reference 10, DOI 10.1007/978-1-4842-4240-7_1. Official PDF, bibliography p. 94.",
+   "url": "https://dspace.lib.uom.gr/bitstream/2159/30448/3/MoschotoglouStylianosMsc2024.pdf#page=94",
+   "country": "Greece"
+  },
+  {
+   "title": "Hardware-Software Support for Data Stream Processing in Cloud–Fog Computing Concept",
+   "venue": "University of Kragujevac",
+   "year": "2025",
+   "work": "K",
+   "role": "Doctoral dissertation",
+   "note": "Dušan B. Marković; doctoral dissertation, 2025; *Hardware-Software Support for Data Stream Processing in Cloud–Fog Computing Concept* · Reference 126, exact chapter DOI. Official dissertation PDF, p. 120 (printed 109).",
+   "url": "https://www.ftn.kg.ac.rs/download/disertacije/Doktorska_disertacija-Dusan_Markovic.pdf#page=120",
+   "country": "Serbia"
+  },
+  {
+   "title": "Perbandingan Kinerja 3 Model Bahasa IndoBERT untuk Peringkasan Teks pada Dokumen Bahasa Indonesia",
+   "venue": "UIN Sunan Kalijaga Yogyakarta",
+   "year": "2023",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Herwinsyah; master's Informatics, 2023; *Perbandingan Kinerja 3 Model Bahasa IndoBERT untuk Peringkasan Teks pada Dokumen Bahasa Indonesia* · Chapter DOI in bibliography. Official repository PDF, p. 34. Cover and signed committee page identify author; internal Word filename is misleading.",
+   "url": "https://digilib.uin-suka.ac.id/id/eprint/59064/1/21206052001_BAB-I_IV-atau-V_DAFTAR-PUSTAKA.pdf#page=34",
+   "country": "Indonesia"
+  },
+  {
+   "title": "Implémentation et évaluation d’un modèle d’apprentissage automatique pour l’estimation de la valeur marchande de propriétés immobilières",
+   "venue": "Mouloud Mammeri University of Tizi-Ouzou",
+   "year": "2019",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Hacene Bellahmer; master's Computer Science, 2019/2020; *Implémentation et évaluation d’un modèle d’apprentissage automatique pour l’estimation de la valeur marchande de propriétés immobilières* · Reference 6, exact title; author fields malformed (duplicate author / S. John). Official repository PDF, bibliography p. 70.",
+   "url": "https://dspace.ummto.dz/server/api/core/bitstreams/8c9e2b00-cfd5-4286-8070-17b4d906b523/content#page=70",
+   "country": "Algeria"
+  },
+  {
+   "title": "Aplicación de técnicas de deep learning en la ayuda al diagnóstico de la enfermedad de Alzheimer",
+   "venue": "University of Valladolid",
+   "year": "2020",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Arancha Abad Martín; bachelor's telecommunications engineering, repository result circa 2020; *Aplicación de técnicas de deep learning en la ayuda al diagnóstico de la enfermedad de Alzheimer* · Printed pp. 55–56 cite optimization methods SGD and Adam. Official PDF, bibliography p. 128; exact date not confirmed on cover.",
+   "url": "https://uvadoc.uva.es/bitstream/handle/10324/43256/TFG-G4442.pdf?sequence=1#page=128",
+   "country": "Spain"
+  },
+  {
+   "title": "Reconocimiento automático de emociones en la música utilizando aprendizaje máquina",
+   "venue": "University of Seville",
+   "year": "2021",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Ana Parra Galindo; bachelor's engineering, 2021; *Reconocimiento automático de emociones en la música utilizando aprendizaje máquina* · Reference 39. Official PDF, p. 65.",
+   "url": "https://idus.us.es/server/api/core/bitstreams/9455acd5-763f-4b5c-9a28-6f0932992365/content#page=65",
+   "country": "Spain"
+  },
+  {
+   "title": "Fine-grained Type Prediction of Entities using Knowledge Graph Embeddings",
+   "venue": "Karlsruhe Institute of Technology",
+   "year": "2019",
+   "work": "K",
+   "role": "Undergraduate thesis",
+   "note": "Radina Sofronova; bachelor's thesis, 2019; *Fine-grained Type Prediction of Entities using Knowledge Graph Embeddings* · Reference 15. Official PDF, p. 54 (printed 40).",
+   "url": "https://publikationen.bibliothek.kit.edu/1000100007/48226265#page=54",
+   "country": "Germany"
+  },
+  {
+   "title": "Multi-Class Classification for Predicting Customer Satisfaction: Application of machine learning methods to predict customer satisfaction at IKEA",
+   "venue": "Umeå University",
+   "year": "2023",
+   "work": "R",
+   "role": "Master’s thesis",
+   "note": "R, bibliography PDF p. 51; in-text discussion of random search for hyperparameter optimization, printed p. 16, cites book pp. 341–352. Thesis uses IKEA data; not evidence of corporate textbook adoption.",
+   "url": "https://www.diva-portal.org/smash/get/diva2%3A1766655/FULLTEXT01.pdf#page=51",
+   "country": "Sweden"
+  },
+  {
+   "title": "Detección de perturbaciones en reactores nucleares utilizando redes neuronales",
+   "venue": "Universitat Politècnica de València",
+   "year": "2023",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Universitat Politècnica de València, Escuela Técnica Superior de Ingeniería Industrial. K cited in bibliography printed p77 and illustrations 8, 9, 10, 17 (printed pp12, 13, 14, 27). Simulation-based engineering thesis; not power company deployment or course adoption.",
+   "url": "https://riunet.upv.es/server/api/core/bitstreams/113fc30c-a56b-4b69-a823-74c895451d38/content#page=88",
+   "country": "Spain"
   }
  ],
  "reviews": [
@@ -2909,6 +3764,86 @@
    "note": "The May 2019 acquisitions list records one copy of the Chinese edition of Smarter Decisions under TP393.4 M858.",
    "url": "https://www.nai.edu.cn/lib/info/1032/9131.htm",
    "country": "China"
+  },
+  {
+   "title": "Massachusetts Institute of Technology",
+   "venue": "University library catalog",
+   "year": "2016",
+   "work": "S",
+   "role": "Catalog listing",
+   "note": "MIT Libraries author search, book record; full-text options displayed Catalog availability is not teaching use.",
+   "url": "https://mit.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9935120355306761&vid=01MIT_INST%3AMIT&context=L&search_scope=all&lang=en&tab=all",
+   "country": "United States"
+  },
+  {
+   "title": "Massachusetts Institute of Technology",
+   "venue": "University library catalog",
+   "year": "2019",
+   "work": "K",
+   "role": "Catalog listing",
+   "note": "MIT Libraries author search, book record; individual availability not inspected Catalog availability is not teaching use.",
+   "url": "https://mit.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9935070062806761&vid=01MIT_INST%3AMIT&context=L&search_scope=all&lang=en&tab=all",
+   "country": "United States"
+  },
+  {
+   "title": "Massachusetts Institute of Technology",
+   "venue": "University library catalog",
+   "year": "2021",
+   "work": "D",
+   "role": "Catalog listing",
+   "note": "Full local catalog record, electronic resource, full-text options: O'Reilly Online Learning (MIT authentication required), SpringerLink Books Professional and Applied Computing; e-ISBN 9781484253649; OCLC 1246247219 Catalog availability is not teaching use.",
+   "url": "https://mit.primo.exlibrisgroup.com/nde/fulldisplay?vid=01MIT_INST:NDE&context=L&search_scope=all&lang=en&tab=all&docid=alma9935159247906761",
+   "country": "United States"
+  },
+  {
+   "title": "Massachusetts Institute of Technology",
+   "venue": "University library catalog",
+   "year": "2019",
+   "work": "R",
+   "role": "Catalog listing",
+   "note": "MIT Libraries author search, book record; individual availability not inspected Catalog availability is not teaching use.",
+   "url": "https://mit.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9935078462306761&vid=01MIT_INST%3AMIT&context=L&search_scope=all&lang=en&tab=all",
+   "country": "United States"
+  },
+  {
+   "title": "University of Hong Kong",
+   "venue": "University library catalog",
+   "year": "2016",
+   "work": "S",
+   "role": "Catalog listing",
+   "note": "HKU's institution-only book catalog, Packt, online access shown Catalog availability is not teaching use.",
+   "url": "https://julac-hku.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991045075709803414&context=L&vid=852JULAC_HKU:HKU&lang=en&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=creator%2Ccontains%2CJojo%20Moolayil%2CAND&mode=advanced&pfilter=rtype%2Cexact%2Cbooks",
+   "country": "Hong Kong"
+  },
+  {
+   "title": "University of Hong Kong",
+   "venue": "University library catalog",
+   "year": "2019",
+   "work": "K",
+   "role": "Catalog listing",
+   "note": "HKU institution-only book catalog, Apress, online access shown Catalog availability is not teaching use.",
+   "url": "https://julac-hku.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991045072414103414&context=L&vid=852JULAC_HKU:HKU&lang=en&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=creator%2Ccontains%2CJojo%20Moolayil%2CAND&mode=advanced&pfilter=rtype%2Cexact%2Cbooks",
+   "country": "Hong Kong"
+  },
+  {
+   "title": "University of Hong Kong",
+   "venue": "University library catalog",
+   "year": "2021",
+   "work": "D",
+   "role": "Catalog listing",
+   "note": "HKU institution-only book catalog, Apress; both Ketkar and Moolayil named in title statement; online access shown Catalog availability is not teaching use.",
+   "url": "https://julac-hku.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991045075153103414&context=L&vid=852JULAC_HKU:HKU&lang=en&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=creator%2Ccontains%2CJojo%20Moolayil%2CAND&mode=advanced&pfilter=rtype%2Cexact%2Cbooks",
+   "country": "Hong Kong"
+  },
+  {
+   "title": "University of Hong Kong",
+   "venue": "University library catalog",
+   "year": "2019",
+   "work": "R",
+   "role": "Catalog listing",
+   "note": "HKU institution-only book catalog, Packt; both Ramasubramanian and Moolayil named; online access shown Catalog availability is not teaching use.",
+   "url": "https://julac-hku.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991045069833203414&context=L&vid=852JULAC_HKU:HKU&lang=en&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=creator%2Ccontains%2CJojo%20Moolayil%2CAND&mode=advanced&pfilter=rtype%2Cexact%2Cbooks",
+   "country": "Hong Kong"
   }
  ],
  "editions": [
@@ -3997,16 +4932,6 @@
    "proof": "https://pubmed.ncbi.nlm.nih.gov/41730933/"
   },
   {
-   "title": "Warwick lists 43 pages from the PyTorch book",
-   "venue": "University of Warwick",
-   "year": "2025–26",
-   "work": "D",
-   "role": "Teaching",
-   "note": "Page 3 of the postgraduate module singles out pages 243–285 of the Ketkar and Moolayil edition.",
-   "url": "https://courses.warwick.ac.uk/modules/2025/WM9B7-15.pdf#page=3",
-   "country": "United Kingdom"
-  },
-  {
    "title": "Tsinghua University Press publishes a Chinese edition",
    "venue": "Keras深度神经网络",
    "year": "2020",
@@ -4125,6 +5050,251 @@
    "url": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=143",
    "country": "United States",
    "proof": "https://rosap.ntl.bts.gov/view/dot/73552/dot_73552_DS1.pdf#page=3"
+  }
+ ],
+ "historical": [
+  {
+   "title": "University of Warwick",
+   "venue": "Artificial Intelligence & Deep Learning · WM9B7-15",
+   "year": "2025–26",
+   "work": "D",
+   "role": "Historical listing · not reconfirmed",
+   "note": "Page 3 of the postgraduate module singles out pages 243–285 of the Ketkar and Moolayil edition. The current public module document redirects to a reading-list platform and no longer exposes the book reference; excluded from current verified curriculum counts.",
+   "url": "https://courses.warwick.ac.uk/modules/2025/WM9B7-15.pdf#page=3",
+   "country": "United Kingdom"
+  }
+ ],
+ "patents": [
+  {
+   "title": "Service Contract Renewal Learning System",
+   "venue": "General Electric",
+   "year": "2019",
+   "work": "",
+   "role": "Patent application",
+   "note": "Jojo John Moolayil is a named co-inventor. Google Patents lists this application as abandoned; not a granted patent. Five distinct forward-citing patent families, seven publication records.",
+   "url": "https://patents.google.com/patent/US20190012677A1/en"
+  },
+  {
+   "title": "Caterpillar — US20230033796A1",
+   "venue": "Forward reference to GE application",
+   "year": "",
+   "work": "",
+   "role": "Citing patent family",
+   "note": "Original GE application in backward references, marked examiner citation. Equipment warranty subject is thematically related; citing application listed abandoned by Google Patents.",
+   "url": "https://patents.google.com/patent/US20230033796A1/en"
+  },
+  {
+   "title": "State Farm — US20220222483A1",
+   "venue": "Forward reference to GE application",
+   "year": "",
+   "work": "",
+   "role": "Citing patent family",
+   "note": "Examiner citation; US12810214B2 listed as related grant and extra forward record, not a separately verified family or grant text.",
+   "url": "https://patents.google.com/patent/US20220222483A1/en"
+  },
+  {
+   "title": "Zuora — WO2023287547A1",
+   "venue": "Forward reference to GE application",
+   "year": "",
+   "work": "",
+   "role": "Citing patent family",
+   "note": "Direct backward patent reference, examiner-marked.",
+   "url": "https://patents.google.com/patent/WO2023287547A1/en"
+  },
+  {
+   "title": "3M — WO2020225717A1",
+   "venue": "Forward reference to GE application",
+   "year": "",
+   "work": "",
+   "role": "Citing patent family",
+   "note": "Direct backward reference, not examiner-marked in Google Patents; unrelated technical subject, anomalous citation requiring caution and low weight.",
+   "url": "https://patents.google.com/patent/WO2020225717A1/en"
+  },
+  {
+   "title": "Squeeze — US20200311787A1, EP3948748A4",
+   "venue": "Forward reference to GE application",
+   "year": "",
+   "work": "",
+   "role": "Citing patent family",
+   "note": "Examiner-marked; two publication records, one family.",
+   "url": "https://patents.google.com/patent/US20200311787A1/en"
+  },
+  {
+   "title": "Patent application US20230419085A1",
+   "venue": "JuliaHub Inc. and University of Basel",
+   "year": "2023",
+   "work": "D",
+   "role": "Non-patent literature citation",
+   "note": "Examiner-marked reference to Automatic Differentiation in Deep Learning (2021 chapter). Application listed pending by Google Patents; no independent official status check. Citation does not prove implementation.",
+   "url": "https://patents.google.com/patent/US20230419085A1/en"
+  }
+ ],
+ "researchcontexts": [
+  {
+   "title": "Accelerating cavity fault prediction using deep learning at Jefferson Laboratory",
+   "venue": "Machine Learning: Science and Technology",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6, reference 22, exact DOI. Official lab manuscript PDF p. 13 (printed 12).",
+   "url": "https://misportal.jlab.org/sti/publications/21003/attachments/12869/Rahman_2024_Mach._Learn.__Sci._Technol._5_035078.pdf#page=13",
+   "country": "United States",
+   "proof": "https://misportal.jlab.org/sti/publications/21003"
+  },
+  {
+   "title": "Efficient Vision Transformers for Autonomous Off-Road Perception Systems",
+   "venue": "Journal of Computer and Communications",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 ref 8. Acknowledgments report NSF and US Army research support; this does not establish direct adoption by either funder.",
+   "url": "https://www.scirp.net/journal/paperinformation?paperid=136447",
+   "country": "United States"
+  },
+  {
+   "title": "Resonant inelastic x-ray scattering in warm-dense Fe compounds beyond the SASE FEL resolution limit",
+   "venue": "Communications Physics",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D2, ref 33, Introduction to PyTorch. Author affiliations include Oxford, UK STFC Rutherford Appleton Laboratory Central Laser Facility; Germany European XFEL, HZDR/CASUS; French CNRS and Sorbonne; University of Rochester Laboratory for Laser Energetics; Osaka University, among others. Acknowledgments include STFC, EPSRC, Royal Society, US DOE NNSA award DE-NA0004144 and ERC Horizon 2020 grant 670787 (specific author support as noted in paper). One paper, not one citation per institution.",
+   "url": "https://doi.org/10.1038/s42005-024-01752-0",
+   "proof": "https://www.nature.com/articles/s42005-024-01752-0.pdf#page=8"
+  },
+  {
+   "title": "A Deep Fusion uNet for Mapping Forests at Tree Species Levels with Multi-Temporal High Spatial Resolution Satellite Imagery",
+   "venue": "Remote Sensing",
+   "year": "2021",
+   "work": "K",
+   "role": "Journal article",
+   "note": "K1, reference 43. Chinese Academy of Forestry and NFGA key laboratory; Ministry of Natural Resources affiliation. Funding CAFYBB2021ZB002 and 21-Y20B01-9001-19/22.",
+   "url": "https://www.mdpi.com/2072-4292/13/18/3613",
+   "country": "China"
+  },
+  {
+   "title": "A revision of NASA SeaDAS atmospheric correction algorithm over turbid waters with artificial Neural Networks estimated remote-sensing reflectance in the near-infrared",
+   "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "year": "2022",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Learn Keras cited in section 2.2.2 for Keras framework. Author affiliations include State Key Laboratory of Marine Environmental Science at Xiamen University, UMass Boston and Ocean University of China. NSFC and SanMing New Infrastructure Industry Development Limited Company funding. NASA Ocean Biology Processing Group acknowledged for data/software, NOT NASA authorship, funding or adoption.",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2022.10.014",
+   "country": "China",
+   "proof": "https://cocc.xmu.edu.cn/1-s2.0-S0924271622002829-main.pdf#page=3"
+  },
+  {
+   "title": "On the use of graph neural networks and shape-function-based gradient computation in the deep energy method",
+   "venue": "International Journal for Numerical Methods in Engineering",
+   "year": "2023",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D4, reference 29, Automatic Differentiation in Deep Learning. Diab Abueidda and Seid Koric listed with National Center for Supercomputing Applications, University of Illinois Urbana-Champaign. NCSA is a university-based supercomputing research center, not a US DOE national laboratory.",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1002/nme.7146",
+   "country": "United States"
+  },
+  {
+   "title": "Development of Artificial Intelligence/Machine Learning (AI/ML) Models for Methane Emissions Forecasting in Seaweed",
+   "venue": "Methane",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6, reference 28, Convolutional Neural Networks. Funding explicitly US DOE Minority Serving Institution Partnership Program, managed by Savannah River National Laboratory, BSRA TOA 0000603090. This is funded research, not proof of SRNL staff authorship or course adoption.",
+   "url": "https://www.mdpi.com/2674-0389/3/3/28"
+  },
+  {
+   "title": "Compressive Strength Prediction of Fly Ash-Based Concrete Using Single and Hybrid Machine Learning Models",
+   "venue": "Buildings",
+   "year": "2024",
+   "work": "D",
+   "role": "Journal article",
+   "note": "D6 ref 60; in-text citation alongside ref 61 in explanation of updating convolution kernel weights and bias. Weiping Li affiliated with Taizhou Dongsheng Construction Investment Corporation, China; other authors Jeonju University and Northwest Normal University. Industry-coauthored experimental research, not deployed production.",
+   "url": "https://www.mdpi.com/2075-5309/14/10/3299",
+   "country": "China"
+  },
+  {
+   "title": "Efficient prediction of runway visual range by using a hybrid CNN-LSTM network architecture for aviation services",
+   "venue": "Theoretical and Applied Climatology",
+   "year": "2024",
+   "work": "K",
+   "role": "Journal article",
+   "note": "K1 in publisher bibliography. Section 4 cites Moolayil for Keras implementation. Anand Shankar affiliated with India Meteorological Department, Ministry of Earth Sciences, Government of India, and NIT Patna. Actual weather observations from Jay Prakash Narayan International Airport Patna; research/experimental models, not confirmed operational use by airport. Related early-warning paper DOI 10.1007/s42452-023-05350-7 not counted (no author reference found).",
+   "url": "https://link.springer.com/article/10.1007/s00704-023-04751-3",
+   "country": "India",
+   "proof": "https://www.researchgate.net/publication/376046610_Efficient_prediction_of_runway_visual_range_by_using_a_hybrid_CNN-LSTM_network_architecture_for_aviation_services"
+  },
+  {
+   "title": "Towards Migrating Neural Network Implementations",
+   "venue": "ACM AIware",
+   "year": "2026",
+   "work": "D",
+   "role": "Conference paper",
+   "note": "D6 ref 25 in accessible preprint (2026 revision); institutional portal confirms ACM AIware 2026 proceedings, pp. 268–277. Authors affiliated with Luxembourg Institute of Science and Technology and University of Luxembourg. Conference page explicitly lists Honorable Mention Paper Award. Evaluated automated framework migration, no evidence commercial deployment. Published version reference text still to recheck; preprint/publication counted as one.",
+   "url": "https://arxiv.org/pdf/2511.02610#page=11",
+   "country": "Luxembourg",
+   "proof": "https://researchportal.list.lu/publications/detail/towards-migrating-neural-network-implementations"
+  },
+  {
+   "title": "Application of Machine Learning to Predict the Mechanical Properties of High Strength Steel at Elevated Temperature",
+   "venue": "ce/papers",
+   "year": "2022",
+   "work": "K",
+   "role": "Conference paper",
+   "note": "K ref 25, malformed author list but exact title and year match. Loughborough University and University of Southampton. Construction engineering application; academic authorship. Related expanded 2023 paper DOI 10.1016/j.istruc.2023.03.085 not yet verified for separate citation; do not double count.",
+   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/cepa.1773",
+   "country": "United Kingdom"
+  },
+  {
+   "title": "Detección de perturbaciones en reactores nucleares utilizando redes neuronales",
+   "venue": "Universitat Politècnica de València",
+   "year": "2023",
+   "work": "K",
+   "role": "Master’s thesis",
+   "note": "Universitat Politècnica de València, Escuela Técnica Superior de Ingeniería Industrial. K cited in bibliography printed p77 and illustrations 8, 9, 10, 17 (printed pp12, 13, 14, 27). Simulation-based engineering thesis; not power company deployment or course adoption.",
+   "url": "https://riunet.upv.es/server/api/core/bitstreams/113fc30c-a56b-4b69-a823-74c895451d38/content#page=88",
+   "country": "Spain"
+  },
+  {
+   "title": "Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes",
+   "venue": "German Aerospace Center · arXiv",
+   "year": "2026",
+   "work": "D",
+   "role": "Preprint",
+   "note": "Menti & Lázaro, Neural Belief-Matching Decoding for Topological Quantum Error Correction Codes, arXiv:2603.21730v1 full text, ref 18, section III-B, PDF. · German Aerospace Center (DLR), Institute of Communications and Navigation. D6 exact 2021 coauthored chapter cited in technical discussion of CNNs and neural quantum error correction. Preprint submitted to IEEE; no verified acceptance or publication. Not proof of agency endorsement or operational deployment.",
+   "url": "https://arxiv.org/html/2603.21730v1",
+   "country": "Germany",
+   "proof": "https://arxiv.org/pdf/2603.21730"
+  },
+  {
+   "title": "Assessing the advantages and limitations of quantum neural networks in regression tasks",
+   "venue": "Quantum Machine Intelligence",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "de Lima et al., Assessing the advantages and limitations of quantum neural networks in regression tasks, Quantum Machine Intelligence 8,20 (2026), Springer DOI 10.1007/s42484-026-00370-z, section 3, D4 cited in gradient/automatic differentiation discussion. UFSCar QUANTA group listing. · Quantum ML research in Brazil. Published version confirmed; 2025 arXiv:2509.00854 is the same work, do not double count.",
+   "url": "https://link.springer.com/article/10.1007/s42484-026-00370-z",
+   "country": "Brazil",
+   "proof": "https://quanta.ufscar.br/all-publications/"
+  },
+  {
+   "title": "Advancing workpiece dimension measurement: Integrating AI-based edge detection with machine vision and coordinate measuring systems",
+   "venue": "PLOS ONE",
+   "year": "2026",
+   "work": "D",
+   "role": "Journal article",
+   "note": "Saif et al., Advancing workpiece dimension measurement: Integrating AI-based edge detection with machine vision and coordinate measuring systems, PLOS ONE 21(3), 2026, publisher DOI 10.1371/journal.pone.0342797, ref 25; PubMed affiliations. · D book exact authors/2021 edition. Manufacturing measurement research with affiliations UTHM (Malaysia), Sejong University (South Korea) and others; experimental application, not company deployment.",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342797",
+   "proof": "https://pubmed.ncbi.nlm.nih.gov/41871139/"
+  },
+  {
+   "title": "Developing machine learning models from multisourced real-world datasets to enhance smart-farming practices",
+   "venue": "Computers and Electronics in Agriculture",
+   "year": "2025",
+   "work": "K",
+   "role": "Journal article",
+   "note": "Lacueva-Pérez et al., Developing machine learning models from multisourced real-world datasets to enhance smart-farming practices, Computers and Electronics in Agriculture 231,110018 (2025), publisher DOI 10.1016/j.compag.2025.110018, author-uploaded full text. · K1 exact chapter DOI, both bibliography and methods text citing Keras in model training. University of Zaragoza, Instituto Tecnológico de Aragón and associated research institutes in Spain. Actual grapevine data and decision support research, not verified commercial deployment.",
+   "url": "https://doi.org/10.1016/j.compag.2025.110018",
+   "country": "Spain",
+   "proof": "https://www.researchgate.net/publication/388849452_Developing_Machine_Learning_Models_from_Multisourced_Real-World_Datasets_to_Enhance_Smart-Farming_Practices"
   }
  ]
 }
