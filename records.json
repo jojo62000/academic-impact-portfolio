@@ -1442,6 +1442,16 @@
  ],
  "india": [
   {
+   "title": "Savitribai Phule Pune University",
+   "venue": "B.Sc. Data Science · BDS101 Introduction to Data Science",
+   "year": "2022–23",
+   "work": "S",
+   "role": "Recommended reading",
+   "note": "The official syllabus lists Smarter Decisions under Recommended Books on p. 8. The university was formerly known as the University of Pune.",
+   "url": "http://collegecirculars.unipune.ac.in/sites/documents/Syllabus2022/BSc-DS-%20Syllabus_21102022.pdf#page=8",
+   "country": "India"
+  },
+  {
    "title": "Annamalai University",
    "venue": "Deep and Reinforcement Learning",
    "year": "2025",
