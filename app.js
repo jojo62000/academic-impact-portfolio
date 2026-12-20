@@ -245,7 +245,6 @@ function researchChart(){
 }
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('’',"'")
 const heading=$('.hero').innerHTML
-$('#about').onclick=showMethodology
 function route(){
  modal.close()
  let [id,q]=location.hash.slice(1).split('?');params=new URLSearchParams(q);tab=id==='recognition'?'publications':Object.hasOwn(sections,id)||id==='impact'?id:'overview';
